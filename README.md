@@ -23,6 +23,43 @@ On the 50-question **development** set, hybrid strict correctness rose from 60% 
 
 The fresh corpus is synthetic and authored by the same assistant that helped with implementation; this is not independent human annotation or evidence of real-world accuracy. Citation support and hallucination are evaluated using a gold-page/literal-quote proxy, not a semantic truth guarantee.
 
+<!-- documind-demo:start -->
+## Application demo
+
+Actual local DocuMind screenshots using the two fictional sample handbooks, standard profile (local Qwen and neural retrieval). These are illustrative examples, not aggregate benchmark results.
+
+### PDF upload and indexing
+
+Two original sample handbooks uploaded through the real DocuMind API and displayed in the document library.
+
+![PDF upload and indexing](docs/screenshots/01-upload.png)
+
+### Evidence-grounded question answering
+
+Battery capacity with the highlighted source quotation and a physical page citation.
+
+![Evidence-grounded question answering](docs/screenshots/02-citations.png)
+
+### Multi-document comparison
+
+Compare operating time per charge, with evidence from both handbooks.
+
+![Multi-document comparison](docs/screenshots/03-comparison.png)
+
+### Claim verification
+
+Check a factual claim against the selected source documents.
+
+![Claim verification](docs/screenshots/04-verification.png)
+
+### Insufficient-evidence refusal
+
+Refuse a question that cannot be answered from the selected documents.
+
+![Insufficient-evidence refusal](docs/screenshots/05-refusal.png)
+
+<!-- documind-demo:end -->
+
 ## Features
 
 - Multiple PDF uploads, physical page numbers, metadata, OCR for sparse/scanned pages, best-effort table extraction, configurable overlapping word windows.
