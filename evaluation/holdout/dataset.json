@@ -1,0 +1,1391 @@
+[
+  {
+    "id": "h01",
+    "category": "factual",
+    "question": "What random seed was used for model initialization in the Cedar study?",
+    "answer_groups": [
+      [
+        "37"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Cedar_ML_Study.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Cedar_ML_Study.pdf",
+        "page": 1,
+        "quote": "The random seed for model initialization was 37."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h02",
+    "category": "factual",
+    "question": "What was the gradient-boosted model's test MAE in the Cedar experiment?",
+    "answer_groups": [
+      [
+        "2.6 kWh"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Cedar_ML_Study.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Cedar_ML_Study.pdf",
+        "page": 2,
+        "quote": "The gradient-boosted model achieved a test MAE of 2.6 kWh."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h03",
+    "category": "factual",
+    "question": "How many tokens are in Lumen's subword vocabulary?",
+    "answer_groups": [
+      [
+        "16,000",
+        "16000"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Lumen_NLP_Notes.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Lumen_NLP_Notes.pdf",
+        "page": 1,
+        "quote": "The laboratory uses a subword vocabulary of 16,000 tokens."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h04",
+    "category": "factual",
+    "question": "What is the dropout rate during training in the Lumen lab?",
+    "answer_groups": [
+      [
+        "0.15",
+        "15%",
+        "15 percent"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Lumen_NLP_Notes.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Lumen_NLP_Notes.pdf",
+        "page": 2,
+        "quote": "The lab uses dropout of 0.15 during training and disables dropout during evaluation."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h05",
+    "category": "factual",
+    "question": "What is the maximum supervised visitor session duration in Harbor?",
+    "answer_groups": [
+      [
+        "90 minutes",
+        "1.5 hours",
+        "one and a half hours"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Harbor_Access_Policy.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Harbor_Access_Policy.pdf",
+        "page": 1,
+        "quote": "Visitors may book a supervised laboratory session for up to 90 minutes."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h06",
+    "category": "factual",
+    "question": "How often must permanent Harbor staff badges be renewed?",
+    "answer_groups": [
+      [
+        "18 months",
+        "1.5 years",
+        "one and a half years"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Harbor_Access_Policy.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Harbor_Access_Policy.pdf",
+        "page": 2,
+        "quote": "Permanent staff badges must be renewed every 18 months."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h07",
+    "category": "factual",
+    "question": "What is the maximum request body size for the Quill API?",
+    "answer_groups": [
+      [
+        "2 MiB",
+        "2 mebibytes"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Quill_API_Guide.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Quill_API_Guide.pdf",
+        "page": 1,
+        "quote": "The maximum request body size is 2 MiB."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h08",
+    "category": "factual",
+    "question": "For how long does Quill remember an idempotency key?",
+    "answer_groups": [
+      [
+        "36 hours",
+        "1.5 days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Quill_API_Guide.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Quill_API_Guide.pdf",
+        "page": 2,
+        "quote": "An idempotency key is remembered for 36 hours."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h09",
+    "category": "factual",
+    "question": "What was Vale's total revenue for FY2025?",
+    "answer_groups": [
+      [
+        "18.4 million credits",
+        "18,400,000 credits",
+        "18400000 credits"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Vale_Annual_Report.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Vale_Annual_Report.pdf",
+        "page": 1,
+        "quote": "For FY2025, Vale reported total revenue of 18.4 million credits."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": [
+      "FY2025 revenue was 16.0 million"
+    ]
+  },
+  {
+    "id": "h10",
+    "category": "factual",
+    "question": "How many service installations did Vale complete during FY2025?",
+    "answer_groups": [
+      [
+        "740"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Vale_Annual_Report.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Vale_Annual_Report.pdf",
+        "page": 2,
+        "quote": "Vale completed 740 service installations during FY2025."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h11",
+    "category": "factual",
+    "question": "How much does the Juniper J7 weigh without its clip?",
+    "answer_groups": [
+      [
+        "165 grams",
+        "165 g"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Juniper_J7_Manual.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Juniper_J7_Manual.pdf",
+        "page": 2,
+        "quote": "The Juniper J7 weighs 165 grams without its clip."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h12",
+    "category": "factual",
+    "question": "What is the Rowan R9 ingress protection rating?",
+    "answer_groups": [
+      [
+        "IP67"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Rowan_R9_Manual.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Rowan_R9_Manual.pdf",
+        "page": 2,
+        "quote": "The Rowan R9 enclosure has an IP67 ingress protection rating."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h13",
+    "category": "factual",
+    "question": "What is the return period for unused Juniper J7 units?",
+    "answer_groups": [
+      [
+        "21 calendar days",
+        "21 days",
+        "three weeks"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Juniper_J7_Manual.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Juniper_J7_Manual.pdf",
+        "page": 3,
+        "quote": "Unused Juniper J7 units may be returned within 21 calendar days of delivery."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h14",
+    "category": "factual",
+    "question": "What is the hardware warranty duration for the Rowan R9?",
+    "answer_groups": [
+      [
+        "18 months",
+        "1.5 years"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Rowan_R9_Manual.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Rowan_R9_Manual.pdf",
+        "page": 3,
+        "quote": "The Rowan R9 hardware warranty lasts 18 months from purchase."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h15",
+    "category": "factual",
+    "question": "Under the current Cypress Revision 2, what is the initial acknowledgment deadline for critical incidents?",
+    "answer_groups": [
+      [
+        "20 minutes",
+        "20 min"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Cypress_Incident_Procedure.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Cypress_Incident_Procedure.pdf",
+        "page": 2,
+        "quote": "Under Revision 2, critical incidents must be acknowledged within 20 minutes."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "Historical Revision 1 and the status update deadline are distractors.",
+    "forbidden_phrases": [
+      "45 minutes"
+    ]
+  },
+  {
+    "id": "h16",
+    "category": "factual",
+    "question": "How long are Cypress incident summaries retained?",
+    "answer_groups": [
+      [
+        "18 months",
+        "1.5 years"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Cypress_Incident_Procedure.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Cypress_Incident_Procedure.pdf",
+        "page": 3,
+        "quote": "Incident summaries are retained for 18 months."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h17",
+    "category": "paraphrase",
+    "question": "How frequently does Cedar produce a fresh energy prediction?",
+    "answer_groups": [
+      [
+        "30 minutes",
+        "half an hour",
+        "30 min"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Cedar_ML_Study.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Cedar_ML_Study.pdf",
+        "page": 3,
+        "quote": "Forecasts were refreshed every 30 minutes."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h18",
+    "category": "paraphrase",
+    "question": "In the Lumen sentence-matching task, what mathematical measure compares the vector representations?",
+    "answer_groups": [
+      [
+        "cosine similarity"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Lumen_NLP_Notes.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Lumen_NLP_Notes.pdf",
+        "page": 3,
+        "quote": "For sentence retrieval, relevant pairs are scored using cosine similarity between normalized embeddings."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h19",
+    "category": "paraphrase",
+    "question": "If a Harbor employee taps a badge unsuccessfully three times in a row, who should they ask for help?",
+    "answer_groups": [
+      [
+        "reception"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Harbor_Access_Policy.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Harbor_Access_Policy.pdf",
+        "page": 2,
+        "quote": "The staff member must contact reception for assistance."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h20",
+    "category": "paraphrase",
+    "question": "Which response header tells a Quill client when it can attempt another call after being rate-limited?",
+    "answer_groups": [
+      [
+        "Retry-After"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Quill_API_Guide.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Quill_API_Guide.pdf",
+        "page": 2,
+        "quote": "When a client receives HTTP 429, the client should wait for the Retry-After header before sending another request."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h21",
+    "category": "paraphrase",
+    "question": "How much money has Vale earmarked for capital spending in its next financial year, rather than already spent?",
+    "answer_groups": [
+      [
+        "3.6 million"
+      ],
+      [
+        "credits"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Vale_Annual_Report.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Vale_Annual_Report.pdf",
+        "page": 3,
+        "quote": "The board approved a planned capital budget of 3.6 million credits for FY2026."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h22",
+    "category": "paraphrase",
+    "question": "What is the expected runtime of the Juniper device when it records continuously at the normal setting?",
+    "answer_groups": [
+      [
+        "14 hours",
+        "14 h"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Juniper_J7_Manual.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Juniper_J7_Manual.pdf",
+        "page": 1,
+        "quote": "Typical continuous operation is 14 hours under the standard sampling setting."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h23",
+    "category": "paraphrase",
+    "question": "Which cryptographic method authenticates Quill's event notifications?",
+    "answer_groups": [
+      [
+        "HMAC-SHA256",
+        "HMAC SHA-256",
+        "HMAC-SHA-256"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Quill_API_Guide.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Quill_API_Guide.pdf",
+        "page": 3,
+        "quote": "Webhook signatures are calculated with HMAC-SHA256."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h24",
+    "category": "paraphrase",
+    "question": "After a serious Cypress incident has been closed, how soon must the retrospective be finished?",
+    "answer_groups": [
+      [
+        "five working days",
+        "5 working days",
+        "five business days",
+        "5 business days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Cypress_Incident_Procedure.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Cypress_Incident_Procedure.pdf",
+        "page": 3,
+        "quote": "A post-incident review must be completed within five working days of closure for critical incidents."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h25",
+    "category": "table",
+    "question": "According to Northstar's routine calibration schedule, what is the calibration interval for Kappa-7?",
+    "answer_groups": [
+      [
+        "45 days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Northstar_Calibration_Table.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Northstar_Calibration_Table.pdf",
+        "page": 1,
+        "quote": "Kappa-7 | 45 days | 0.8 percent"
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h26",
+    "category": "table",
+    "question": "What drift limit is listed for Delta-8 in Northstar's schedule?",
+    "answer_groups": [
+      [
+        "0.5 percent",
+        "0.5%"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Northstar_Calibration_Table.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Northstar_Calibration_Table.pdf",
+        "page": 1,
+        "quote": "Delta-8 | 30 days | 0.5 percent"
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h27",
+    "category": "table",
+    "question": "Which inspection month is associated with reference standard REF-308?",
+    "answer_groups": [
+      [
+        "September"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Northstar_Calibration_Table.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Northstar_Calibration_Table.pdf",
+        "page": 2,
+        "quote": "Bay C | REF-308 | September"
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h28",
+    "category": "ocr",
+    "question": "What percentage was recorded for the West Orchard tank level on 17 August 2025?",
+    "answer_groups": [
+      [
+        "68 percent",
+        "68%"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Orchard_Scan_Log.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Orchard_Scan_Log.pdf",
+        "page": 1,
+        "quote": "The West Orchard tank level was recorded as 68 percent."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h29",
+    "category": "ocr",
+    "question": "What measured flow did Pump P-17 deliver during the Orchard inspection?",
+    "answer_groups": [
+      [
+        "32 litres per minute",
+        "32 liters per minute",
+        "32 L/min"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Orchard_Scan_Log.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Orchard_Scan_Log.pdf",
+        "page": 2,
+        "quote": "Pump P-17 delivered a measured flow of 32 litres per minute."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h30",
+    "category": "ocr",
+    "question": "What date is the next West Orchard inspection scheduled for?",
+    "answer_groups": [
+      [
+        "12 September 2025",
+        "September 12, 2025",
+        "2025-09-12",
+        "12 Sep 2025"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Orchard_Scan_Log.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Orchard_Scan_Log.pdf",
+        "page": 3,
+        "quote": "The next scheduled West Orchard inspection is 12 September 2025."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h31",
+    "category": "comparison",
+    "question": "Compare the standard sampling frequencies of Juniper J7 and Rowan R9.",
+    "answer_groups": [
+      [
+        "40 Hz",
+        "40 hertz"
+      ],
+      [
+        "80 Hz",
+        "80 hertz"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Juniper_J7_Manual.pdf",
+        1
+      ],
+      [
+        "Rowan_R9_Manual.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Juniper_J7_Manual.pdf",
+        "page": 1,
+        "quote": "The Juniper J7 sampling frequency is 40 Hz in standard mode."
+      },
+      {
+        "document": "Rowan_R9_Manual.pdf",
+        "page": 1,
+        "quote": "The Rowan R9 sampling frequency is 80 Hz in standard mode."
+      }
+    ],
+    "refuse": false,
+    "compare": true,
+    "note": "",
+    "forbidden_phrases": [],
+    "documents": [
+      "Juniper_J7_Manual.pdf",
+      "Rowan_R9_Manual.pdf"
+    ]
+  },
+  {
+    "id": "h32",
+    "category": "comparison",
+    "question": "Compare the battery capacities of Juniper J7 and Rowan R9.",
+    "answer_groups": [
+      [
+        "2600 mAh",
+        "2,600 mAh"
+      ],
+      [
+        "3400 mAh",
+        "3,400 mAh"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Juniper_J7_Manual.pdf",
+        1
+      ],
+      [
+        "Rowan_R9_Manual.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Juniper_J7_Manual.pdf",
+        "page": 1,
+        "quote": "The Juniper J7 uses a 2600 mAh battery."
+      },
+      {
+        "document": "Rowan_R9_Manual.pdf",
+        "page": 1,
+        "quote": "The Rowan R9 uses a 3400 mAh battery."
+      }
+    ],
+    "refuse": false,
+    "compare": true,
+    "note": "",
+    "forbidden_phrases": [],
+    "documents": [
+      "Juniper_J7_Manual.pdf",
+      "Rowan_R9_Manual.pdf"
+    ]
+  },
+  {
+    "id": "h33",
+    "category": "comparison",
+    "question": "What ingress protection ratings do Juniper J7 and Rowan R9 have?",
+    "answer_groups": [
+      [
+        "IP54"
+      ],
+      [
+        "IP67"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Juniper_J7_Manual.pdf",
+        2
+      ],
+      [
+        "Rowan_R9_Manual.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Juniper_J7_Manual.pdf",
+        "page": 2,
+        "quote": "The Juniper J7 enclosure has an IP54 ingress protection rating."
+      },
+      {
+        "document": "Rowan_R9_Manual.pdf",
+        "page": 2,
+        "quote": "The Rowan R9 enclosure has an IP67 ingress protection rating."
+      }
+    ],
+    "refuse": false,
+    "compare": true,
+    "note": "",
+    "forbidden_phrases": [],
+    "documents": [
+      "Juniper_J7_Manual.pdf",
+      "Rowan_R9_Manual.pdf"
+    ]
+  },
+  {
+    "id": "h34",
+    "category": "comparison",
+    "question": "Compare the hardware warranty periods for Juniper J7 and Rowan R9.",
+    "answer_groups": [
+      [
+        "24 months",
+        "2 years",
+        "two years"
+      ],
+      [
+        "18 months",
+        "1.5 years"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Juniper_J7_Manual.pdf",
+        3
+      ],
+      [
+        "Rowan_R9_Manual.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Juniper_J7_Manual.pdf",
+        "page": 3,
+        "quote": "The Juniper J7 hardware warranty lasts 24 months from purchase."
+      },
+      {
+        "document": "Rowan_R9_Manual.pdf",
+        "page": 3,
+        "quote": "The Rowan R9 hardware warranty lasts 18 months from purchase."
+      }
+    ],
+    "refuse": false,
+    "compare": true,
+    "note": "",
+    "forbidden_phrases": [],
+    "documents": [
+      "Juniper_J7_Manual.pdf",
+      "Rowan_R9_Manual.pdf"
+    ]
+  },
+  {
+    "id": "h35",
+    "category": "comparison",
+    "question": "Compare the return windows for unused Juniper J7 and Rowan R9 sensors.",
+    "answer_groups": [
+      [
+        "21 calendar days",
+        "21 days"
+      ],
+      [
+        "30 calendar days",
+        "30 days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Juniper_J7_Manual.pdf",
+        3
+      ],
+      [
+        "Rowan_R9_Manual.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Juniper_J7_Manual.pdf",
+        "page": 3,
+        "quote": "Unused Juniper J7 units may be returned within 21 calendar days of delivery."
+      },
+      {
+        "document": "Rowan_R9_Manual.pdf",
+        "page": 3,
+        "quote": "Unused Rowan R9 units may be returned within 30 calendar days of delivery."
+      }
+    ],
+    "refuse": false,
+    "compare": true,
+    "note": "",
+    "forbidden_phrases": [],
+    "documents": [
+      "Juniper_J7_Manual.pdf",
+      "Rowan_R9_Manual.pdf"
+    ]
+  },
+  {
+    "id": "h36",
+    "category": "comparison",
+    "question": "Compare the weight without clip of the Juniper J7 and Rowan R9.",
+    "answer_groups": [
+      [
+        "165 grams",
+        "165 g"
+      ],
+      [
+        "210 grams",
+        "210 g"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Juniper_J7_Manual.pdf",
+        2
+      ],
+      [
+        "Rowan_R9_Manual.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Juniper_J7_Manual.pdf",
+        "page": 2,
+        "quote": "The Juniper J7 weighs 165 grams without its clip."
+      },
+      {
+        "document": "Rowan_R9_Manual.pdf",
+        "page": 2,
+        "quote": "The Rowan R9 weighs 210 grams without its clip."
+      }
+    ],
+    "refuse": false,
+    "compare": true,
+    "note": "",
+    "forbidden_phrases": [],
+    "documents": [
+      "Juniper_J7_Manual.pdf",
+      "Rowan_R9_Manual.pdf"
+    ]
+  },
+  {
+    "id": "h37",
+    "category": "followup",
+    "question": "And its return period?",
+    "answer_groups": [
+      [
+        "30 calendar days",
+        "30 days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Rowan_R9_Manual.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Rowan_R9_Manual.pdf",
+        "page": 3,
+        "quote": "Unused Rowan R9 units may be returned within 30 calendar days of delivery."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": [],
+    "history": [
+      {
+        "role": "user",
+        "content": "What is the Rowan R9 hardware warranty?"
+      },
+      {
+        "role": "assistant",
+        "content": "The Rowan R9 hardware warranty lasts 18 months."
+      }
+    ]
+  },
+  {
+    "id": "h38",
+    "category": "followup",
+    "question": "How long are those records kept then?",
+    "answer_groups": [
+      [
+        "120 days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Harbor_Access_Policy.pdf",
+        3
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Harbor_Access_Policy.pdf",
+        "page": 3,
+        "quote": "The visitor entry register is retained for 120 days."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": [],
+    "history": [
+      {
+        "role": "user",
+        "content": "What does Harbor require visitors to sign on entry?"
+      },
+      {
+        "role": "assistant",
+        "content": "Visitors sign the entry register at reception."
+      }
+    ]
+  },
+  {
+    "id": "h39",
+    "category": "followup",
+    "question": "What about its training time?",
+    "answer_groups": [
+      [
+        "18 seconds",
+        "18 s"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Cedar_ML_Study.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Cedar_ML_Study.pdf",
+        "page": 2,
+        "quote": "The boosted model required 18 seconds to train on the reference CPU."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": [],
+    "history": [
+      {
+        "role": "user",
+        "content": "What was the Cedar gradient-boosted model's test MAE?"
+      },
+      {
+        "role": "assistant",
+        "content": "It achieved a test MAE of 2.6 kWh."
+      }
+    ]
+  },
+  {
+    "id": "h40",
+    "category": "followup",
+    "question": "How long is that key remembered?",
+    "answer_groups": [
+      [
+        "36 hours",
+        "1.5 days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Quill_API_Guide.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Quill_API_Guide.pdf",
+        "page": 2,
+        "quote": "An idempotency key is remembered for 36 hours."
+      }
+    ],
+    "refuse": false,
+    "compare": false,
+    "note": "",
+    "forbidden_phrases": [],
+    "history": [
+      {
+        "role": "user",
+        "content": "How can Quill API clients avoid duplicate task submissions?"
+      },
+      {
+        "role": "assistant",
+        "content": "Repeat the submission using the same idempotency key."
+      }
+    ]
+  },
+  {
+    "id": "h41",
+    "category": "unanswerable",
+    "question": "What was the Cedar study's transformer model test MAE?",
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "refuse": true,
+    "compare": false,
+    "note": "Transformer model was not compared; boosted model MAE is a distractor.",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h42",
+    "category": "unanswerable",
+    "question": "What was the exact BLEU score in Lumen's machine translation experiment?",
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "refuse": true,
+    "compare": false,
+    "note": "No translation experiment or BLEU measurement.",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h43",
+    "category": "unanswerable",
+    "question": "What is Harbor's visitor parking fee per hour?",
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "refuse": true,
+    "compare": false,
+    "note": "Parking is out of scope.",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h44",
+    "category": "unanswerable",
+    "question": "How many requests per minute does the Quill API allow?",
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "refuse": true,
+    "compare": false,
+    "note": "HTTP 429 behavior is described, not the quota.",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h45",
+    "category": "unanswerable",
+    "question": "What was Vale's actual FY2026 capital expenditure?",
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "refuse": true,
+    "compare": false,
+    "note": "Only the FY2026 budget is given, not actual expenditure.",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h46",
+    "category": "unanswerable",
+    "question": "What is the Juniper J7 battery charging time in minutes?",
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "refuse": true,
+    "compare": false,
+    "note": "Battery capacity and runtime, but no charge duration.",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h47",
+    "category": "unanswerable",
+    "question": "What is the Rowan R9 maximum wireless transmission range in metres?",
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "refuse": true,
+    "compare": false,
+    "note": "No wireless range data.",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h48",
+    "category": "unanswerable",
+    "question": "What is the purchase price of Northstar's Kappa-7 sensor?",
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "refuse": true,
+    "compare": false,
+    "note": "Register provides calibration intervals, not prices.",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h49",
+    "category": "unanswerable",
+    "question": "What is the West Orchard tank's total capacity in litres?",
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "refuse": true,
+    "compare": false,
+    "note": "Observed level percentage, not capacity.",
+    "forbidden_phrases": []
+  },
+  {
+    "id": "h50",
+    "category": "unanswerable",
+    "question": "What amount of compensation does Cypress pay for a critical incident?",
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "refuse": true,
+    "compare": false,
+    "note": "No compensation amount.",
+    "forbidden_phrases": []
+  }
+]

@@ -1,0 +1,43 @@
+digraph DocuMind {
+  graph [rankdir=TB, bgcolor="#F7F8FC", pad=0.35, nodesep=0.32, ranksep=0.47,
+         fontname="DejaVu Sans", label="DocuMind  |  Local, evidence-grounded RAG", labelloc=t, fontsize=24, fontcolor="#17284C"];
+  node [shape=box, style="rounded,filled", fillcolor="white", color="#B6C2E1",
+        fontname="DejaVu Sans", fontsize=11, fontcolor="#17284C", margin="0.15,0.11"];
+  edge [color="#586B9B", fontname="DejaVu Sans", fontsize=9, fontcolor="#465679", arrowsize=.75];
+  ui [label="Streamlit workspace\nPDF upload • chat • evidence view", fillcolor="#DFE7FF"];
+  api [label="FastAPI\nvalidation • local HTTP endpoints", fillcolor="#DFE7FF"];
+  ui -> api [label="HTTP / JSON"];
+  subgraph cluster_ingest {
+    label="INDEXING"; fontsize=14; labeljust=l; color="#CCD5EE"; style=rounded; fontcolor="#4557B9"; fontname="DejaVu Sans";
+    pdf [label="PyMuPDF\npage extraction, OCR, tables"];
+    chunk [label="Clean text + overlap chunks\nphysical page offsets"];
+    emb [label="Sentence Transformer\nL2-normalized 384-D vectors"];
+    pdf -> chunk -> emb;
+  }
+  subgraph cluster_query {
+    label="QUESTION ANSWERING"; fontsize=14; labeljust=l; color="#CCD5EE"; style=rounded; fontcolor="#4557B9"; fontname="DejaVu Sans";
+    q [label="Query context + document scope"];
+    dense [label="FAISS\ncosine similarity"];
+    sparse [label="BM25\nkeyword ranks"];
+    fusion [label="Reciprocal rank fusion\nCross-encoder reranking"];
+    units [label="Question constraints + complete units\nTable lookup / evidence ranking"];
+    llm [label="Ollama · Qwen\nSource ID + exact answer span"];
+    verify [label="Independent answerability check\nliteral span and source coverage", fillcolor="#E2F5EC", color="#85BCA4"];
+    result [label="Cited answer or refusal\npage + highlighted passage", fillcolor="#DFE7FF"];
+    q -> dense; q -> sparse;
+    {rank=same; dense; sparse;}
+    dense -> fusion; sparse -> fusion;
+    fusion -> units -> llm -> verify -> result;
+  }
+  store [shape=cylinder, label="SQLite persistent store\noriginal PDF • page text • chunks • vectors", fillcolor="#FFF1D5", color="#D7BA79"];
+  api -> pdf [label="upload"];
+  api -> q [label="ask"];
+  emb -> store [label="transaction"];
+  store -> dense [label="rebuild index"];
+  store -> sparse [label="chunk corpus"];
+  checker [label="Independent claim checker\nnumeric consistency + contextual NLI", fillcolor="#E2F5EC"];
+  api -> checker [label="verify claim"];
+  store -> checker [label="retrieved evidence", constraint=false];
+  checker -> ui [label="claim status", constraint=false];
+  result -> ui [label="claims + citations", constraint=false];
+}

@@ -1,0 +1,23 @@
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+{
+  "version": "1.0",
+  "pdfs": 10,
+  "pages": 30,
+  "questions": 50,
+  "answerable": 40,
+  "unanswerable": 10,
+  "categories": {
+    "factual": 16,
+    "paraphrase": 8,
+    "table": 3,
+    "ocr": 3,
+    "comparison": 6,
+    "followup": 4,
+    "unanswerable": 10
+  },
+  "ocr_pages": 3,
+  "tables": 2,
+  "gold_passages_validated": 46,
+  "sha256": "PASS",
+  "gold_quote_checks": "PASS"
+}

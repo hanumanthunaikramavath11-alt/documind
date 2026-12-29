@@ -1,0 +1,183 @@
+{
+  "profile": "standard",
+  "extractive_override": false,
+  "k": 3,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "indexing_ms": 8617.14,
+  "documents": 4,
+  "chunks": 12,
+  "configuration": {
+    "embedding": "sentence-transformers:sentence-transformers/all-MiniLM-L6-v2",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "generator": "qwen2.5:1.5b",
+    "threads": 4
+  },
+  "case_ids": [
+    "q04",
+    "q07",
+    "q08",
+    "q12",
+    "q16",
+    "q18",
+    "q20"
+  ],
+  "complete": false,
+  "results": {
+    "semantic": {
+      "metrics": {
+        "questions": 2,
+        "answerable": 2,
+        "negative_questions": 0,
+        "retrieval_accuracy_hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "answer_correctness": 1.0,
+        "answerable_correctness": 1.0,
+        "citation_accuracy_precision": 1.0,
+        "citation_quote_accuracy": 1.0,
+        "unsupported_claim_rate_proxy": 0.0,
+        "refusal_accuracy": 1.0,
+        "negative_refusal_recall": null,
+        "mean_latency_ms": 17408.88,
+        "median_latency_ms": 17408.88,
+        "p95_latency_ms": 23069.48,
+        "delivered_claims": 2,
+        "citations": 2,
+        "withheld_claims": 0
+      },
+      "cases": [
+        {
+          "id": "q04",
+          "question": "Which water resistance rating does Boreal B4 have?",
+          "gold_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The water resistance rating is IP68. [Boreal_Handbook.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 11748.28,
+          "claim_details": [
+            {
+              "text": "The water resistance rating of Boreal B4 is IP68.",
+              "status": "supported",
+              "reason": "NLI entailment with same-chunk context",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:2:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 2,
+                  "quote": "The water resistance rating is IP68.",
+                  "passage": "Boreal B4 | Connectivity\n\nBoreal B4 uses Bluetooth 5.2 and supports the Glacier mobile app.\n\nThe water resistance rating is IP68.\n\nThe operating temperature range is -10 to 45 degrees Celsius.\n\nThe internal storage capacity is 128 GB.",
+                  "start": 93,
+                  "end": 129
+                }
+              ],
+              "entailment": 0.9913638830184937
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q07",
+          "question": "What is the Nimbus recovery point objective?",
+          "gold_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The recovery point objective is 1 hour. [Nimbus_Operations.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 23069.48,
+          "claim_details": [
+            {
+              "text": "The recovery point objective is 1 hour.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:2:0",
+                  "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                  "document_name": "Nimbus_Operations.pdf",
+                  "page": 2,
+                  "quote": "The recovery point objective is 1 hour.",
+                  "passage": "Nimbus | Backup policy\n\nThe backup process runs every 6 hours.\n\nBackup snapshots are stored for 30 days.\n\nThe recovery time objective is 4 hours.\n\nThe recovery point objective is 1 hour.",
+                  "start": 147,
+                  "end": 186
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        }
+      ]
+    }
+  }
+}

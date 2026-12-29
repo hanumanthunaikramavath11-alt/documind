@@ -1,0 +1,10 @@
+-r requirements-base.txt
+# CPU PyTorch 2.6.0 must be installed first from the official CPU wheel index.
+torch==2.6.0
+sentence-transformers==3.4.1
+transformers==4.49.0
+huggingface-hub==0.29.3
+tokenizers==0.21.4
+safetensors==0.8.0
+scikit-learn==1.8.0
+scipy==1.17.0

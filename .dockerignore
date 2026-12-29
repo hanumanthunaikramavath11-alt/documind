@@ -1,0 +1,11 @@
+.git
+.venv
+.env
+data/
+uploads/
+**/__pycache__/
+.pytest_cache/
+*.sqlite3*
+*.gguf
+*.safetensors
+*.zip

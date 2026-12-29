@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "kind": "separate author-created synthetic holdout",
+  "files": {
+    "dataset.json": "0e42e825b4e962aa52728e62194eb655ebbf056ce6ee0485cee8ee8de7d1ff61",
+    "pdfs/Cedar_ML_Study.pdf": "546e3aca47ec47394a7115dcc652dd06e29bfdd17112ac3b7c160fe7b2099873",
+    "pdfs/Cypress_Incident_Procedure.pdf": "ca9c014a2ddc22e7df53f0155e668d9888fe1fd7a36f7f7a2128e7a64c55d5e3",
+    "pdfs/Harbor_Access_Policy.pdf": "cdd21ab03d7239a50931c101ef9c7724e6e7ccc4c3a396d99d4b0e84c35c71ce",
+    "pdfs/Juniper_J7_Manual.pdf": "023ec7798c184c9d0e056367a4b4c607f7c0a24e51bf52db7a4cdc091ac92d0b",
+    "pdfs/Lumen_NLP_Notes.pdf": "e615057a871b97e90a1c4e4cdbfbc9621a94d338ef506d89ceda901c43b43336",
+    "pdfs/Northstar_Calibration_Table.pdf": "25024bc33ea217b26a0b1babafcb7d4a0d0ac308bd74f55bedf3eb34f3b08ead",
+    "pdfs/Orchard_Scan_Log.pdf": "65d8bb3bd2d4001e397ed54abec3077adab4c5e8c826ff97675e0621a9aa10d9",
+    "pdfs/Quill_API_Guide.pdf": "78f27849d700e74dfffe7e650ac308fa2535300708e5835bf433ebf41dd6e78a",
+    "pdfs/Rowan_R9_Manual.pdf": "1f14893d48cd8f8e819551e6833cb8b88027e518843fc540580e56aa32c8a607",
+    "pdfs/Vale_Annual_Report.pdf": "c80d09b8e9bbb2056c4d9be6b99e8d00e57711569683150999b0b04c90dff724"
+  }
+}

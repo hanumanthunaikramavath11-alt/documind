@@ -1,0 +1,600 @@
+{
+  "type": "captured-generation replay; real embeddings, retrieval, reranking and NLI",
+  "passed": 7,
+  "total": 7,
+  "cases": [
+    {
+      "mode": "semantic",
+      "id": "q04",
+      "passed": true,
+      "answer": {
+        "question": "Which water resistance rating does Boreal B4 have?",
+        "resolved_question": "Which water resistance rating does Boreal B4 have?",
+        "answer": "The water resistance rating is IP68. [Boreal_Handbook.pdf, p. 2]",
+        "refused": false,
+        "claims": [
+          {
+            "text": "Boreal B4 has a water resistance rating of IP68.",
+            "status": "supported",
+            "reason": "NLI entailment with same-chunk context",
+            "citations": [
+              {
+                "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:2:0",
+                "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                "document_name": "Boreal_Handbook.pdf",
+                "page": 2,
+                "quote": "The water resistance rating is IP68.",
+                "passage": "Boreal B4 | Connectivity\n\nBoreal B4 uses Bluetooth 5.2 and supports the Glacier mobile app.\n\nThe water resistance rating is IP68.\n\nThe operating temperature range is -10 to 45 degrees Celsius.\n\nThe internal storage capacity is 128 GB.",
+                "start": 93,
+                "end": 129
+              }
+            ],
+            "entailment": 0.9914960861206055
+          }
+        ],
+        "rejected_claims": [],
+        "retrieved": [
+          {
+            "chunk": {
+              "id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:2:0",
+              "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+              "document_name": "Boreal_Handbook.pdf",
+              "page": 2,
+              "text": "Boreal B4 | Connectivity\n\nBoreal B4 uses Bluetooth 5.2 and supports the Glacier mobile app.\n\nThe water resistance rating is IP68.\n\nThe operating temperature range is -10 to 45 degrees Celsius.\n\nThe internal storage capacity is 128 GB.",
+              "start": 0,
+              "end": 234
+            },
+            "semantic": 0.7125459909439087,
+            "bm25": 8.2554844078777,
+            "rank_score": 0.7125459909439087,
+            "relevance": 1.0
+          },
+          {
+            "chunk": {
+              "id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+              "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+              "document_name": "Boreal_Handbook.pdf",
+              "page": 1,
+              "text": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+              "start": 0,
+              "end": 238
+            },
+            "semantic": 0.5304811000823975,
+            "bm25": 4.231014936100064,
+            "rank_score": 0.5304811000823975,
+            "relevance": 0.4
+          },
+          {
+            "chunk": {
+              "id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:3:0",
+              "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+              "document_name": "Boreal_Handbook.pdf",
+              "page": 3,
+              "text": "Boreal B4 | Service policy\n\nThe Boreal B4 return period is 14 calendar days from purchase.\n\nFor a warranty claim, customers must provide the serial number and receipt.\n\nDamage from unauthorized modifications is excluded from coverage.",
+              "start": 0,
+              "end": 234
+            },
+            "semantic": 0.5098974108695984,
+            "bm25": 3.732889679327111,
+            "rank_score": 0.5098974108695984,
+            "relevance": 0.4
+          }
+        ],
+        "latency_ms": 598.72,
+        "mode": "semantic",
+        "profile": "standard"
+      }
+    },
+    {
+      "mode": "semantic",
+      "id": "q12",
+      "passed": true,
+      "answer": {
+        "question": "What is the Aurora internal storage capacity?",
+        "resolved_question": "What is the Aurora internal storage capacity?",
+        "answer": "The internal storage capacity is 64 GB. [Aurora_Handbook.pdf, p. 2]",
+        "refused": false,
+        "claims": [
+          {
+            "text": "The Aurora internal storage capacity is 64 GB.",
+            "status": "supported",
+            "reason": "NLI entailment with same-chunk context",
+            "citations": [
+              {
+                "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:2:0",
+                "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                "document_name": "Aurora_Handbook.pdf",
+                "page": 2,
+                "quote": "The internal storage capacity is 64 GB.",
+                "passage": "Aurora A2 | Connectivity\n\nAurora A2 uses Bluetooth 5.3 and supports the Nimbus mobile app.\n\nThe water resistance rating is IP67.\n\nThe operating temperature range is 0 to 40 degrees Celsius.\n\nThe internal storage capacity is 64 GB.",
+                "start": 191,
+                "end": 230
+              }
+            ],
+            "entailment": 0.9933152794837952
+          }
+        ],
+        "rejected_claims": [],
+        "retrieved": [
+          {
+            "chunk": {
+              "id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:1:0",
+              "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+              "document_name": "Aurora_Handbook.pdf",
+              "page": 1,
+              "text": "Aurora A2 | Product handbook\n\nThe Aurora A2 battery capacity is 4500 mAh.\n\nThe Aurora A2 operating time is 18 hours per charge.\n\nThe device can be charged with a USB-C cable.\n\nIt weighs 190 grams and includes a two-year hardware warranty.",
+              "start": 0,
+              "end": 238
+            },
+            "semantic": 0.6235162019729614,
+            "bm25": 3.115565112517668,
+            "rank_score": 0.6235162019729614,
+            "relevance": 0.5
+          },
+          {
+            "chunk": {
+              "id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:2:0",
+              "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+              "document_name": "Aurora_Handbook.pdf",
+              "page": 2,
+              "text": "Aurora A2 | Connectivity\n\nAurora A2 uses Bluetooth 5.3 and supports the Nimbus mobile app.\n\nThe water resistance rating is IP67.\n\nThe operating temperature range is 0 to 40 degrees Celsius.\n\nThe internal storage capacity is 64 GB.",
+              "start": 0,
+              "end": 230
+            },
+            "semantic": 0.5608798861503601,
+            "bm25": 5.587690595371624,
+            "rank_score": 0.5608798861503601,
+            "relevance": 1.0
+          },
+          {
+            "chunk": {
+              "id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:3:0",
+              "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+              "document_name": "Aurora_Handbook.pdf",
+              "page": 3,
+              "text": "Aurora A2 | Service policy\n\nThe Aurora A2 return period is 30 calendar days from purchase.\n\nFor a warranty claim, customers must provide the original receipt.\n\nScreen damage from accidental drops is excluded from coverage.",
+              "start": 0,
+              "end": 222
+            },
+            "semantic": 0.41340145468711853,
+            "bm25": 1.8664448396635556,
+            "rank_score": 0.41340145468711853,
+            "relevance": 0.25
+          }
+        ],
+        "latency_ms": 266.84,
+        "mode": "semantic",
+        "profile": "standard"
+      }
+    },
+    {
+      "mode": "semantic",
+      "id": "q20",
+      "passed": true,
+      "answer": {
+        "question": "What is Boreal B4's warranty duration?",
+        "resolved_question": "What is Boreal B4's warranty duration?",
+        "answer": "It weighs 215 grams and includes a one-year hardware warranty. [Boreal_Handbook.pdf, p. 1]",
+        "refused": false,
+        "claims": [
+          {
+            "text": "Boreal B4's warranty duration is 1 year for hardware.",
+            "status": "supported",
+            "reason": "NLI entailment with same-chunk context",
+            "citations": [
+              {
+                "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+                "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                "document_name": "Boreal_Handbook.pdf",
+                "page": 1,
+                "quote": "It weighs 215 grams and includes a one-year hardware warranty.",
+                "passage": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+                "start": 176,
+                "end": 238
+              }
+            ],
+            "entailment": 0.988264799118042
+          }
+        ],
+        "rejected_claims": [],
+        "retrieved": [
+          {
+            "chunk": {
+              "id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:3:0",
+              "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+              "document_name": "Boreal_Handbook.pdf",
+              "page": 3,
+              "text": "Boreal B4 | Service policy\n\nThe Boreal B4 return period is 14 calendar days from purchase.\n\nFor a warranty claim, customers must provide the serial number and receipt.\n\nDamage from unauthorized modifications is excluded from coverage.",
+              "start": 0,
+              "end": 234
+            },
+            "semantic": 0.802081823348999,
+            "bm25": 4.78734938504517,
+            "rank_score": 0.802081823348999,
+            "relevance": 0.75
+          },
+          {
+            "chunk": {
+              "id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+              "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+              "document_name": "Boreal_Handbook.pdf",
+              "page": 1,
+              "text": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+              "start": 0,
+              "end": 238
+            },
+            "semantic": 0.6077303886413574,
+            "bm25": 5.2310725805677,
+            "rank_score": 0.6077303886413574,
+            "relevance": 0.75
+          },
+          {
+            "chunk": {
+              "id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:2:0",
+              "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+              "document_name": "Boreal_Handbook.pdf",
+              "page": 2,
+              "text": "Boreal B4 | Connectivity\n\nBoreal B4 uses Bluetooth 5.2 and supports the Glacier mobile app.\n\nThe water resistance rating is IP68.\n\nThe operating temperature range is -10 to 45 degrees Celsius.\n\nThe internal storage capacity is 128 GB.",
+              "start": 0,
+              "end": 234
+            },
+            "semantic": 0.46916550397872925,
+            "bm25": 3.59303581067517,
+            "rank_score": 0.46916550397872925,
+            "relevance": 0.5
+          }
+        ],
+        "latency_ms": 271.61,
+        "mode": "semantic",
+        "profile": "standard"
+      }
+    },
+    {
+      "mode": "hybrid",
+      "id": "q04",
+      "passed": true,
+      "answer": {
+        "question": "Which water resistance rating does Boreal B4 have?",
+        "resolved_question": "Which water resistance rating does Boreal B4 have?",
+        "answer": "The water resistance rating is IP68. [Boreal_Handbook.pdf, p. 2]",
+        "refused": false,
+        "claims": [
+          {
+            "text": "Boreal B4 has an IP68 water resistance rating.",
+            "status": "supported",
+            "reason": "NLI entailment with same-chunk context",
+            "citations": [
+              {
+                "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:2:0",
+                "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                "document_name": "Boreal_Handbook.pdf",
+                "page": 2,
+                "quote": "The water resistance rating is IP68.",
+                "passage": "Boreal B4 | Connectivity\n\nBoreal B4 uses Bluetooth 5.2 and supports the Glacier mobile app.\n\nThe water resistance rating is IP68.\n\nThe operating temperature range is -10 to 45 degrees Celsius.\n\nThe internal storage capacity is 128 GB.",
+                "start": 93,
+                "end": 129
+              }
+            ],
+            "entailment": 0.9904734492301941
+          }
+        ],
+        "rejected_claims": [],
+        "retrieved": [
+          {
+            "chunk": {
+              "id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:2:0",
+              "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+              "document_name": "Boreal_Handbook.pdf",
+              "page": 2,
+              "text": "Boreal B4 | Connectivity\n\nBoreal B4 uses Bluetooth 5.2 and supports the Glacier mobile app.\n\nThe water resistance rating is IP68.\n\nThe operating temperature range is -10 to 45 degrees Celsius.\n\nThe internal storage capacity is 128 GB.",
+              "start": 0,
+              "end": 234
+            },
+            "semantic": 0.7125459909439087,
+            "bm25": 8.2554844078777,
+            "rank_score": 0.03278688524590164,
+            "relevance": 0.9997662901878357
+          },
+          {
+            "chunk": {
+              "id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+              "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+              "document_name": "Boreal_Handbook.pdf",
+              "page": 1,
+              "text": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+              "start": 0,
+              "end": 238
+            },
+            "semantic": 0.5304811000823975,
+            "bm25": 4.231014936100064,
+            "rank_score": 0.03200204813108039,
+            "relevance": 0.69755619764328
+          },
+          {
+            "chunk": {
+              "id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:2:0",
+              "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+              "document_name": "Aurora_Handbook.pdf",
+              "page": 2,
+              "text": "Aurora A2 | Connectivity\n\nAurora A2 uses Bluetooth 5.3 and supports the Nimbus mobile app.\n\nThe water resistance rating is IP67.\n\nThe operating temperature range is 0 to 40 degrees Celsius.\n\nThe internal storage capacity is 64 GB.",
+              "start": 0,
+              "end": 230
+            },
+            "semantic": 0.4390137791633606,
+            "bm25": 4.6624485972025305,
+            "rank_score": 0.031754032258064516,
+            "relevance": 0.02985234372317791
+          }
+        ],
+        "latency_ms": 1311.37,
+        "mode": "hybrid",
+        "profile": "standard"
+      }
+    },
+    {
+      "mode": "hybrid",
+      "id": "q07",
+      "passed": true,
+      "answer": {
+        "question": "What is the Nimbus recovery point objective?",
+        "resolved_question": "What is the Nimbus recovery point objective?",
+        "answer": "The recovery point objective is 1 hour. [Nimbus_Operations.pdf, p. 2]",
+        "refused": false,
+        "claims": [
+          {
+            "text": "The recovery point objective is 1 hour.",
+            "status": "supported",
+            "reason": "Corrected same-chunk citation; Exact source quotation",
+            "citations": [
+              {
+                "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:2:0",
+                "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                "document_name": "Nimbus_Operations.pdf",
+                "page": 2,
+                "quote": "The recovery point objective is 1 hour.",
+                "passage": "Nimbus | Backup policy\n\nThe backup process runs every 6 hours.\n\nBackup snapshots are stored for 30 days.\n\nThe recovery time objective is 4 hours.\n\nThe recovery point objective is 1 hour.",
+                "start": 147,
+                "end": 186
+              }
+            ],
+            "entailment": 1.0
+          }
+        ],
+        "rejected_claims": [],
+        "retrieved": [
+          {
+            "chunk": {
+              "id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:2:0",
+              "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+              "document_name": "Nimbus_Operations.pdf",
+              "page": 2,
+              "text": "Nimbus | Backup policy\n\nThe backup process runs every 6 hours.\n\nBackup snapshots are stored for 30 days.\n\nThe recovery time objective is 4 hours.\n\nThe recovery point objective is 1 hour.",
+              "start": 0,
+              "end": 186
+            },
+            "semantic": 0.5349380970001221,
+            "bm25": 9.484029629398863,
+            "rank_score": 0.03278688524590164,
+            "relevance": 0.9992380142211914
+          },
+          {
+            "chunk": {
+              "id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:1:0",
+              "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+              "document_name": "Nimbus_Operations.pdf",
+              "page": 1,
+              "text": "Nimbus | Operations manual\n\nThe Nimbus platform uses AES-256 encryption for stored documents.\n\nAudit logs are retained for 90 days.\n\nAdministrator accounts require two-factor authentication.\n\nThe support queue responds to urgent incidents within 2 hours.",
+              "start": 0,
+              "end": 254
+            },
+            "semantic": 0.41293829679489136,
+            "bm25": 1.4708107745331975,
+            "rank_score": 0.03225806451612903,
+            "relevance": 0.039870716631412506
+          },
+          {
+            "chunk": {
+              "id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:3:0",
+              "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+              "document_name": "Nimbus_Operations.pdf",
+              "page": 3,
+              "text": "Nimbus | Access policy\n\nThe maximum session duration is 12 hours.\n\nPassword resets require an email confirmation.\n\nContractor access expires automatically after 7 days.",
+              "start": 0,
+              "end": 168
+            },
+            "semantic": 0.3839336931705475,
+            "bm25": 1.159594166775619,
+            "rank_score": 0.031746031746031744,
+            "relevance": 0.00708426907658577
+          }
+        ],
+        "latency_ms": 518.37,
+        "mode": "hybrid",
+        "profile": "standard"
+      }
+    },
+    {
+      "mode": "hybrid",
+      "id": "q08",
+      "passed": true,
+      "answer": {
+        "question": "How frequently does the backup process run?",
+        "resolved_question": "How frequently does the backup process run?",
+        "answer": "The backup process runs every 6 hours. [Nimbus_Operations.pdf, p. 2]",
+        "refused": false,
+        "claims": [
+          {
+            "text": "The backup process runs every 6 hours.",
+            "status": "supported",
+            "reason": "Exact source quotation recovered from frequency question echo",
+            "citations": [
+              {
+                "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:2:0",
+                "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                "document_name": "Nimbus_Operations.pdf",
+                "page": 2,
+                "quote": "The backup process runs every 6 hours.",
+                "passage": "Nimbus | Backup policy\n\nThe backup process runs every 6 hours.\n\nBackup snapshots are stored for 30 days.\n\nThe recovery time objective is 4 hours.\n\nThe recovery point objective is 1 hour.",
+                "start": 24,
+                "end": 62
+              }
+            ],
+            "entailment": 1.0
+          }
+        ],
+        "rejected_claims": [
+          {
+            "text": "How frequently does the backup process run?",
+            "status": "unsupported",
+            "reason": "Generated question is not a factual claim",
+            "citations": [
+              {
+                "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:2:0",
+                "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                "document_name": "Nimbus_Operations.pdf",
+                "page": 2,
+                "quote": "The backup process runs every 6 hours.",
+                "passage": "Nimbus | Backup policy\n\nThe backup process runs every 6 hours.\n\nBackup snapshots are stored for 30 days.\n\nThe recovery time objective is 4 hours.\n\nThe recovery point objective is 1 hour.",
+                "start": 24,
+                "end": 62
+              }
+            ],
+            "entailment": null
+          }
+        ],
+        "retrieved": [
+          {
+            "chunk": {
+              "id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:2:0",
+              "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+              "document_name": "Nimbus_Operations.pdf",
+              "page": 2,
+              "text": "Nimbus | Backup policy\n\nThe backup process runs every 6 hours.\n\nBackup snapshots are stored for 30 days.\n\nThe recovery time objective is 4 hours.\n\nThe recovery point objective is 1 hour.",
+              "start": 0,
+              "end": 186
+            },
+            "semantic": 0.6515684127807617,
+            "bm25": 5.809695970726874,
+            "rank_score": 0.03278688524590164,
+            "relevance": 0.9998204112052917
+          },
+          {
+            "chunk": {
+              "id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810:3:0",
+              "document_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810",
+              "document_name": "Atlas_Research.pdf",
+              "page": 3,
+              "text": "Atlas | Data storage\n\nThe Atlas research data retention period is 180 days.\n\nAnonymized survey data is stored in an encrypted repository.\n\nOnly the research lead can approve exports.",
+              "start": 0,
+              "end": 182
+            },
+            "semantic": 0.3216860890388489,
+            "bm25": 0.0,
+            "rank_score": 0.016129032258064516,
+            "relevance": 0.0010587756987661123
+          },
+          {
+            "chunk": {
+              "id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:3:0",
+              "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+              "document_name": "Nimbus_Operations.pdf",
+              "page": 3,
+              "text": "Nimbus | Access policy\n\nThe maximum session duration is 12 hours.\n\nPassword resets require an email confirmation.\n\nContractor access expires automatically after 7 days.",
+              "start": 0,
+              "end": 168
+            },
+            "semantic": 0.18612366914749146,
+            "bm25": 0.0,
+            "rank_score": 0.014705882352941176,
+            "relevance": 0.0009223972447216511
+          }
+        ],
+        "latency_ms": 627.48,
+        "mode": "hybrid",
+        "profile": "standard"
+      }
+    },
+    {
+      "mode": "hybrid",
+      "id": "q20",
+      "passed": true,
+      "answer": {
+        "question": "What is Boreal B4's warranty duration?",
+        "resolved_question": "What is Boreal B4's warranty duration?",
+        "answer": "It weighs 215 grams and includes a one-year hardware warranty. [Boreal_Handbook.pdf, p. 1]",
+        "refused": false,
+        "claims": [
+          {
+            "text": "Boreal B4's warranty duration is 1 year.",
+            "status": "supported",
+            "reason": "NLI entailment with same-chunk context",
+            "citations": [
+              {
+                "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+                "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                "document_name": "Boreal_Handbook.pdf",
+                "page": 1,
+                "quote": "It weighs 215 grams and includes a one-year hardware warranty.",
+                "passage": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+                "start": 176,
+                "end": 238
+              }
+            ],
+            "entailment": 0.9860121607780457
+          }
+        ],
+        "rejected_claims": [],
+        "retrieved": [
+          {
+            "chunk": {
+              "id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:3:0",
+              "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+              "document_name": "Boreal_Handbook.pdf",
+              "page": 3,
+              "text": "Boreal B4 | Service policy\n\nThe Boreal B4 return period is 14 calendar days from purchase.\n\nFor a warranty claim, customers must provide the serial number and receipt.\n\nDamage from unauthorized modifications is excluded from coverage.",
+              "start": 0,
+              "end": 234
+            },
+            "semantic": 0.802081823348999,
+            "bm25": 4.78734938504517,
+            "rank_score": 0.03252247488101534,
+            "relevance": 0.9989374279975891
+          },
+          {
+            "chunk": {
+              "id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+              "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+              "document_name": "Boreal_Handbook.pdf",
+              "page": 1,
+              "text": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+              "start": 0,
+              "end": 238
+            },
+            "semantic": 0.6077303886413574,
+            "bm25": 5.2310725805677,
+            "rank_score": 0.03252247488101534,
+            "relevance": 0.9969447255134583
+          },
+          {
+            "chunk": {
+              "id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:2:0",
+              "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+              "document_name": "Boreal_Handbook.pdf",
+              "page": 2,
+              "text": "Boreal B4 | Connectivity\n\nBoreal B4 uses Bluetooth 5.2 and supports the Glacier mobile app.\n\nThe water resistance rating is IP68.\n\nThe operating temperature range is -10 to 45 degrees Celsius.\n\nThe internal storage capacity is 128 GB.",
+              "start": 0,
+              "end": 234
+            },
+            "semantic": 0.46916550397872925,
+            "bm25": 3.59303581067517,
+            "rank_score": 0.031746031746031744,
+            "relevance": 0.46477192640304565
+          }
+        ],
+        "latency_ms": 1398.55,
+        "mode": "hybrid",
+        "profile": "standard"
+      }
+    }
+  ]
+}

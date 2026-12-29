@@ -1,0 +1,2887 @@
+[
+  {
+    "id": "f001",
+    "category": "factual",
+    "question": "How much internal memory does the Aster LX have?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "48 gigabytes"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Aster_LX_Field_Guide.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Aster_LX_Field_Guide.pdf",
+        "page": 1,
+        "quote": "The Aster LX internal memory holds 48 gigabytes of recordings, of which some space is reserved for diagnostics."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f002",
+    "category": "factual",
+    "question": "What is the Aster MX's power adapter rating?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "18 watts"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Aster_MX_Field_Guide.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Aster_MX_Field_Guide.pdf",
+        "page": 1,
+        "quote": "The supplied power adapter is rated at 18 watts."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f003",
+    "category": "paraphrase",
+    "question": "If the LX fills up, what does it do with incoming recordings?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "stops accepting new captures"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Aster_LX_Field_Guide.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Aster_LX_Field_Guide.pdf",
+        "page": 2,
+        "quote": "When the memory approaches capacity, the recorder stops accepting new captures rather than deleting earlier files."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f004",
+    "category": "paraphrase",
+    "question": "Which saved files are sacrificed first when the MX runs out of space?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "oldest unprotected recordings"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Aster_MX_Field_Guide.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Aster_MX_Field_Guide.pdf",
+        "page": 2,
+        "quote": "When the memory approaches capacity, the Aster MX overwrites the oldest unprotected recordings first."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f005",
+    "category": "table",
+    "question": "What is the recheck interval for probe PX-43?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "90 days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Aster_Probe_Calibration.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Aster_Probe_Calibration.pdf",
+        "page": 2,
+        "quote": "PX-43 | 90 days | 0.25 mm"
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f006",
+    "category": "ocr",
+    "question": "On what date was the Aster bench inspection completed?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "14 March 2026"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Aster_Bench_Record.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Aster_Bench_Record.pdf",
+        "page": 2,
+        "quote": "The bench inspection was completed on 14 March 2026. The intake label was left unchanged."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f007",
+    "category": "comparison",
+    "question": "Compare the continuous vibration sampling rates of Aster LX and Aster MX.",
+    "documents": [
+      "Aster_LX_Field_Guide.pdf",
+      "Aster_MX_Field_Guide.pdf"
+    ],
+    "compare": true,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "125 samples per second"
+      ],
+      [
+        "250 samples per second"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Aster_LX_Field_Guide.pdf",
+        1
+      ],
+      [
+        "Aster_MX_Field_Guide.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Aster_LX_Field_Guide.pdf",
+        "page": 1,
+        "quote": "The Aster LX records continuous vibration at 125 samples per second. Burst captures are configured separately."
+      },
+      {
+        "document": "Aster_MX_Field_Guide.pdf",
+        "page": 1,
+        "quote": "The Aster MX records continuous vibration at 250 samples per second. The high-rate diagnostic option is not covered by this figure."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": "Each answer must be attributed to its own source."
+  },
+  {
+    "id": "f008",
+    "category": "followup",
+    "question": "And how long is its service warranty?",
+    "documents": [
+      "Aster_LX_Field_Guide.pdf",
+      "Aster_MX_Field_Guide.pdf"
+    ],
+    "compare": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "How much memory does the Aster MX have?"
+      }
+    ],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "18-month"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Aster_MX_Field_Guide.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Aster_MX_Field_Guide.pdf",
+        "page": 2,
+        "quote": "The Aster MX enclosure is covered by an 18-month service warranty from shipment."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f009",
+    "category": "unanswerable",
+    "question": "What is the Aster LX's battery endurance in hours?",
+    "documents": [
+      "Aster_LX_Field_Guide.pdf",
+      "Aster_MX_Field_Guide.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Adapter wattage is reported, battery endurance is not."
+  },
+  {
+    "id": "f010",
+    "category": "unanswerable",
+    "question": "What calendar date is the workshop's second inspection scheduled for?",
+    "documents": [
+      "Aster_Bench_Record.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Only the completed inspection date appears."
+  },
+  {
+    "id": "f011",
+    "category": "factual",
+    "question": "How many simultaneous book loans does a Meadow membership allow?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "12 simultaneous"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Meadow_Branch_Reader_Guide.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Meadow_Branch_Reader_Guide.pdf",
+        "page": 1,
+        "quote": "A Meadow membership permits 12 simultaneous book loans. Digital magazines do not count toward this limit."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f012",
+    "category": "factual",
+    "question": "How many online renewals does Ridge allow for an unreserved item?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "one online renewal"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Ridge_Branch_Reader_Guide.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Ridge_Branch_Reader_Guide.pdf",
+        "page": 1,
+        "quote": "Ridge allows one online renewal if the item is not reserved."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f013",
+    "category": "paraphrase",
+    "question": "For how long can a Meadow reader leave a requested book on the pickup shelf?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "six working days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Meadow_Branch_Reader_Guide.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Meadow_Branch_Reader_Guide.pdf",
+        "page": 2,
+        "quote": "Meadow readers can collect a reserved book from the pickup shelf for six working days after notice."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f014",
+    "category": "paraphrase",
+    "question": "How should someone arrange to use Ridge's reading room?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "calling the service desk"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Ridge_Branch_Reader_Guide.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Ridge_Branch_Reader_Guide.pdf",
+        "page": 2,
+        "quote": "The Ridge reading room can be reserved by calling the service desk. Advance payment is not required."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f015",
+    "category": "table",
+    "question": "What handling fee applies to the PHOTO-33 archive collection?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "12 credits"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Regional_Archive_Schedule.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Regional_Archive_Schedule.pdf",
+        "page": 2,
+        "quote": "PHOTO-33 | 6 days | 12 credits"
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f016",
+    "category": "ocr",
+    "question": "How many returned books were logged during the evening reconciliation at Meadow?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "57 returned books"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Meadow_Returns_Register.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Meadow_Returns_Register.pdf",
+        "page": 2,
+        "quote": "The evening reconciliation recorded 57 returned books. The return slot was cleared before closing."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f017",
+    "category": "comparison",
+    "question": "Compare the standard book loan period at Meadow and Ridge branches.",
+    "documents": [
+      "Meadow_Branch_Reader_Guide.pdf",
+      "Ridge_Branch_Reader_Guide.pdf"
+    ],
+    "compare": true,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "28 calendar days"
+      ],
+      [
+        "35 calendar days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Meadow_Branch_Reader_Guide.pdf",
+        1
+      ],
+      [
+        "Ridge_Branch_Reader_Guide.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Meadow_Branch_Reader_Guide.pdf",
+        "page": 1,
+        "quote": "Meadow Branch lends standard books for 28 calendar days. Reference works remain inside the building."
+      },
+      {
+        "document": "Ridge_Branch_Reader_Guide.pdf",
+        "page": 1,
+        "quote": "Ridge Branch lends standard books for 35 calendar days. Reference works remain in the reading room."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": "Each answer must be attributed to its own source."
+  },
+  {
+    "id": "f018",
+    "category": "followup",
+    "question": "What if it has already been reserved by another reader?",
+    "documents": [
+      "Meadow_Branch_Reader_Guide.pdf",
+      "Ridge_Branch_Reader_Guide.pdf"
+    ],
+    "compare": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "How can I renew a book at Meadow Branch?"
+      }
+    ],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "has not reserved the book"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Meadow_Branch_Reader_Guide.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Meadow_Branch_Reader_Guide.pdf",
+        "page": 1,
+        "quote": "The Meadow renewal request is accepted only when another reader has not reserved the book."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f019",
+    "category": "unanswerable",
+    "question": "What annual membership fee does Meadow Branch charge?",
+    "documents": [
+      "Meadow_Branch_Reader_Guide.pdf",
+      "Ridge_Branch_Reader_Guide.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Guide does not specify membership price; archive handling fees are unrelated."
+  },
+  {
+    "id": "f020",
+    "category": "unanswerable",
+    "question": "How many films may a Ridge member borrow simultaneously?",
+    "documents": [
+      "Ridge_Branch_Reader_Guide.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Book limit is specified but film limit is omitted."
+  },
+  {
+    "id": "f021",
+    "category": "factual",
+    "question": "For how many hours does Nimbus Basic retain request identifiers?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "72 hours"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Nimbus_Basic_API_Contract.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Nimbus_Basic_API_Contract.pdf",
+        "page": 1,
+        "quote": "Nimbus Basic retains request identifiers for 72 hours. A retry with the same identifier returns the earlier status."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f022",
+    "category": "factual",
+    "question": "How many active workers are permitted in a Nimbus Pro workspace?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "seven active workers"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Nimbus_Pro_API_Contract.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Nimbus_Pro_API_Contract.pdf",
+        "page": 2,
+        "quote": "Nimbus Pro permits seven active workers per workspace. Excess tasks are queued."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f023",
+    "category": "paraphrase",
+    "question": "What happens to a Basic submission whose schema is malformed?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "without creating a task"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Nimbus_Basic_API_Contract.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Nimbus_Basic_API_Contract.pdf",
+        "page": 2,
+        "quote": "A request with an invalid schema is returned to the client immediately without creating a task."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f024",
+    "category": "paraphrase",
+    "question": "Where does Pro put a job when the process that was running it crashes?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "back into the queue"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Nimbus_Pro_API_Contract.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Nimbus_Pro_API_Contract.pdf",
+        "page": 2,
+        "quote": "When a worker exits unexpectedly, the service puts the unfinished task back into the queue."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f025",
+    "category": "table",
+    "question": "What file limit is listed for adapter EX-B8?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "45 MiB"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Nimbus_Export_Matrix.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Nimbus_Export_Matrix.pdf",
+        "page": 2,
+        "quote": "EX-B8 | 19 seconds | 45 MiB"
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f026",
+    "category": "ocr",
+    "question": "At what UTC time was NC-812 closed?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "16:35 UTC"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Nimbus_Incident_Register.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Nimbus_Incident_Register.pdf",
+        "page": 2,
+        "quote": "Incident NC-812 was closed at 16:35 UTC after reconciliation of export records."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f027",
+    "category": "comparison",
+    "question": "Compare the maximum record count per submission for Nimbus Basic and Nimbus Pro.",
+    "documents": [
+      "Nimbus_Basic_API_Contract.pdf",
+      "Nimbus_Pro_API_Contract.pdf"
+    ],
+    "compare": true,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "18 records"
+      ],
+      [
+        "65 records"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Nimbus_Basic_API_Contract.pdf",
+        1
+      ],
+      [
+        "Nimbus_Pro_API_Contract.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Nimbus_Basic_API_Contract.pdf",
+        "page": 1,
+        "quote": "The Nimbus Basic endpoint accepts up to 18 records per submission. Requests exceeding the limit are rejected as a unit."
+      },
+      {
+        "document": "Nimbus_Pro_API_Contract.pdf",
+        "page": 1,
+        "quote": "The Nimbus Pro endpoint accepts up to 65 records per submission. This maximum is separate from the daily account allowance."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": "Each answer must be attributed to its own source."
+  },
+  {
+    "id": "f028",
+    "category": "followup",
+    "question": "And how long are its request identifiers retained?",
+    "documents": [
+      "Nimbus_Basic_API_Contract.pdf",
+      "Nimbus_Pro_API_Contract.pdf"
+    ],
+    "compare": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "How many records does Nimbus Pro accept per submission?"
+      }
+    ],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "120 hours"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Nimbus_Pro_API_Contract.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Nimbus_Pro_API_Contract.pdf",
+        "page": 1,
+        "quote": "Nimbus Pro retains request identifiers for 120 hours. A repeated request does not create a second task."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f029",
+    "category": "unanswerable",
+    "question": "What is Nimbus Pro's daily account allowance in records?",
+    "documents": [
+      "Nimbus_Basic_API_Contract.pdf",
+      "Nimbus_Pro_API_Contract.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Per-submission count is not a daily limit."
+  },
+  {
+    "id": "f030",
+    "category": "unanswerable",
+    "question": "How many end users were affected by NC-812?",
+    "documents": [
+      "Nimbus_Incident_Register.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "The record explicitly leaves this quantity unknown."
+  },
+  {
+    "id": "f031",
+    "category": "factual",
+    "question": "How many fixed quadrats did Lark visit each spring round?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "24 fixed quadrats"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Lark_Wetland_Study.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Lark_Wetland_Study.pdf",
+        "page": 1,
+        "quote": "The Lark survey visited 24 fixed quadrats during each spring round. Each quadrat was marked on the field map before sampling."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f032",
+    "category": "factual",
+    "question": "How many spring plant taxa were recorded at Wren?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "29 distinct plant taxa"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Wren_Wetland_Study.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Wren_Wetland_Study.pdf",
+        "page": 2,
+        "quote": "The Wren team recorded 29 distinct plant taxa during spring. Unidentified seedlings were not assigned to a taxon."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f033",
+    "category": "paraphrase",
+    "question": "What readings were left out before the Lark seasonal calculation?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "during equipment calibration"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Lark_Wetland_Study.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Lark_Wetland_Study.pdf",
+        "page": 2,
+        "quote": "Before calculating the seasonal index, the Lark team discarded readings taken during equipment calibration."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f034",
+    "category": "paraphrase",
+    "question": "How did Wren combine several legitimate measurements from a single quadrat?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "median"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Wren_Wetland_Study.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Wren_Wetland_Study.pdf",
+        "page": 2,
+        "quote": "For the seasonal index, Wren used the median of repeated valid readings at each quadrat."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f035",
+    "category": "table",
+    "question": "What is the battery replacement cycle for station WL-22?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "15 months"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Wetland_Station_Inventory.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Wetland_Station_Inventory.pdf",
+        "page": 2,
+        "quote": "WL-22 | 1.8 m | 15 months"
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f036",
+    "category": "ocr",
+    "question": "How many labelled sample vials were in the Wren handover box?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "13 labelled sample vials"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Wren_Field_Sheet.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Wren_Field_Sheet.pdf",
+        "page": 2,
+        "quote": "The handover box contained 13 labelled sample vials. The laboratory accepted the box as one batch."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f037",
+    "category": "comparison",
+    "question": "Compare Lark and Wren water sampling depths below the surface.",
+    "documents": [
+      "Lark_Wetland_Study.pdf",
+      "Wren_Wetland_Study.pdf"
+    ],
+    "compare": true,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "35 centimetres"
+      ],
+      [
+        "55 centimetres"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Lark_Wetland_Study.pdf",
+        1
+      ],
+      [
+        "Wren_Wetland_Study.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Lark_Wetland_Study.pdf",
+        "page": 1,
+        "quote": "The Lark water sampling depth was 35 centimetres below the surface. Shoreline photographs were taken separately."
+      },
+      {
+        "document": "Wren_Wetland_Study.pdf",
+        "page": 1,
+        "quote": "The Wren water sampling depth was 55 centimetres below the surface. Surface photographs were taken afterward."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": "Each answer must be attributed to its own source."
+  },
+  {
+    "id": "f038",
+    "category": "followup",
+    "question": "How many distinct plant taxa did it record?",
+    "documents": [
+      "Lark_Wetland_Study.pdf",
+      "Wren_Wetland_Study.pdf"
+    ],
+    "compare": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "How many quadrats did the Lark survey visit?"
+      }
+    ],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "17 distinct plant taxa"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Lark_Wetland_Study.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Lark_Wetland_Study.pdf",
+        "page": 2,
+        "quote": "The Lark team recorded 17 distinct plant taxa during spring. The count reflects observed taxa, not a complete inventory."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f039",
+    "category": "unanswerable",
+    "question": "What was the annual mean nitrate concentration in the Lark wetlands?",
+    "documents": [
+      "Lark_Wetland_Study.pdf",
+      "Wren_Wetland_Study.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Sampling procedure and taxa count do not give nitrate concentrations."
+  },
+  {
+    "id": "f040",
+    "category": "unanswerable",
+    "question": "What wind speed was measured during the WR-304 visit?",
+    "documents": [
+      "Wren_Field_Sheet.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Wind values are in a separate notebook not supplied."
+  },
+  {
+    "id": "f041",
+    "category": "factual",
+    "question": "How many academic credits does the Elm studio course award?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "5 academic credits"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Elm_Studio_Course_Handbook.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Elm_Studio_Course_Handbook.pdf",
+        "page": 1,
+        "quote": "The Elm studio course awards 5 academic credits. Sessions take place in a shared workshop."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f042",
+    "category": "factual",
+    "question": "How many revision submissions may Birch students make per assignment?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "two revision submissions"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Birch_Studio_Course_Handbook.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Birch_Studio_Course_Handbook.pdf",
+        "page": 1,
+        "quote": "The Birch course accepts a maximum of two revision submissions per assignment."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f043",
+    "category": "paraphrase",
+    "question": "Besides the completed work, what ongoing record must Elm learners hand in?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "process journal"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Elm_Studio_Course_Handbook.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Elm_Studio_Course_Handbook.pdf",
+        "page": 2,
+        "quote": "Elm students submit a process journal as well as the finished portfolio. The journal contains dated sketches."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f044",
+    "category": "paraphrase",
+    "question": "How do Birch learners communicate why they selected particular materials?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "recorded presentation"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Birch_Studio_Course_Handbook.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Birch_Studio_Course_Handbook.pdf",
+        "page": 2,
+        "quote": "Birch students explain their material choices in a short recorded presentation accompanying the final portfolio."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f045",
+    "category": "table",
+    "question": "How long is the booking slot for room ST-103?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "110 minutes"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Studio_Room_Allocation.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Studio_Room_Allocation.pdf",
+        "page": 2,
+        "quote": "ST-103 | 12 seats | 110 minutes"
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f046",
+    "category": "ocr",
+    "question": "How many portfolio displays were approved for the Elm opening?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "38 portfolio displays"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Elm_Exhibition_Register.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Elm_Exhibition_Register.pdf",
+        "page": 2,
+        "quote": "The exhibition registrar approved 38 portfolio displays for the opening. Two other displays were deferred."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f047",
+    "category": "comparison",
+    "question": "Compare the proportion of the grade assigned to final portfolios in Elm and Birch.",
+    "documents": [
+      "Elm_Studio_Course_Handbook.pdf",
+      "Birch_Studio_Course_Handbook.pdf"
+    ],
+    "compare": true,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "45 percent",
+        "45%"
+      ],
+      [
+        "60 percent",
+        "60%"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Elm_Studio_Course_Handbook.pdf",
+        1
+      ],
+      [
+        "Birch_Studio_Course_Handbook.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Elm_Studio_Course_Handbook.pdf",
+        "page": 1,
+        "quote": "The Elm studio final portfolio contributes 45 percent of the course grade. The remainder includes process work and critiques."
+      },
+      {
+        "document": "Birch_Studio_Course_Handbook.pdf",
+        "page": 1,
+        "quote": "The Birch studio final portfolio contributes 60 percent of the course grade. Process work contributes the remainder."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": "Each answer must be attributed to its own source."
+  },
+  {
+    "id": "f048",
+    "category": "followup",
+    "question": "And how many working days late can its assignments be submitted?",
+    "documents": [
+      "Elm_Studio_Course_Handbook.pdf",
+      "Birch_Studio_Course_Handbook.pdf"
+    ],
+    "compare": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "How many credits does the Elm studio course award?"
+      }
+    ],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "two working days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Elm_Studio_Course_Handbook.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Elm_Studio_Course_Handbook.pdf",
+        "page": 2,
+        "quote": "The Elm course accepts late work for two working days after a deadline, after which the submission closes."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f049",
+    "category": "unanswerable",
+    "question": "What is the Elm course's required minimum attendance percentage?",
+    "documents": [
+      "Elm_Studio_Course_Handbook.pdf",
+      "Birch_Studio_Course_Handbook.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Assessment weighting is not attendance."
+  },
+  {
+    "id": "f050",
+    "category": "unanswerable",
+    "question": "What is the exact opening time of the Elm exhibition?",
+    "documents": [
+      "Elm_Exhibition_Register.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Displays were approved for opening but no time was recorded."
+  },
+  {
+    "id": "f051",
+    "category": "factual",
+    "question": "What is Delta's luggage allowance per passenger?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "14 kilograms"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Delta_Ferry_Operations.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Delta_Ferry_Operations.pdf",
+        "page": 1,
+        "quote": "The Delta luggage allowance is 14 kilograms per passenger. Oversized items must be declared separately."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f052",
+    "category": "factual",
+    "question": "How long does Echo retain unclaimed paper tickets?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "21 days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Echo_Ferry_Operations.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Echo_Ferry_Operations.pdf",
+        "page": 2,
+        "quote": "The Echo ticket counter retains unclaimed paper tickets for 21 days."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f053",
+    "category": "paraphrase",
+    "question": "Can Delta riders reuse a cancelled trip's ticket without paying again, and what does the guide say?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "without an additional fare"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Delta_Ferry_Operations.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Delta_Ferry_Operations.pdf",
+        "page": 2,
+        "quote": "Delta passengers whose sailing is cancelled may move their ticket to the next sailing without an additional fare."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f054",
+    "category": "paraphrase",
+    "question": "Where can an Echo passenger get their money back after a cancelled crossing?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "terminal desk"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Echo_Ferry_Operations.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Echo_Ferry_Operations.pdf",
+        "page": 2,
+        "quote": "When an Echo sailing is cancelled, passengers may request a refund through the terminal desk."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f055",
+    "category": "table",
+    "question": "How many waiting seats are available at terminal FT-5C?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "55 seats"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Ferry_Terminal_Access.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Ferry_Terminal_Access.pdf",
+        "page": 2,
+        "quote": "FT-5C | 310 metres | 55 seats"
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f056",
+    "category": "ocr",
+    "question": "How many travellers were recorded as boarded in dispatch EF-712?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "86 boarded travellers"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Echo_Terminal_Log.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Echo_Terminal_Log.pdf",
+        "page": 2,
+        "quote": "The passenger manifest recorded 86 boarded travellers. The final manifest was filed at the terminal desk."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f057",
+    "category": "comparison",
+    "question": "Compare when boarding opens relative to departure for Delta and Echo ferries.",
+    "documents": [
+      "Delta_Ferry_Operations.pdf",
+      "Echo_Ferry_Operations.pdf"
+    ],
+    "compare": true,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "22 minutes"
+      ],
+      [
+        "35 minutes"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Delta_Ferry_Operations.pdf",
+        1
+      ],
+      [
+        "Echo_Ferry_Operations.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Delta_Ferry_Operations.pdf",
+        "page": 1,
+        "quote": "The Delta ferry begins boarding 22 minutes before the published departure. Boarding ends when the terminal attendant closes the gate."
+      },
+      {
+        "document": "Echo_Ferry_Operations.pdf",
+        "page": 1,
+        "quote": "The Echo ferry begins boarding 35 minutes before the published departure. Boarding gates may close earlier in bad weather."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": "Each answer must be attributed to its own source."
+  },
+  {
+    "id": "f058",
+    "category": "followup",
+    "question": "What is its luggage allowance?",
+    "documents": [
+      "Delta_Ferry_Operations.pdf",
+      "Echo_Ferry_Operations.pdf"
+    ],
+    "compare": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "When does boarding start for the Echo ferry?"
+      }
+    ],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "18 kilograms"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Echo_Ferry_Operations.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Echo_Ferry_Operations.pdf",
+        "page": 1,
+        "quote": "The Echo luggage allowance is 18 kilograms per passenger. The bicycle allowance is published separately."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f059",
+    "category": "unanswerable",
+    "question": "How many bicycles is each Echo passenger allowed to carry?",
+    "documents": [
+      "Delta_Ferry_Operations.pdf",
+      "Echo_Ferry_Operations.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Bicycle allowance is explicitly in a different document."
+  },
+  {
+    "id": "f060",
+    "category": "unanswerable",
+    "question": "How many walk-in enquiries were recorded for EF-712?",
+    "documents": [
+      "Echo_Terminal_Log.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Boarded traveller count is not enquiry count."
+  },
+  {
+    "id": "f061",
+    "category": "factual",
+    "question": "How many labelled microscopy patches did Copper train on?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "8,600 labelled",
+        "8600 labelled"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Copper_Image_Experiment.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Copper_Image_Experiment.pdf",
+        "page": 1,
+        "quote": "Copper trained a classifier on 8,600 labelled microscopy patches. The source images were separated by specimen before producing patches."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f062",
+    "category": "factual",
+    "question": "What is the input image width in the Tin experiment?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "192 pixels"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Tin_Image_Experiment.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Tin_Image_Experiment.pdf",
+        "page": 1,
+        "quote": "The Tin input image width was 192 pixels. Normalization used the training split."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f063",
+    "category": "paraphrase",
+    "question": "How was Copper's quality measure constructed so that common classes did not dominate?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "mean of the individual class F1 scores"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Copper_Image_Experiment.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Copper_Image_Experiment.pdf",
+        "page": 2,
+        "quote": "To reduce the effect of uneven class counts, Copper computed the arithmetic mean of the individual class F1 scores."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f064",
+    "category": "paraphrase",
+    "question": "How did Tin prevent closely related images leaking across partitions?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "same specimen in a single split"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Tin_Image_Experiment.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Tin_Image_Experiment.pdf",
+        "page": 2,
+        "quote": "Tin kept near-duplicate images from the same specimen in a single split to reduce contamination between training and evaluation."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f065",
+    "category": "table",
+    "question": "What is the resize width in configuration MC-19?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "224 px"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Microscopy_Batch_Parameters.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Microscopy_Batch_Parameters.pdf",
+        "page": 2,
+        "quote": "MC-19 | 34 examples | 224 px"
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f066",
+    "category": "ocr",
+    "question": "How many epochs did experiment TN-441 complete?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "47 training epochs"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Tin_Experiment_Notebook.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Tin_Experiment_Notebook.pdf",
+        "page": 2,
+        "quote": "Experiment TN-441 completed after 47 training epochs. The model checkpoint was copied to the experiment archive."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f067",
+    "category": "comparison",
+    "question": "Compare the held-out test macro F1 scores for Copper and Tin.",
+    "documents": [
+      "Copper_Image_Experiment.pdf",
+      "Tin_Image_Experiment.pdf"
+    ],
+    "compare": true,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "0.78"
+      ],
+      [
+        "0.84"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Copper_Image_Experiment.pdf",
+        2
+      ],
+      [
+        "Tin_Image_Experiment.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Copper_Image_Experiment.pdf",
+        "page": 2,
+        "quote": "The Copper test-set macro F1 score was 0.78. Validation scores were used only to choose the stopping point."
+      },
+      {
+        "document": "Tin_Image_Experiment.pdf",
+        "page": 2,
+        "quote": "The Tin test-set macro F1 score was 0.84. All reported scores use the held-out specimen partition."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": "Each answer must be attributed to its own source."
+  },
+  {
+    "id": "f068",
+    "category": "followup",
+    "question": "And what augmentation did it use during training?",
+    "documents": [
+      "Copper_Image_Experiment.pdf",
+      "Tin_Image_Experiment.pdf"
+    ],
+    "compare": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "What test score did Tin achieve?"
+      }
+    ],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "random crops"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Tin_Image_Experiment.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Tin_Image_Experiment.pdf",
+        "page": 1,
+        "quote": "The Tin training process used random crops during augmentation."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f069",
+    "category": "unanswerable",
+    "question": "What test macro F1 did Copper obtain under a different microscope?",
+    "documents": [
+      "Copper_Image_Experiment.pdf",
+      "Tin_Image_Experiment.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "The reported same-domain score does not establish cross-microscope performance."
+  },
+  {
+    "id": "f070",
+    "category": "unanswerable",
+    "question": "How many seconds of wall-clock training did TN-441 need?",
+    "documents": [
+      "Tin_Experiment_Notebook.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Epoch count is not elapsed time."
+  },
+  {
+    "id": "f071",
+    "category": "factual",
+    "question": "For purchase requests of how many units may the Flint shift supervisor approve the request?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "fewer than 9 units"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Flint_Store_Inventory_Policy.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Flint_Store_Inventory_Policy.pdf",
+        "page": 1,
+        "quote": "A Flint purchase request for fewer than 9 units can be approved by the shift supervisor."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f072",
+    "category": "factual",
+    "question": "How often does Slate perform physical inventory reconciliation?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "28 days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Slate_Store_Inventory_Policy.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Slate_Store_Inventory_Policy.pdf",
+        "page": 2,
+        "quote": "Slate performs a physical inventory reconciliation every 28 days. Receiving slips are compared with the ledger."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f073",
+    "category": "paraphrase",
+    "question": "Where does Flint put a delivery if its purchase reference is missing?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "unassigned receiving area"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Flint_Store_Inventory_Policy.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Flint_Store_Inventory_Policy.pdf",
+        "page": 2,
+        "quote": "If an incoming package lacks a purchase reference, Flint places it in the unassigned receiving area."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f074",
+    "category": "paraphrase",
+    "question": "What does Slate require before taking in a delivery without a purchase reference?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "establish the reference"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Slate_Store_Inventory_Policy.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Slate_Store_Inventory_Policy.pdf",
+        "page": 2,
+        "quote": "If an incoming package lacks a purchase reference, Slate asks the originating department to establish the reference before accepting delivery."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f075",
+    "category": "table",
+    "question": "What maximum load does bin BIN-63 support?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "81 kg"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Store_Bin_Assignment.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Store_Bin_Assignment.pdf",
+        "page": 2,
+        "quote": "BIN-63 | 81 kg | 4 shelves"
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f076",
+    "category": "ocr",
+    "question": "How many undamaged sleeves were accepted on slip FS-930?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "73 undamaged protective sleeves"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Flint_Receiving_Slip.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Flint_Receiving_Slip.pdf",
+        "page": 2,
+        "quote": "The receiving clerk accepted 73 undamaged protective sleeves. Damaged packages were counted separately."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f077",
+    "category": "comparison",
+    "question": "Compare the stock levels that trigger replenishment of standard consumables at Flint and Slate.",
+    "documents": [
+      "Flint_Store_Inventory_Policy.pdf",
+      "Slate_Store_Inventory_Policy.pdf"
+    ],
+    "compare": true,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "26 units"
+      ],
+      [
+        "41 units"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Flint_Store_Inventory_Policy.pdf",
+        1
+      ],
+      [
+        "Slate_Store_Inventory_Policy.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Flint_Store_Inventory_Policy.pdf",
+        "page": 1,
+        "quote": "The Flint store replenishes standard consumables when its remaining stock reaches 26 units."
+      },
+      {
+        "document": "Slate_Store_Inventory_Policy.pdf",
+        "page": 1,
+        "quote": "The Slate store replenishes standard consumables when its remaining stock reaches 41 units."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": "Each answer must be attributed to its own source."
+  },
+  {
+    "id": "f078",
+    "category": "followup",
+    "question": "How often does it reconcile physical inventory?",
+    "documents": [
+      "Flint_Store_Inventory_Policy.pdf",
+      "Slate_Store_Inventory_Policy.pdf"
+    ],
+    "compare": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "What stock level triggers replenishment at Flint?"
+      }
+    ],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "14 days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Flint_Store_Inventory_Policy.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Flint_Store_Inventory_Policy.pdf",
+        "page": 2,
+        "quote": "Flint performs a physical inventory reconciliation every 14 days. The receiving ledger is checked before discrepancies are reported."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f079",
+    "category": "unanswerable",
+    "question": "What is Flint's purchasing budget in credits for the current year?",
+    "documents": [
+      "Flint_Store_Inventory_Policy.pdf",
+      "Slate_Store_Inventory_Policy.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Quantity-based approval rules are not a budget."
+  },
+  {
+    "id": "f080",
+    "category": "unanswerable",
+    "question": "What unit price did the sleeves on FS-930 cost?",
+    "documents": [
+      "Flint_Receiving_Slip.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Invoice is not supplied; accepted quantity cannot establish the price."
+  },
+  {
+    "id": "f081",
+    "category": "factual",
+    "question": "What were Opal's total operating expenses in fiscal 2025?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "5.2 million credits"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Opal_Arts_Trust_Report.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Opal_Arts_Trust_Report.pdf",
+        "page": 1,
+        "quote": "The Opal 2025 total operating expenses were 5.2 million credits. Restricted donations are tracked in a separate reconciliation."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f082",
+    "category": "factual",
+    "question": "How many community sessions did Pearl complete in fiscal 2025?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "91 completed"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Pearl_Arts_Trust_Report.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Pearl_Arts_Trust_Report.pdf",
+        "page": 1,
+        "quote": "Pearl recorded 91 completed community sessions during the year."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f083",
+    "category": "paraphrase",
+    "question": "How did Opal remove the need to register separately at individual venues?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "single central desk"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Opal_Arts_Trust_Report.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Opal_Arts_Trust_Report.pdf",
+        "page": 2,
+        "quote": "Opal moved registration to a single central desk so that applicants no longer submitted forms to each venue."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f084",
+    "category": "paraphrase",
+    "question": "What amount has Pearl set aside, not spent yet, for upgrading venues in fiscal 2026?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "2.3 million credits"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Pearl_Arts_Trust_Report.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Pearl_Arts_Trust_Report.pdf",
+        "page": 2,
+        "quote": "The Pearl board earmarked 2.3 million credits for venue improvements in fiscal 2026. Actual payments will be reported later."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f085",
+    "category": "table",
+    "question": "What was the approved allocation for grant AG-32?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "86,000 credits",
+        "86000 credits"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Arts_Programme_Grant_Register.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Arts_Programme_Grant_Register.pdf",
+        "page": 2,
+        "quote": "AG-32 | 86,000 credits | 8 months"
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f086",
+    "category": "factual",
+    "question": "How many additional workshop sessions did committee OP-404 approve in the pilot?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "19 additional workshop sessions"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Opal_Public_Session_Minutes.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Opal_Public_Session_Minutes.pdf",
+        "page": 2,
+        "quote": "The committee approved a pilot with 19 additional workshop sessions. The pilot would be reviewed after the next reporting cycle."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f087",
+    "category": "comparison",
+    "question": "Compare programme income for Opal and Pearl in fiscal 2025.",
+    "documents": [
+      "Opal_Arts_Trust_Report.pdf",
+      "Pearl_Arts_Trust_Report.pdf"
+    ],
+    "compare": true,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "7.8 million credits"
+      ],
+      [
+        "9.6 million credits"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Opal_Arts_Trust_Report.pdf",
+        1
+      ],
+      [
+        "Pearl_Arts_Trust_Report.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Opal_Arts_Trust_Report.pdf",
+        "page": 1,
+        "quote": "Opal reported 7.8 million credits in programme income for fiscal 2025. All values use a fictional accounting unit."
+      },
+      {
+        "document": "Pearl_Arts_Trust_Report.pdf",
+        "page": 1,
+        "quote": "Pearl reported 9.6 million credits in programme income for fiscal 2025. Values use fictional accounting units."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": "Each answer must be attributed to its own source."
+  },
+  {
+    "id": "f088",
+    "category": "followup",
+    "question": "And what did it earmark for venue improvements in fiscal 2026?",
+    "documents": [
+      "Opal_Arts_Trust_Report.pdf",
+      "Pearl_Arts_Trust_Report.pdf"
+    ],
+    "compare": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "What programme income did Opal report in fiscal 2025?"
+      }
+    ],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "1.4 million credits"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Opal_Arts_Trust_Report.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Opal_Arts_Trust_Report.pdf",
+        "page": 2,
+        "quote": "The Opal board earmarked 1.4 million credits for venue improvements in fiscal 2026. This allocation is not expenditure already incurred."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f089",
+    "category": "unanswerable",
+    "question": "What was Pearl's actual amount paid for venue improvements during fiscal 2026?",
+    "documents": [
+      "Opal_Arts_Trust_Report.pdf",
+      "Pearl_Arts_Trust_Report.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Planned allocation is not actual payments."
+  },
+  {
+    "id": "f090",
+    "category": "unanswerable",
+    "question": "What is the amount of restricted donations received by Opal in fiscal 2025?",
+    "documents": [
+      "Opal_Arts_Trust_Report.pdf",
+      "Pearl_Arts_Trust_Report.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Restricted donations are tracked separately without amount."
+  },
+  {
+    "id": "f091",
+    "category": "factual",
+    "question": "How far in advance may Cobalt Hall be booked?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "42 days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Cobalt_Community_Hall_Rules.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Cobalt_Community_Hall_Rules.pdf",
+        "page": 1,
+        "quote": "A Cobalt booking can be made up to 42 days ahead of the requested date. New requests are processed during office hours."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f092",
+    "category": "factual",
+    "question": "How early must an Indigo booking be cancelled to avoid a fee?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "96 hours"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Indigo_Community_Hall_Rules.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Indigo_Community_Hall_Rules.pdf",
+        "page": 2,
+        "quote": "An Indigo booking can be cancelled without a fee up to 96 hours before its start time."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f093",
+    "category": "paraphrase",
+    "question": "Who receives Cobalt renters' keys when they finish using the premises?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "concierge"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Cobalt_Community_Hall_Rules.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Cobalt_Community_Hall_Rules.pdf",
+        "page": 2,
+        "quote": "Cobalt renters must return the room key to the concierge before leaving the building."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f094",
+    "category": "paraphrase",
+    "question": "How do people using Indigo give back the key when they go home?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "electronic key cabinet"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Indigo_Community_Hall_Rules.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Indigo_Community_Hall_Rules.pdf",
+        "page": 2,
+        "quote": "Indigo renters return their room key through the electronic key cabinet next to the exit."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f095",
+    "category": "table",
+    "question": "What is the refundable deposit for equipment kit EQ-72?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "35 credits"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Community_Hall_Equipment_List.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Community_Hall_Equipment_List.pdf",
+        "page": 2,
+        "quote": "EQ-72 | 9 panels | 35 credits"
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f096",
+    "category": "factual",
+    "question": "How many occupied seats did the IH-807 supervisor count?",
+    "documents": [],
+    "compare": false,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "104 occupied seats"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Indigo_Event_Completion_Record.pdf",
+        2
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Indigo_Event_Completion_Record.pdf",
+        "page": 2,
+        "quote": "The supervisor counted 104 occupied seats shortly before the event ended."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f097",
+    "category": "comparison",
+    "question": "Compare the standard seating capacity of Cobalt Hall and Indigo Hall.",
+    "documents": [
+      "Cobalt_Community_Hall_Rules.pdf",
+      "Indigo_Community_Hall_Rules.pdf"
+    ],
+    "compare": true,
+    "history": [],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "84 people"
+      ],
+      [
+        "116 people"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Cobalt_Community_Hall_Rules.pdf",
+        1
+      ],
+      [
+        "Indigo_Community_Hall_Rules.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Cobalt_Community_Hall_Rules.pdf",
+        "page": 1,
+        "quote": "Cobalt Hall has a seating capacity of 84 people in its standard layout."
+      },
+      {
+        "document": "Indigo_Community_Hall_Rules.pdf",
+        "page": 1,
+        "quote": "Indigo Hall has a seating capacity of 116 people in its standard layout."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": "Each answer must be attributed to its own source."
+  },
+  {
+    "id": "f098",
+    "category": "followup",
+    "question": "And how far ahead can I book it?",
+    "documents": [
+      "Cobalt_Community_Hall_Rules.pdf",
+      "Indigo_Community_Hall_Rules.pdf"
+    ],
+    "compare": false,
+    "history": [
+      {
+        "role": "user",
+        "content": "What is the Indigo Hall seating capacity?"
+      }
+    ],
+    "refuse": false,
+    "answer_groups": [
+      [
+        "63 days"
+      ]
+    ],
+    "gold_pages": [
+      [
+        "Indigo_Community_Hall_Rules.pdf",
+        1
+      ]
+    ],
+    "gold_evidence": [
+      {
+        "document": "Indigo_Community_Hall_Rules.pdf",
+        "page": 1,
+        "quote": "An Indigo booking can be made up to 63 days ahead of the requested date. Requests are confirmed by email."
+      }
+    ],
+    "forbidden_phrases": [],
+    "note": ""
+  },
+  {
+    "id": "f099",
+    "category": "unanswerable",
+    "question": "What is the hourly rental price for Cobalt Hall?",
+    "documents": [
+      "Cobalt_Community_Hall_Rules.pdf",
+      "Indigo_Community_Hall_Rules.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Cancellation windows and capacities do not give rental price."
+  },
+  {
+    "id": "f100",
+    "category": "unanswerable",
+    "question": "How much did attendees pay for the booking IH-807?",
+    "documents": [
+      "Indigo_Event_Completion_Record.pdf"
+    ],
+    "compare": false,
+    "history": [],
+    "refuse": true,
+    "answer_groups": [],
+    "gold_pages": [],
+    "gold_evidence": [],
+    "forbidden_phrases": [],
+    "note": "Receipt is separate and the attendance fee is not recorded."
+  }
+]

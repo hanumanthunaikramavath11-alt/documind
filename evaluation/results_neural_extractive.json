@@ -1,0 +1,2611 @@
+{
+  "profile": "standard",
+  "extractive_override": true,
+  "k": 3,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "indexing_ms": 11566.82,
+  "documents": 4,
+  "chunks": 12,
+  "configuration": {
+    "embedding": "sentence-transformers:sentence-transformers/all-MiniLM-L6-v2",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "generator": "exact quotation",
+    "threads": 4
+  },
+  "case_ids": [
+    "q01",
+    "q02",
+    "q03",
+    "q04",
+    "q05",
+    "q06",
+    "q07",
+    "q08",
+    "q09",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14",
+    "q15",
+    "q16",
+    "q17",
+    "q18",
+    "q19",
+    "q20"
+  ],
+  "complete": true,
+  "results": {
+    "semantic": {
+      "metrics": {
+        "questions": 20,
+        "answerable": 16,
+        "negative_questions": 4,
+        "retrieval_accuracy_hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "mrr_at_k": 0.9375,
+        "answer_correctness": 0.9,
+        "answerable_correctness": 0.9375,
+        "citation_accuracy_precision": 0.8947,
+        "citation_quote_accuracy": 1.0,
+        "unsupported_claim_rate_proxy": 0.1053,
+        "refusal_accuracy": 0.95,
+        "negative_refusal_recall": 0.75,
+        "mean_latency_ms": 78.38,
+        "median_latency_ms": 45.63,
+        "p95_latency_ms": 192.44,
+        "citations": 19,
+        "withheld_claims": 0,
+        "delivered_claims": 19
+      },
+      "cases": [
+        {
+          "id": "q01",
+          "question": "What is the Aurora A2 battery capacity?",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Aurora A2 battery capacity is 4500 mAh. [Aurora_Handbook.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 33.44,
+          "claim_details": [
+            {
+              "text": "The Aurora A2 battery capacity is 4500 mAh.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:1:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Aurora A2 battery capacity is 4500 mAh.",
+                  "passage": "Aurora A2 | Product handbook\n\nThe Aurora A2 battery capacity is 4500 mAh.\n\nThe Aurora A2 operating time is 18 hours per charge.\n\nThe device can be charged with a USB-C cable.\n\nIt weighs 190 grams and includes a two-year hardware warranty.",
+                  "start": 30,
+                  "end": 73
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q02",
+          "question": "What is the Boreal B4 battery capacity?",
+          "gold_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Boreal B4 battery capacity is 5200 mAh. [Boreal_Handbook.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 41.55,
+          "claim_details": [
+            {
+              "text": "The Boreal B4 battery capacity is 5200 mAh.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Boreal B4 battery capacity is 5200 mAh.",
+                  "passage": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+                  "start": 30,
+                  "end": 73
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q03",
+          "question": "What is the Aurora A2 return period?",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Aurora A2 return period is 30 calendar days from purchase. [Aurora_Handbook.pdf, p. 3]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "latency_ms": 29.28,
+          "claim_details": [
+            {
+              "text": "The Aurora A2 return period is 30 calendar days from purchase.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:3:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 3,
+                  "quote": "The Aurora A2 return period is 30 calendar days from purchase.",
+                  "passage": "Aurora A2 | Service policy\n\nThe Aurora A2 return period is 30 calendar days from purchase.\n\nFor a warranty claim, customers must provide the original receipt.\n\nScreen damage from accidental drops is excluded from coverage.",
+                  "start": 28,
+                  "end": 90
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q04",
+          "question": "Which water resistance rating does Boreal B4 have?",
+          "gold_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The water resistance rating is IP68. [Boreal_Handbook.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 76.42,
+          "claim_details": [
+            {
+              "text": "The water resistance rating is IP68.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:2:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 2,
+                  "quote": "The water resistance rating is IP68.",
+                  "passage": "Boreal B4 | Connectivity\n\nBoreal B4 uses Bluetooth 5.2 and supports the Glacier mobile app.\n\nThe water resistance rating is IP68.\n\nThe operating temperature range is -10 to 45 degrees Celsius.\n\nThe internal storage capacity is 128 GB.",
+                  "start": 93,
+                  "end": 129
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q05",
+          "question": "How long are Nimbus audit logs retained?",
+          "gold_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "Audit logs are retained for 90 days. [Nimbus_Operations.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 103.25,
+          "claim_details": [
+            {
+              "text": "Audit logs are retained for 90 days.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:1:0",
+                  "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                  "document_name": "Nimbus_Operations.pdf",
+                  "page": 1,
+                  "quote": "Audit logs are retained for 90 days.",
+                  "passage": "Nimbus | Operations manual\n\nThe Nimbus platform uses AES-256 encryption for stored documents.\n\nAudit logs are retained for 90 days.\n\nAdministrator accounts require two-factor authentication.\n\nThe support queue responds to urgent incidents within 2 hours.",
+                  "start": 95,
+                  "end": 131
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q06",
+          "question": "What is the Nimbus recovery time objective?",
+          "gold_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              3
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The recovery time objective is 4 hours. [Nimbus_Operations.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 192.44,
+          "claim_details": [
+            {
+              "text": "The recovery time objective is 4 hours.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:2:0",
+                  "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                  "document_name": "Nimbus_Operations.pdf",
+                  "page": 2,
+                  "quote": "The recovery time objective is 4 hours.",
+                  "passage": "Nimbus | Backup policy\n\nThe backup process runs every 6 hours.\n\nBackup snapshots are stored for 30 days.\n\nThe recovery time objective is 4 hours.\n\nThe recovery point objective is 1 hour.",
+                  "start": 106,
+                  "end": 145
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q07",
+          "question": "What is the Nimbus recovery point objective?",
+          "gold_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The recovery point objective is 1 hour. [Nimbus_Operations.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 36.99,
+          "claim_details": [
+            {
+              "text": "The recovery point objective is 1 hour.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:2:0",
+                  "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                  "document_name": "Nimbus_Operations.pdf",
+                  "page": 2,
+                  "quote": "The recovery point objective is 1 hour.",
+                  "passage": "Nimbus | Backup policy\n\nThe backup process runs every 6 hours.\n\nBackup snapshots are stored for 30 days.\n\nThe recovery time objective is 4 hours.\n\nThe recovery point objective is 1 hour.",
+                  "start": 147,
+                  "end": 186
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q08",
+          "question": "How frequently does the backup process run?",
+          "gold_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Atlas_Research.pdf",
+              3
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The backup process runs every 6 hours. [Nimbus_Operations.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 103.48,
+          "claim_details": [
+            {
+              "text": "The backup process runs every 6 hours.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:2:0",
+                  "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                  "document_name": "Nimbus_Operations.pdf",
+                  "page": 2,
+                  "quote": "The backup process runs every 6 hours.",
+                  "passage": "Nimbus | Backup policy\n\nThe backup process runs every 6 hours.\n\nBackup snapshots are stored for 30 days.\n\nThe recovery time objective is 4 hours.\n\nThe recovery point objective is 1 hour.",
+                  "start": 24,
+                  "end": 62
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q09",
+          "question": "How many adult volunteers did the Atlas trial recruit?",
+          "gold_pages": [
+            [
+              "Atlas_Research.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Atlas_Research.pdf",
+              1
+            ],
+            [
+              "Atlas_Research.pdf",
+              2
+            ],
+            [
+              "Atlas_Research.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Atlas research trial recruited 120 adult volunteers. [Atlas_Research.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Atlas_Research.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 32.49,
+          "claim_details": [
+            {
+              "text": "The Atlas research trial recruited 120 adult volunteers.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810:1:0",
+                  "document_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810",
+                  "document_name": "Atlas_Research.pdf",
+                  "page": 1,
+                  "quote": "The Atlas research trial recruited 120 adult volunteers.",
+                  "passage": "Atlas | Research trial\n\nThe Atlas research trial recruited 120 adult volunteers.\n\nThe trial duration was 8 weeks.\n\nParticipants completed a weekly survey.\n\nThe trial was conducted at three research sites.",
+                  "start": 24,
+                  "end": 80
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q10",
+          "question": "What was the Atlas trial completion rate?",
+          "gold_pages": [
+            [
+              "Atlas_Research.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Atlas_Research.pdf",
+              2
+            ],
+            [
+              "Atlas_Research.pdf",
+              1
+            ],
+            [
+              "Atlas_Research.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Atlas trial completion rate was 92 percent. [Atlas_Research.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Atlas_Research.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 46.85,
+          "claim_details": [
+            {
+              "text": "The Atlas trial completion rate was 92 percent.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810:2:0",
+                  "document_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810",
+                  "document_name": "Atlas_Research.pdf",
+                  "page": 2,
+                  "quote": "The Atlas trial completion rate was 92 percent.",
+                  "passage": "Atlas | Results\n\nThe Atlas trial completion rate was 92 percent.\n\nThe median survey response time was 6 minutes.\n\nThe trial recorded 110 completed participants.",
+                  "start": 17,
+                  "end": 64
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q11",
+          "question": "What is the Atlas research data retention period?",
+          "gold_pages": [
+            [
+              "Atlas_Research.pdf",
+              3
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Atlas_Research.pdf",
+              3
+            ],
+            [
+              "Atlas_Research.pdf",
+              2
+            ],
+            [
+              "Atlas_Research.pdf",
+              1
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Atlas research data retention period is 180 days. [Atlas_Research.pdf, p. 3]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Atlas_Research.pdf",
+              3
+            ]
+          ],
+          "latency_ms": 44.41,
+          "claim_details": [
+            {
+              "text": "The Atlas research data retention period is 180 days.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810:3:0",
+                  "document_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810",
+                  "document_name": "Atlas_Research.pdf",
+                  "page": 3,
+                  "quote": "The Atlas research data retention period is 180 days.",
+                  "passage": "Atlas | Data storage\n\nThe Atlas research data retention period is 180 days.\n\nAnonymized survey data is stored in an encrypted repository.\n\nOnly the research lead can approve exports.",
+                  "start": 22,
+                  "end": 75
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q12",
+          "question": "What is the Aurora internal storage capacity?",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 0.5,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The internal storage capacity is 64 GB. [Aurora_Handbook.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 30.86,
+          "claim_details": [
+            {
+              "text": "The internal storage capacity is 64 GB.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:2:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 2,
+                  "quote": "The internal storage capacity is 64 GB.",
+                  "passage": "Aurora A2 | Connectivity\n\nAurora A2 uses Bluetooth 5.3 and supports the Nimbus mobile app.\n\nThe water resistance rating is IP67.\n\nThe operating temperature range is 0 to 40 degrees Celsius.\n\nThe internal storage capacity is 64 GB.",
+                  "start": 191,
+                  "end": 230
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q13",
+          "question": "Compare operating time per charge.",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Aurora A2 operating time is 18 hours per charge. [Aurora_Handbook.pdf, p. 1]\n\nThe Boreal B4 operating time is 24 hours per charge. [Boreal_Handbook.pdf, p. 1]",
+          "claims": 2,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 2,
+          "correct_citations": 2,
+          "literal_citations": 2,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 34.4,
+          "claim_details": [
+            {
+              "text": "The Aurora A2 operating time is 18 hours per charge.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:1:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Aurora A2 operating time is 18 hours per charge.",
+                  "passage": "Aurora A2 | Product handbook\n\nThe Aurora A2 battery capacity is 4500 mAh.\n\nThe Aurora A2 operating time is 18 hours per charge.\n\nThe device can be charged with a USB-C cable.\n\nIt weighs 190 grams and includes a two-year hardware warranty.",
+                  "start": 75,
+                  "end": 127
+                }
+              ],
+              "entailment": 1.0
+            },
+            {
+              "text": "The Boreal B4 operating time is 24 hours per charge.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Boreal B4 operating time is 24 hours per charge.",
+                  "passage": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+                  "start": 75,
+                  "end": 127
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q14",
+          "question": "Compare the return period.",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Aurora A2 return period is 30 calendar days from purchase. [Aurora_Handbook.pdf, p. 3]\n\nThe Boreal B4 return period is 14 calendar days from purchase. [Boreal_Handbook.pdf, p. 3]",
+          "claims": 2,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 2,
+          "correct_citations": 2,
+          "literal_citations": 2,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "latency_ms": 50.88,
+          "claim_details": [
+            {
+              "text": "The Aurora A2 return period is 30 calendar days from purchase.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:3:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 3,
+                  "quote": "The Aurora A2 return period is 30 calendar days from purchase.",
+                  "passage": "Aurora A2 | Service policy\n\nThe Aurora A2 return period is 30 calendar days from purchase.\n\nFor a warranty claim, customers must provide the original receipt.\n\nScreen damage from accidental drops is excluded from coverage.",
+                  "start": 28,
+                  "end": 90
+                }
+              ],
+              "entailment": 1.0
+            },
+            {
+              "text": "The Boreal B4 return period is 14 calendar days from purchase.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:3:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 3,
+                  "quote": "The Boreal B4 return period is 14 calendar days from purchase.",
+                  "passage": "Boreal B4 | Service policy\n\nThe Boreal B4 return period is 14 calendar days from purchase.\n\nFor a warranty claim, customers must provide the serial number and receipt.\n\nDamage from unauthorized modifications is excluded from coverage.",
+                  "start": 28,
+                  "end": 90
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q15",
+          "question": "What is its battery capacity?",
+          "gold_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Boreal B4 battery capacity is 5200 mAh. [Boreal_Handbook.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 35.95,
+          "claim_details": [
+            {
+              "text": "The Boreal B4 battery capacity is 5200 mAh.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Boreal B4 battery capacity is 5200 mAh.",
+                  "passage": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+                  "start": 30,
+                  "end": 73
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q16",
+          "question": "What is the population of Argentina?",
+          "gold_pages": [],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": false,
+          "recall": 0,
+          "rr": 0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": true,
+          "answer": "I could not find sufficient verified evidence in the selected documents to answer this question.",
+          "claims": 0,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 0,
+          "correct_citations": 0,
+          "literal_citations": 0,
+          "citation_pages": [],
+          "latency_ms": 29.77,
+          "claim_details": [],
+          "rejected_details": []
+        },
+        {
+          "id": "q17",
+          "question": "Who won the 2030 interplanetary chess championship?",
+          "gold_pages": [],
+          "retrieved_pages": [
+            [
+              "Atlas_Research.pdf",
+              2
+            ],
+            [
+              "Atlas_Research.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ]
+          ],
+          "hit": false,
+          "recall": 0,
+          "rr": 0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": true,
+          "answer": "I could not find sufficient verified evidence in the selected documents to answer this question.",
+          "claims": 0,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 0,
+          "correct_citations": 0,
+          "literal_citations": 0,
+          "citation_pages": [],
+          "latency_ms": 298.61,
+          "claim_details": [],
+          "rejected_details": []
+        },
+        {
+          "id": "q18",
+          "question": "What is the exact purchase price of the Aurora A2?",
+          "gold_pages": [],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": false,
+          "recall": 0,
+          "rr": 0,
+          "correct": false,
+          "refusal_correct": false,
+          "refused": false,
+          "answer": "The Aurora A2 return period is 30 calendar days from purchase. [Aurora_Handbook.pdf, p. 3]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 1,
+          "citations": 1,
+          "correct_citations": 0,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "latency_ms": 52.05,
+          "claim_details": [
+            {
+              "text": "The Aurora A2 return period is 30 calendar days from purchase.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:3:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 3,
+                  "quote": "The Aurora A2 return period is 30 calendar days from purchase.",
+                  "passage": "Aurora A2 | Service policy\n\nThe Aurora A2 return period is 30 calendar days from purchase.\n\nFor a warranty claim, customers must provide the original receipt.\n\nScreen damage from accidental drops is excluded from coverage.",
+                  "start": 28,
+                  "end": 90
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q19",
+          "question": "What cloud region hosts the Nimbus disaster recovery servers?",
+          "gold_pages": [],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": false,
+          "recall": 0,
+          "rr": 0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": true,
+          "answer": "I could not find sufficient verified evidence in the selected documents to answer this question.",
+          "claims": 0,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 0,
+          "correct_citations": 0,
+          "literal_citations": 0,
+          "citation_pages": [],
+          "latency_ms": 157.78,
+          "claim_details": [],
+          "rejected_details": []
+        },
+        {
+          "id": "q20",
+          "question": "What is Boreal B4's warranty duration?",
+          "gold_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 0.5,
+          "correct": false,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "Boreal B4 | Service policy [Boreal_Handbook.pdf, p. 3]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 1,
+          "citations": 1,
+          "correct_citations": 0,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "latency_ms": 136.64,
+          "claim_details": [
+            {
+              "text": "Boreal B4 | Service policy",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:3:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 3,
+                  "quote": "Boreal B4 | Service policy",
+                  "passage": "Boreal B4 | Service policy\n\nThe Boreal B4 return period is 14 calendar days from purchase.\n\nFor a warranty claim, customers must provide the serial number and receipt.\n\nDamage from unauthorized modifications is excluded from coverage.",
+                  "start": 0,
+                  "end": 26
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "questions": 20,
+        "answerable": 16,
+        "negative_questions": 4,
+        "retrieval_accuracy_hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "mrr_at_k": 0.9688,
+        "answer_correctness": 0.9,
+        "answerable_correctness": 0.9375,
+        "citation_accuracy_precision": 0.8947,
+        "citation_quote_accuracy": 1.0,
+        "unsupported_claim_rate_proxy": 0.1053,
+        "refusal_accuracy": 0.95,
+        "negative_refusal_recall": 0.75,
+        "mean_latency_ms": 1208.9,
+        "median_latency_ms": 790.77,
+        "p95_latency_ms": 3494.89,
+        "citations": 19,
+        "withheld_claims": 0,
+        "delivered_claims": 19
+      },
+      "cases": [
+        {
+          "id": "q01",
+          "question": "What is the Aurora A2 battery capacity?",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Aurora A2 battery capacity is 4500 mAh. [Aurora_Handbook.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 488.84,
+          "claim_details": [
+            {
+              "text": "The Aurora A2 battery capacity is 4500 mAh.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:1:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Aurora A2 battery capacity is 4500 mAh.",
+                  "passage": "Aurora A2 | Product handbook\n\nThe Aurora A2 battery capacity is 4500 mAh.\n\nThe Aurora A2 operating time is 18 hours per charge.\n\nThe device can be charged with a USB-C cable.\n\nIt weighs 190 grams and includes a two-year hardware warranty.",
+                  "start": 30,
+                  "end": 73
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q02",
+          "question": "What is the Boreal B4 battery capacity?",
+          "gold_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Boreal B4 battery capacity is 5200 mAh. [Boreal_Handbook.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 810.28,
+          "claim_details": [
+            {
+              "text": "The Boreal B4 battery capacity is 5200 mAh.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Boreal B4 battery capacity is 5200 mAh.",
+                  "passage": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+                  "start": 30,
+                  "end": 73
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q03",
+          "question": "What is the Aurora A2 return period?",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Aurora A2 return period is 30 calendar days from purchase. [Aurora_Handbook.pdf, p. 3]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "latency_ms": 337.64,
+          "claim_details": [
+            {
+              "text": "The Aurora A2 return period is 30 calendar days from purchase.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:3:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 3,
+                  "quote": "The Aurora A2 return period is 30 calendar days from purchase.",
+                  "passage": "Aurora A2 | Service policy\n\nThe Aurora A2 return period is 30 calendar days from purchase.\n\nFor a warranty claim, customers must provide the original receipt.\n\nScreen damage from accidental drops is excluded from coverage.",
+                  "start": 28,
+                  "end": 90
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q04",
+          "question": "Which water resistance rating does Boreal B4 have?",
+          "gold_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The water resistance rating is IP68. [Boreal_Handbook.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 446.92,
+          "claim_details": [
+            {
+              "text": "The water resistance rating is IP68.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:2:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 2,
+                  "quote": "The water resistance rating is IP68.",
+                  "passage": "Boreal B4 | Connectivity\n\nBoreal B4 uses Bluetooth 5.2 and supports the Glacier mobile app.\n\nThe water resistance rating is IP68.\n\nThe operating temperature range is -10 to 45 degrees Celsius.\n\nThe internal storage capacity is 128 GB.",
+                  "start": 93,
+                  "end": 129
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q05",
+          "question": "How long are Nimbus audit logs retained?",
+          "gold_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "Audit logs are retained for 90 days. [Nimbus_Operations.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 739.27,
+          "claim_details": [
+            {
+              "text": "Audit logs are retained for 90 days.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:1:0",
+                  "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                  "document_name": "Nimbus_Operations.pdf",
+                  "page": 1,
+                  "quote": "Audit logs are retained for 90 days.",
+                  "passage": "Nimbus | Operations manual\n\nThe Nimbus platform uses AES-256 encryption for stored documents.\n\nAudit logs are retained for 90 days.\n\nAdministrator accounts require two-factor authentication.\n\nThe support queue responds to urgent incidents within 2 hours.",
+                  "start": 95,
+                  "end": 131
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q06",
+          "question": "What is the Nimbus recovery time objective?",
+          "gold_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              3
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The recovery time objective is 4 hours. [Nimbus_Operations.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 832.71,
+          "claim_details": [
+            {
+              "text": "The recovery time objective is 4 hours.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:2:0",
+                  "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                  "document_name": "Nimbus_Operations.pdf",
+                  "page": 2,
+                  "quote": "The recovery time objective is 4 hours.",
+                  "passage": "Nimbus | Backup policy\n\nThe backup process runs every 6 hours.\n\nBackup snapshots are stored for 30 days.\n\nThe recovery time objective is 4 hours.\n\nThe recovery point objective is 1 hour.",
+                  "start": 106,
+                  "end": 145
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q07",
+          "question": "What is the Nimbus recovery point objective?",
+          "gold_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The recovery point objective is 1 hour. [Nimbus_Operations.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 361.74,
+          "claim_details": [
+            {
+              "text": "The recovery point objective is 1 hour.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:2:0",
+                  "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                  "document_name": "Nimbus_Operations.pdf",
+                  "page": 2,
+                  "quote": "The recovery point objective is 1 hour.",
+                  "passage": "Nimbus | Backup policy\n\nThe backup process runs every 6 hours.\n\nBackup snapshots are stored for 30 days.\n\nThe recovery time objective is 4 hours.\n\nThe recovery point objective is 1 hour.",
+                  "start": 147,
+                  "end": 186
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q08",
+          "question": "How frequently does the backup process run?",
+          "gold_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Atlas_Research.pdf",
+              3
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The backup process runs every 6 hours. [Nimbus_Operations.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 1749.74,
+          "claim_details": [
+            {
+              "text": "The backup process runs every 6 hours.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:2:0",
+                  "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                  "document_name": "Nimbus_Operations.pdf",
+                  "page": 2,
+                  "quote": "The backup process runs every 6 hours.",
+                  "passage": "Nimbus | Backup policy\n\nThe backup process runs every 6 hours.\n\nBackup snapshots are stored for 30 days.\n\nThe recovery time objective is 4 hours.\n\nThe recovery point objective is 1 hour.",
+                  "start": 24,
+                  "end": 62
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q09",
+          "question": "How many adult volunteers did the Atlas trial recruit?",
+          "gold_pages": [
+            [
+              "Atlas_Research.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Atlas_Research.pdf",
+              1
+            ],
+            [
+              "Atlas_Research.pdf",
+              2
+            ],
+            [
+              "Atlas_Research.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Atlas research trial recruited 120 adult volunteers. [Atlas_Research.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Atlas_Research.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 1920.16,
+          "claim_details": [
+            {
+              "text": "The Atlas research trial recruited 120 adult volunteers.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810:1:0",
+                  "document_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810",
+                  "document_name": "Atlas_Research.pdf",
+                  "page": 1,
+                  "quote": "The Atlas research trial recruited 120 adult volunteers.",
+                  "passage": "Atlas | Research trial\n\nThe Atlas research trial recruited 120 adult volunteers.\n\nThe trial duration was 8 weeks.\n\nParticipants completed a weekly survey.\n\nThe trial was conducted at three research sites.",
+                  "start": 24,
+                  "end": 80
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q10",
+          "question": "What was the Atlas trial completion rate?",
+          "gold_pages": [
+            [
+              "Atlas_Research.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Atlas_Research.pdf",
+              2
+            ],
+            [
+              "Atlas_Research.pdf",
+              1
+            ],
+            [
+              "Atlas_Research.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Atlas trial completion rate was 92 percent. [Atlas_Research.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Atlas_Research.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 699.29,
+          "claim_details": [
+            {
+              "text": "The Atlas trial completion rate was 92 percent.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810:2:0",
+                  "document_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810",
+                  "document_name": "Atlas_Research.pdf",
+                  "page": 2,
+                  "quote": "The Atlas trial completion rate was 92 percent.",
+                  "passage": "Atlas | Results\n\nThe Atlas trial completion rate was 92 percent.\n\nThe median survey response time was 6 minutes.\n\nThe trial recorded 110 completed participants.",
+                  "start": 17,
+                  "end": 64
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q11",
+          "question": "What is the Atlas research data retention period?",
+          "gold_pages": [
+            [
+              "Atlas_Research.pdf",
+              3
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Atlas_Research.pdf",
+              3
+            ],
+            [
+              "Atlas_Research.pdf",
+              1
+            ],
+            [
+              "Atlas_Research.pdf",
+              2
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Atlas research data retention period is 180 days. [Atlas_Research.pdf, p. 3]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Atlas_Research.pdf",
+              3
+            ]
+          ],
+          "latency_ms": 2529.05,
+          "claim_details": [
+            {
+              "text": "The Atlas research data retention period is 180 days.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810:3:0",
+                  "document_id": "754ec7f0cf54cff372a08b9a97f3ce328ed665c20dc08b4713cc0092d5126810",
+                  "document_name": "Atlas_Research.pdf",
+                  "page": 3,
+                  "quote": "The Atlas research data retention period is 180 days.",
+                  "passage": "Atlas | Data storage\n\nThe Atlas research data retention period is 180 days.\n\nAnonymized survey data is stored in an encrypted repository.\n\nOnly the research lead can approve exports.",
+                  "start": 22,
+                  "end": 75
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q12",
+          "question": "What is the Aurora internal storage capacity?",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The internal storage capacity is 64 GB. [Aurora_Handbook.pdf, p. 2]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "latency_ms": 512.6,
+          "claim_details": [
+            {
+              "text": "The internal storage capacity is 64 GB.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:2:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 2,
+                  "quote": "The internal storage capacity is 64 GB.",
+                  "passage": "Aurora A2 | Connectivity\n\nAurora A2 uses Bluetooth 5.3 and supports the Nimbus mobile app.\n\nThe water resistance rating is IP67.\n\nThe operating temperature range is 0 to 40 degrees Celsius.\n\nThe internal storage capacity is 64 GB.",
+                  "start": 191,
+                  "end": 230
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q13",
+          "question": "Compare operating time per charge.",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Aurora A2 operating time is 18 hours per charge. [Aurora_Handbook.pdf, p. 1]\n\nThe Boreal B4 operating time is 24 hours per charge. [Boreal_Handbook.pdf, p. 1]",
+          "claims": 2,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 2,
+          "correct_citations": 2,
+          "literal_citations": 2,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 1246.01,
+          "claim_details": [
+            {
+              "text": "The Aurora A2 operating time is 18 hours per charge.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:1:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Aurora A2 operating time is 18 hours per charge.",
+                  "passage": "Aurora A2 | Product handbook\n\nThe Aurora A2 battery capacity is 4500 mAh.\n\nThe Aurora A2 operating time is 18 hours per charge.\n\nThe device can be charged with a USB-C cable.\n\nIt weighs 190 grams and includes a two-year hardware warranty.",
+                  "start": 75,
+                  "end": 127
+                }
+              ],
+              "entailment": 1.0
+            },
+            {
+              "text": "The Boreal B4 operating time is 24 hours per charge.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Boreal B4 operating time is 24 hours per charge.",
+                  "passage": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+                  "start": 75,
+                  "end": 127
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q14",
+          "question": "Compare the return period.",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Aurora A2 return period is 30 calendar days from purchase. [Aurora_Handbook.pdf, p. 3]\n\nThe Boreal B4 return period is 14 calendar days from purchase. [Boreal_Handbook.pdf, p. 3]",
+          "claims": 2,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 2,
+          "correct_citations": 2,
+          "literal_citations": 2,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "latency_ms": 3494.89,
+          "claim_details": [
+            {
+              "text": "The Aurora A2 return period is 30 calendar days from purchase.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:3:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 3,
+                  "quote": "The Aurora A2 return period is 30 calendar days from purchase.",
+                  "passage": "Aurora A2 | Service policy\n\nThe Aurora A2 return period is 30 calendar days from purchase.\n\nFor a warranty claim, customers must provide the original receipt.\n\nScreen damage from accidental drops is excluded from coverage.",
+                  "start": 28,
+                  "end": 90
+                }
+              ],
+              "entailment": 1.0
+            },
+            {
+              "text": "The Boreal B4 return period is 14 calendar days from purchase.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:3:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 3,
+                  "quote": "The Boreal B4 return period is 14 calendar days from purchase.",
+                  "passage": "Boreal B4 | Service policy\n\nThe Boreal B4 return period is 14 calendar days from purchase.\n\nFor a warranty claim, customers must provide the serial number and receipt.\n\nDamage from unauthorized modifications is excluded from coverage.",
+                  "start": 28,
+                  "end": 90
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q15",
+          "question": "What is its battery capacity?",
+          "gold_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Boreal B4 battery capacity is 5200 mAh. [Boreal_Handbook.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 4239.63,
+          "claim_details": [
+            {
+              "text": "The Boreal B4 battery capacity is 5200 mAh.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Boreal B4 battery capacity is 5200 mAh.",
+                  "passage": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+                  "start": 30,
+                  "end": 73
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q16",
+          "question": "What is the population of Argentina?",
+          "gold_pages": [],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": false,
+          "recall": 0,
+          "rr": 0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": true,
+          "answer": "I could not find sufficient verified evidence in the selected documents to answer this question.",
+          "claims": 0,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 0,
+          "correct_citations": 0,
+          "literal_citations": 0,
+          "citation_pages": [],
+          "latency_ms": 899.99,
+          "claim_details": [],
+          "rejected_details": []
+        },
+        {
+          "id": "q17",
+          "question": "Who won the 2030 interplanetary chess championship?",
+          "gold_pages": [],
+          "retrieved_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": false,
+          "recall": 0,
+          "rr": 0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": true,
+          "answer": "I could not find sufficient verified evidence in the selected documents to answer this question.",
+          "claims": 0,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 0,
+          "correct_citations": 0,
+          "literal_citations": 0,
+          "citation_pages": [],
+          "latency_ms": 771.27,
+          "claim_details": [],
+          "rejected_details": []
+        },
+        {
+          "id": "q18",
+          "question": "What is the exact purchase price of the Aurora A2?",
+          "gold_pages": [],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": false,
+          "recall": 0,
+          "rr": 0,
+          "correct": false,
+          "refusal_correct": false,
+          "refused": false,
+          "answer": "The Aurora A2 return period is 30 calendar days from purchase. [Aurora_Handbook.pdf, p. 3]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 1,
+          "citations": 1,
+          "correct_citations": 0,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "latency_ms": 599.68,
+          "claim_details": [
+            {
+              "text": "The Aurora A2 return period is 30 calendar days from purchase.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:3:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 3,
+                  "quote": "The Aurora A2 return period is 30 calendar days from purchase.",
+                  "passage": "Aurora A2 | Service policy\n\nThe Aurora A2 return period is 30 calendar days from purchase.\n\nFor a warranty claim, customers must provide the original receipt.\n\nScreen damage from accidental drops is excluded from coverage.",
+                  "start": 28,
+                  "end": 90
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q19",
+          "question": "What cloud region hosts the Nimbus disaster recovery servers?",
+          "gold_pages": [],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": false,
+          "recall": 0,
+          "rr": 0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": true,
+          "answer": "I could not find sufficient verified evidence in the selected documents to answer this question.",
+          "claims": 0,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 0,
+          "correct_citations": 0,
+          "literal_citations": 0,
+          "citation_pages": [],
+          "latency_ms": 1127.63,
+          "claim_details": [],
+          "rejected_details": []
+        },
+        {
+          "id": "q20",
+          "question": "What is Boreal B4's warranty duration?",
+          "gold_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 0.5,
+          "correct": false,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "Boreal B4 | Service policy [Boreal_Handbook.pdf, p. 3]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 1,
+          "citations": 1,
+          "correct_citations": 0,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "latency_ms": 370.66,
+          "claim_details": [
+            {
+              "text": "Boreal B4 | Service policy",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:3:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 3,
+                  "quote": "Boreal B4 | Service policy",
+                  "passage": "Boreal B4 | Service policy\n\nThe Boreal B4 return period is 14 calendar days from purchase.\n\nFor a warranty claim, customers must provide the serial number and receipt.\n\nDamage from unauthorized modifications is excluded from coverage.",
+                  "start": 0,
+                  "end": 26
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        }
+      ]
+    }
+  }
+}

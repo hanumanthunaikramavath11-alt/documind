@@ -1,0 +1,34 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+data/
+uploads/
+*.sqlite3*
+*.faiss
+*.gguf
+*.pt
+*.safetensors
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.vscode/
+.idea/
+.DS_Store
+# Only intentionally generated synthetic PDFs may be tracked.
+*.pdf
+!sample_data/*.pdf
+
+!evaluation/holdout/pdfs/*.pdf
+!evaluation/final_corpus/pdfs/*.pdf
+# Local reruns may contain local machine metadata. Review before selectively publishing.
+evaluation/**/laptop_qwen_*results*.json
+evaluation/**/laptop_qwen_final_v13.json
+evaluation/**/laptop_qwen_final_v13_repeat*.json
+*.zip

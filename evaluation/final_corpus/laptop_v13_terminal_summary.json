@@ -1,0 +1,1333 @@
+{
+  "provenance": "Student-supplied terminal output; parsed aggregate metrics and per-case PASS/FAIL and latency, not the original full runner JSON. Individual answers, citations, retrieval traces, model configuration, and source/dataset hashes were not supplied in this log.",
+  "benchmark_command": "python -m evaluation.final_benchmark --profile standard --output evaluation/final_corpus/laptop_qwen_final_v13.json",
+  "app_version_reported": "1.3.0",
+  "dataset_reported": "final-synthetic-1.0",
+  "hardware_reported": "Intel i5-13420H, 16 GB RAM, CPU-only, Windows 11 WSL Ubuntu",
+  "metrics": {
+    "semantic": {
+      "questions": 100,
+      "answerable": 80,
+      "negative_questions": 20,
+      "retrieval_accuracy_hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.9437,
+      "answer_correctness": 0.7,
+      "answerable_correctness": 0.725,
+      "citation_accuracy_precision": 0.8293,
+      "citation_quote_accuracy": 1.0,
+      "unsupported_claim_rate_proxy": 0.1707,
+      "refusal_accuracy": 0.77,
+      "negative_refusal_recall": 0.6,
+      "mean_latency_ms": 2568.33,
+      "median_latency_ms": 2126.51,
+      "p95_latency_ms": 6597.48,
+      "delivered_claims": 82,
+      "citations": 82,
+      "withheld_claims": 0,
+      "all_gold_pages_cited_rate": 0.7375,
+      "by_category": {
+        "comparison": {
+          "questions": 10,
+          "passed": 9,
+          "accuracy": 0.9
+        },
+        "factual": {
+          "questions": 22,
+          "passed": 20,
+          "accuracy": 0.9091
+        },
+        "followup": {
+          "questions": 10,
+          "passed": 5,
+          "accuracy": 0.5
+        },
+        "ocr": {
+          "questions": 8,
+          "passed": 6,
+          "accuracy": 0.75
+        },
+        "paraphrase": {
+          "questions": 20,
+          "passed": 9,
+          "accuracy": 0.45
+        },
+        "table": {
+          "questions": 10,
+          "passed": 9,
+          "accuracy": 0.9
+        },
+        "unanswerable": {
+          "questions": 20,
+          "passed": 12,
+          "accuracy": 0.6
+        }
+      }
+    },
+    "hybrid": {
+      "questions": 100,
+      "answerable": 80,
+      "negative_questions": 20,
+      "retrieval_accuracy_hit_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.9875,
+      "answer_correctness": 0.69,
+      "answerable_correctness": 0.725,
+      "citation_accuracy_precision": 0.8193,
+      "citation_quote_accuracy": 1.0,
+      "unsupported_claim_rate_proxy": 0.1807,
+      "refusal_accuracy": 0.76,
+      "negative_refusal_recall": 0.55,
+      "mean_latency_ms": 2886.5,
+      "median_latency_ms": 3009.37,
+      "p95_latency_ms": 6086.79,
+      "delivered_claims": 83,
+      "citations": 83,
+      "withheld_claims": 0,
+      "all_gold_pages_cited_rate": 0.7375,
+      "by_category": {
+        "comparison": {
+          "questions": 10,
+          "passed": 9,
+          "accuracy": 0.9
+        },
+        "factual": {
+          "questions": 22,
+          "passed": 20,
+          "accuracy": 0.9091
+        },
+        "followup": {
+          "questions": 10,
+          "passed": 5,
+          "accuracy": 0.5
+        },
+        "ocr": {
+          "questions": 8,
+          "passed": 6,
+          "accuracy": 0.75
+        },
+        "paraphrase": {
+          "questions": 20,
+          "passed": 9,
+          "accuracy": 0.45
+        },
+        "table": {
+          "questions": 10,
+          "passed": 9,
+          "accuracy": 0.9
+        },
+        "unanswerable": {
+          "questions": 20,
+          "passed": 11,
+          "accuracy": 0.55
+        }
+      }
+    }
+  },
+  "case_status": {
+    "semantic": [
+      {
+        "id": "f001",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 3856.46
+      },
+      {
+        "id": "f002",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1634.5
+      },
+      {
+        "id": "f003",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 127.82
+      },
+      {
+        "id": "f004",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 85.12
+      },
+      {
+        "id": "f005",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 7.8
+      },
+      {
+        "id": "f006",
+        "category": "ocr",
+        "passed": true,
+        "latency_ms": 2050.93
+      },
+      {
+        "id": "f007",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 5947.09
+      },
+      {
+        "id": "f008",
+        "category": "followup",
+        "passed": false,
+        "latency_ms": 1257.48
+      },
+      {
+        "id": "f009",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 12.96
+      },
+      {
+        "id": "f010",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 2032.23
+      },
+      {
+        "id": "f011",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 2842.16
+      },
+      {
+        "id": "f012",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1721.67
+      },
+      {
+        "id": "f013",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 2755.94
+      },
+      {
+        "id": "f014",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 2323.81
+      },
+      {
+        "id": "f015",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 10.91
+      },
+      {
+        "id": "f016",
+        "category": "ocr",
+        "passed": true,
+        "latency_ms": 1698.41
+      },
+      {
+        "id": "f017",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 6723.7
+      },
+      {
+        "id": "f018",
+        "category": "followup",
+        "passed": true,
+        "latency_ms": 4157.55
+      },
+      {
+        "id": "f019",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 3332.0
+      },
+      {
+        "id": "f020",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 1844.03
+      },
+      {
+        "id": "f021",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 2932.66
+      },
+      {
+        "id": "f022",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 2225.13
+      },
+      {
+        "id": "f023",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 227.77
+      },
+      {
+        "id": "f024",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 114.16
+      },
+      {
+        "id": "f025",
+        "category": "table",
+        "passed": false,
+        "latency_ms": 5488.22
+      },
+      {
+        "id": "f026",
+        "category": "ocr",
+        "passed": true,
+        "latency_ms": 1996.73
+      },
+      {
+        "id": "f027",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 8462.27
+      },
+      {
+        "id": "f028",
+        "category": "followup",
+        "passed": true,
+        "latency_ms": 2724.53
+      },
+      {
+        "id": "f029",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 4587.36
+      },
+      {
+        "id": "f030",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 51.41
+      },
+      {
+        "id": "f031",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 4980.09
+      },
+      {
+        "id": "f032",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1756.39
+      },
+      {
+        "id": "f033",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 4262.67
+      },
+      {
+        "id": "f034",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 117.71
+      },
+      {
+        "id": "f035",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 8.39
+      },
+      {
+        "id": "f036",
+        "category": "ocr",
+        "passed": true,
+        "latency_ms": 1829.34
+      },
+      {
+        "id": "f037",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 6200.7
+      },
+      {
+        "id": "f038",
+        "category": "followup",
+        "passed": false,
+        "latency_ms": 1717.98
+      },
+      {
+        "id": "f039",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 124.28
+      },
+      {
+        "id": "f040",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 25.4
+      },
+      {
+        "id": "f041",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 3454.16
+      },
+      {
+        "id": "f042",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1807.51
+      },
+      {
+        "id": "f043",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 167.79
+      },
+      {
+        "id": "f044",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 3263.31
+      },
+      {
+        "id": "f045",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 13.4
+      },
+      {
+        "id": "f046",
+        "category": "ocr",
+        "passed": true,
+        "latency_ms": 1567.71
+      },
+      {
+        "id": "f047",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 6311.58
+      },
+      {
+        "id": "f048",
+        "category": "followup",
+        "passed": true,
+        "latency_ms": 2309.75
+      },
+      {
+        "id": "f049",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 2942.05
+      },
+      {
+        "id": "f050",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 3174.82
+      },
+      {
+        "id": "f051",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 2841.0
+      },
+      {
+        "id": "f052",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1433.5
+      },
+      {
+        "id": "f053",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 3550.74
+      },
+      {
+        "id": "f054",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 1495.45
+      },
+      {
+        "id": "f055",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 10.83
+      },
+      {
+        "id": "f056",
+        "category": "ocr",
+        "passed": false,
+        "latency_ms": 18.68
+      },
+      {
+        "id": "f057",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 6360.16
+      },
+      {
+        "id": "f058",
+        "category": "followup",
+        "passed": false,
+        "latency_ms": 1797.35
+      },
+      {
+        "id": "f059",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 2495.74
+      },
+      {
+        "id": "f060",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 24.43
+      },
+      {
+        "id": "f061",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 4391.01
+      },
+      {
+        "id": "f062",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1902.95
+      },
+      {
+        "id": "f063",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 152.9
+      },
+      {
+        "id": "f064",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 150.78
+      },
+      {
+        "id": "f065",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 11.08
+      },
+      {
+        "id": "f066",
+        "category": "ocr",
+        "passed": true,
+        "latency_ms": 1877.63
+      },
+      {
+        "id": "f067",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 5358.08
+      },
+      {
+        "id": "f068",
+        "category": "followup",
+        "passed": true,
+        "latency_ms": 1528.38
+      },
+      {
+        "id": "f069",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 3869.43
+      },
+      {
+        "id": "f070",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 1607.29
+      },
+      {
+        "id": "f071",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 3107.75
+      },
+      {
+        "id": "f072",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1866.63
+      },
+      {
+        "id": "f073",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 5961.25
+      },
+      {
+        "id": "f074",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 3046.44
+      },
+      {
+        "id": "f075",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 14.19
+      },
+      {
+        "id": "f076",
+        "category": "ocr",
+        "passed": false,
+        "latency_ms": 3063.7
+      },
+      {
+        "id": "f077",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 6715.18
+      },
+      {
+        "id": "f078",
+        "category": "followup",
+        "passed": false,
+        "latency_ms": 1963.12
+      },
+      {
+        "id": "f079",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 133.11
+      },
+      {
+        "id": "f080",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 16.91
+      },
+      {
+        "id": "f081",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 4696.4
+      },
+      {
+        "id": "f082",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1610.94
+      },
+      {
+        "id": "f083",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 4723.02
+      },
+      {
+        "id": "f084",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 4402.92
+      },
+      {
+        "id": "f085",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 17.56
+      },
+      {
+        "id": "f086",
+        "category": "factual",
+        "passed": false,
+        "latency_ms": 25.17
+      },
+      {
+        "id": "f087",
+        "category": "comparison",
+        "passed": false,
+        "latency_ms": 10299.8
+      },
+      {
+        "id": "f088",
+        "category": "followup",
+        "passed": false,
+        "latency_ms": 3752.61
+      },
+      {
+        "id": "f089",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 6597.48
+      },
+      {
+        "id": "f090",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 3672.34
+      },
+      {
+        "id": "f091",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 5866.11
+      },
+      {
+        "id": "f092",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 2342.98
+      },
+      {
+        "id": "f093",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 3353.39
+      },
+      {
+        "id": "f094",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 4227.61
+      },
+      {
+        "id": "f095",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 14.57
+      },
+      {
+        "id": "f096",
+        "category": "factual",
+        "passed": false,
+        "latency_ms": 29.81
+      },
+      {
+        "id": "f097",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 7486.68
+      },
+      {
+        "id": "f098",
+        "category": "followup",
+        "passed": true,
+        "latency_ms": 2202.09
+      },
+      {
+        "id": "f099",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 3176.58
+      },
+      {
+        "id": "f100",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 2301.39
+      }
+    ],
+    "hybrid": [
+      {
+        "id": "f001",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1971.96
+      },
+      {
+        "id": "f002",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 3919.69
+      },
+      {
+        "id": "f003",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 409.88
+      },
+      {
+        "id": "f004",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 340.67
+      },
+      {
+        "id": "f005",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 299.56
+      },
+      {
+        "id": "f006",
+        "category": "ocr",
+        "passed": true,
+        "latency_ms": 5079.74
+      },
+      {
+        "id": "f007",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 5018.0
+      },
+      {
+        "id": "f008",
+        "category": "followup",
+        "passed": false,
+        "latency_ms": 2463.36
+      },
+      {
+        "id": "f009",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 44.84
+      },
+      {
+        "id": "f010",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 3064.27
+      },
+      {
+        "id": "f011",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1805.45
+      },
+      {
+        "id": "f012",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 2807.21
+      },
+      {
+        "id": "f013",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 1972.76
+      },
+      {
+        "id": "f014",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 4022.04
+      },
+      {
+        "id": "f015",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 285.43
+      },
+      {
+        "id": "f016",
+        "category": "ocr",
+        "passed": true,
+        "latency_ms": 3035.35
+      },
+      {
+        "id": "f017",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 5221.41
+      },
+      {
+        "id": "f018",
+        "category": "followup",
+        "passed": true,
+        "latency_ms": 5534.67
+      },
+      {
+        "id": "f019",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 2125.28
+      },
+      {
+        "id": "f020",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 3457.36
+      },
+      {
+        "id": "f021",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1865.52
+      },
+      {
+        "id": "f022",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 3766.34
+      },
+      {
+        "id": "f023",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 467.58
+      },
+      {
+        "id": "f024",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 362.79
+      },
+      {
+        "id": "f025",
+        "category": "table",
+        "passed": false,
+        "latency_ms": 3972.75
+      },
+      {
+        "id": "f026",
+        "category": "ocr",
+        "passed": true,
+        "latency_ms": 3909.22
+      },
+      {
+        "id": "f027",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 8002.68
+      },
+      {
+        "id": "f028",
+        "category": "followup",
+        "passed": true,
+        "latency_ms": 4368.85
+      },
+      {
+        "id": "f029",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 2516.79
+      },
+      {
+        "id": "f030",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 85.0
+      },
+      {
+        "id": "f031",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 2724.65
+      },
+      {
+        "id": "f032",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 4087.67
+      },
+      {
+        "id": "f033",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 3378.14
+      },
+      {
+        "id": "f034",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 516.15
+      },
+      {
+        "id": "f035",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 319.69
+      },
+      {
+        "id": "f036",
+        "category": "ocr",
+        "passed": true,
+        "latency_ms": 3185.19
+      },
+      {
+        "id": "f037",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 5871.29
+      },
+      {
+        "id": "f038",
+        "category": "followup",
+        "passed": false,
+        "latency_ms": 3126.09
+      },
+      {
+        "id": "f039",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 159.78
+      },
+      {
+        "id": "f040",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 35.61
+      },
+      {
+        "id": "f041",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1857.98
+      },
+      {
+        "id": "f042",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 3318.21
+      },
+      {
+        "id": "f043",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 367.25
+      },
+      {
+        "id": "f044",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 5217.86
+      },
+      {
+        "id": "f045",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 302.32
+      },
+      {
+        "id": "f046",
+        "category": "ocr",
+        "passed": true,
+        "latency_ms": 3136.16
+      },
+      {
+        "id": "f047",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 5310.62
+      },
+      {
+        "id": "f048",
+        "category": "followup",
+        "passed": true,
+        "latency_ms": 3801.33
+      },
+      {
+        "id": "f049",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 1922.84
+      },
+      {
+        "id": "f050",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 4682.29
+      },
+      {
+        "id": "f051",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 2132.72
+      },
+      {
+        "id": "f052",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 3052.41
+      },
+      {
+        "id": "f053",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 2834.59
+      },
+      {
+        "id": "f054",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 3363.37
+      },
+      {
+        "id": "f055",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 307.67
+      },
+      {
+        "id": "f056",
+        "category": "ocr",
+        "passed": false,
+        "latency_ms": 235.15
+      },
+      {
+        "id": "f057",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 4767.6
+      },
+      {
+        "id": "f058",
+        "category": "followup",
+        "passed": false,
+        "latency_ms": 3517.7
+      },
+      {
+        "id": "f059",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 2281.29
+      },
+      {
+        "id": "f060",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 62.68
+      },
+      {
+        "id": "f061",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 2806.47
+      },
+      {
+        "id": "f062",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 3830.37
+      },
+      {
+        "id": "f063",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 474.41
+      },
+      {
+        "id": "f064",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 417.97
+      },
+      {
+        "id": "f065",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 373.4
+      },
+      {
+        "id": "f066",
+        "category": "ocr",
+        "passed": true,
+        "latency_ms": 3322.16
+      },
+      {
+        "id": "f067",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 4613.3
+      },
+      {
+        "id": "f068",
+        "category": "followup",
+        "passed": true,
+        "latency_ms": 2595.11
+      },
+      {
+        "id": "f069",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 2678.33
+      },
+      {
+        "id": "f070",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 2734.88
+      },
+      {
+        "id": "f071",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 1751.21
+      },
+      {
+        "id": "f072",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 3583.22
+      },
+      {
+        "id": "f073",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 3172.68
+      },
+      {
+        "id": "f074",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 4937.66
+      },
+      {
+        "id": "f075",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 444.24
+      },
+      {
+        "id": "f076",
+        "category": "ocr",
+        "passed": false,
+        "latency_ms": 4853.36
+      },
+      {
+        "id": "f077",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 6486.47
+      },
+      {
+        "id": "f078",
+        "category": "followup",
+        "passed": false,
+        "latency_ms": 3261.61
+      },
+      {
+        "id": "f079",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 163.9
+      },
+      {
+        "id": "f080",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 37.82
+      },
+      {
+        "id": "f081",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 2983.39
+      },
+      {
+        "id": "f082",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 5287.71
+      },
+      {
+        "id": "f083",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 4487.58
+      },
+      {
+        "id": "f084",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 7443.15
+      },
+      {
+        "id": "f085",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 340.41
+      },
+      {
+        "id": "f086",
+        "category": "factual",
+        "passed": false,
+        "latency_ms": 355.47
+      },
+      {
+        "id": "f087",
+        "category": "comparison",
+        "passed": false,
+        "latency_ms": 9051.45
+      },
+      {
+        "id": "f088",
+        "category": "followup",
+        "passed": false,
+        "latency_ms": 5803.79
+      },
+      {
+        "id": "f089",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 4817.15
+      },
+      {
+        "id": "f090",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 6368.58
+      },
+      {
+        "id": "f091",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 2809.8
+      },
+      {
+        "id": "f092",
+        "category": "factual",
+        "passed": true,
+        "latency_ms": 3960.54
+      },
+      {
+        "id": "f093",
+        "category": "paraphrase",
+        "passed": false,
+        "latency_ms": 2317.48
+      },
+      {
+        "id": "f094",
+        "category": "paraphrase",
+        "passed": true,
+        "latency_ms": 4211.95
+      },
+      {
+        "id": "f095",
+        "category": "table",
+        "passed": true,
+        "latency_ms": 466.64
+      },
+      {
+        "id": "f096",
+        "category": "factual",
+        "passed": false,
+        "latency_ms": 326.02
+      },
+      {
+        "id": "f097",
+        "category": "comparison",
+        "passed": true,
+        "latency_ms": 6086.79
+      },
+      {
+        "id": "f098",
+        "category": "followup",
+        "passed": true,
+        "latency_ms": 5596.68
+      },
+      {
+        "id": "f099",
+        "category": "unanswerable",
+        "passed": true,
+        "latency_ms": 2078.49
+      },
+      {
+        "id": "f100",
+        "category": "unanswerable",
+        "passed": false,
+        "latency_ms": 3245.58
+      }
+    ]
+  }
+}

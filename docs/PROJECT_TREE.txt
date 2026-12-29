@@ -1,0 +1,175 @@
+DocuMind/
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+├── .streamlit/
+│   └── config.toml
+├── docs/
+│   ├── API.md
+│   ├── INSTALLATION.md
+│   ├── INTERVIEW.md
+│   ├── MODELS.md
+│   ├── PROJECT_TREE.txt
+│   ├── PUBLISH_CHECKLIST.md
+│   ├── TECHNICAL.md
+│   ├── V1_1_UPDATE.md
+│   ├── V1_2_UPDATE.md
+│   ├── V1_3_UPDATE.md
+│   ├── VALIDATION.md
+│   ├── architecture.dot
+│   ├── architecture.mmd
+│   ├── architecture.png
+│   └── architecture.svg
+├── documind/
+│   ├── __init__.py
+│   ├── answering.py
+│   ├── api.py
+│   ├── config.py
+│   ├── evidence.py
+│   ├── lexical.py
+│   ├── models.py
+│   ├── pdf.py
+│   ├── question_policy.py
+│   ├── retrieval.py
+│   ├── service.py
+│   ├── store.py
+│   ├── types.py
+│   └── verification.py
+├── evaluation/
+│   ├── final_corpus/
+│   │   ├── pdfs/
+│   │   │   ├── Arts_Programme_Grant_Register.pdf
+│   │   │   ├── Aster_Bench_Record.pdf
+│   │   │   ├── Aster_LX_Field_Guide.pdf
+│   │   │   ├── Aster_MX_Field_Guide.pdf
+│   │   │   ├── Aster_Probe_Calibration.pdf
+│   │   │   ├── Birch_Studio_Course_Handbook.pdf
+│   │   │   ├── Cobalt_Community_Hall_Rules.pdf
+│   │   │   ├── Community_Hall_Equipment_List.pdf
+│   │   │   ├── Copper_Image_Experiment.pdf
+│   │   │   ├── Delta_Ferry_Operations.pdf
+│   │   │   ├── Echo_Ferry_Operations.pdf
+│   │   │   ├── Echo_Terminal_Log.pdf
+│   │   │   ├── Elm_Exhibition_Register.pdf
+│   │   │   ├── Elm_Studio_Course_Handbook.pdf
+│   │   │   ├── Ferry_Terminal_Access.pdf
+│   │   │   ├── Flint_Receiving_Slip.pdf
+│   │   │   ├── Flint_Store_Inventory_Policy.pdf
+│   │   │   ├── Indigo_Community_Hall_Rules.pdf
+│   │   │   ├── Indigo_Event_Completion_Record.pdf
+│   │   │   ├── Lark_Wetland_Study.pdf
+│   │   │   ├── Meadow_Branch_Reader_Guide.pdf
+│   │   │   ├── Meadow_Returns_Register.pdf
+│   │   │   ├── Microscopy_Batch_Parameters.pdf
+│   │   │   ├── Nimbus_Basic_API_Contract.pdf
+│   │   │   ├── Nimbus_Export_Matrix.pdf
+│   │   │   ├── Nimbus_Incident_Register.pdf
+│   │   │   ├── Nimbus_Pro_API_Contract.pdf
+│   │   │   ├── Opal_Arts_Trust_Report.pdf
+│   │   │   ├── Opal_Public_Session_Minutes.pdf
+│   │   │   ├── Pearl_Arts_Trust_Report.pdf
+│   │   │   ├── Regional_Archive_Schedule.pdf
+│   │   │   ├── Ridge_Branch_Reader_Guide.pdf
+│   │   │   ├── Slate_Store_Inventory_Policy.pdf
+│   │   │   ├── Store_Bin_Assignment.pdf
+│   │   │   ├── Studio_Room_Allocation.pdf
+│   │   │   ├── Tin_Experiment_Notebook.pdf
+│   │   │   ├── Tin_Image_Experiment.pdf
+│   │   │   ├── Wetland_Station_Inventory.pdf
+│   │   │   ├── Wren_Field_Sheet.pdf
+│   │   │   └── Wren_Wetland_Study.pdf
+│   │   ├── DEVELOPMENT_RESULTS.md
+│   │   ├── README.md
+│   │   ├── __init__.py
+│   │   ├── build.py
+│   │   ├── dataset.json
+│   │   ├── frozen_code.json
+│   │   ├── laptop_v13_terminal_summary.json
+│   │   ├── manifest.json
+│   │   ├── results_offline_smoke.json
+│   │   ├── review_template.csv
+│   │   ├── source.py
+│   │   ├── validate.py
+│   │   └── validation.log
+│   ├── holdout/
+│   │   ├── pdfs/
+│   │   │   ├── Cedar_ML_Study.pdf
+│   │   │   ├── Cypress_Incident_Procedure.pdf
+│   │   │   ├── Harbor_Access_Policy.pdf
+│   │   │   ├── Juniper_J7_Manual.pdf
+│   │   │   ├── Lumen_NLP_Notes.pdf
+│   │   │   ├── Northstar_Calibration_Table.pdf
+│   │   │   ├── Orchard_Scan_Log.pdf
+│   │   │   ├── Quill_API_Guide.pdf
+│   │   │   ├── Rowan_R9_Manual.pdf
+│   │   │   └── Vale_Annual_Report.pdf
+│   │   ├── build_dataset.py
+│   │   ├── dataset.json
+│   │   ├── manifest.json
+│   │   └── validate.py
+│   ├── release_validation/
+│   │   ├── development_validation.log
+│   │   ├── fresh_validation.log
+│   │   └── pytest_summary.txt
+│   ├── FINAL_REPORT.md
+│   ├── REPORT.md
+│   ├── __init__.py
+│   ├── audit_v13.py
+│   ├── benchmark.py
+│   ├── dataset.json
+│   ├── final_benchmark.py
+│   ├── holdout_benchmark.py
+│   ├── regression_compare.py
+│   ├── regression_v11.py
+│   ├── replay_v12.py
+│   ├── replay_v13.py
+│   ├── report.py
+│   ├── results_comparison_regression.json
+│   ├── results_neural_extractive.json
+│   ├── results_offline.json
+│   ├── results_qwen_pre_gate.json
+│   ├── results_v11_replay.json
+│   ├── results_v11_targeted.json
+│   ├── results_v13_archive_tests.log
+│   ├── results_v13_audit_hybrid.json
+│   ├── results_v13_audit_semantic.json
+│   ├── results_v13_data_validation.log
+│   ├── results_v13_holdout_offline.json
+│   ├── results_v13_original_offline.json
+│   ├── results_v13_replay_targeted.json
+│   └── results_v13_tests.log
+├── frontend/
+│   ├── __init__.py
+│   └── app.py
+├── sample_data/
+│   ├── Atlas_Research.pdf
+│   ├── Aurora_Handbook.pdf
+│   ├── Boreal_Handbook.pdf
+│   └── Nimbus_Operations.pdf
+├── scripts/
+│   ├── __init__.py
+│   ├── make_samples.py
+│   ├── preload_models.py
+│   ├── smoke_api.py
+│   └── smoke_streamlit.py
+├── tests/
+│   ├── conftest.py
+│   ├── test_answerability_v13.py
+│   ├── test_api.py
+│   ├── test_core.py
+│   ├── test_evidence_selection.py
+│   ├── test_neural.py
+│   ├── test_pdf.py
+│   └── test_verification_regressions.py
+├── .dockerignore
+├── .env.example
+├── .gitignore
+├── Dockerfile
+├── LICENSE
+├── README.md
+├── constraints-tested-linux-py312.txt
+├── docker-compose.yml
+├── pyproject.toml
+├── requirements-base.txt
+├── requirements-dev.txt
+└── requirements.txt

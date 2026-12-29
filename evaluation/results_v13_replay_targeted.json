@@ -1,0 +1,853 @@
+{
+  "kind": "v1.3 recorded-page generation replay",
+  "mode": "hybrid",
+  "shortlist": "lexical",
+  "complete": true,
+  "cases": [
+    {
+      "id": "h18",
+      "category": "paraphrase",
+      "before_correct": false,
+      "correct": true,
+      "answer": "For sentence retrieval, relevant pairs are scored using cosine similarity between normalized embeddings.",
+      "refused": false,
+      "source_pages": [
+        [
+          "Lumen_NLP_Notes.pdf",
+          3
+        ]
+      ],
+      "claims": [
+        {
+          "text": "For sentence retrieval, relevant pairs are scored using cosine similarity between normalized embeddings.",
+          "status": "supported",
+          "reason": "Exact source quotation",
+          "citations": [
+            {
+              "chunk_id": "e615057a871b97e90a1c4e4cdbfbc9621a94d338ef506d89ceda901c43b43336:3:0",
+              "document_id": "e615057a871b97e90a1c4e4cdbfbc9621a94d338ef506d89ceda901c43b43336",
+              "document_name": "Lumen_NLP_Notes.pdf",
+              "page": 3,
+              "quote": "For sentence retrieval, relevant pairs are scored using cosine similarity between normalized\nembeddings.",
+              "passage": "Lumen | Language model laboratory notes\n\nEvaluation protocol\n\nThe named-entity tagging exercise reports micro-averaged F1 on the test set. The validation\nset is used to select the stopping epoch.\n\nFor sentence retrieval, relevant pairs are scored using cosine similarity between normalized\nembeddings.\n\nA batch contains 24 examples. Experiments run for at most 12 epochs unless early stopping\noccurs.\n\nThe lab report requires the confusion matrix and a short error analysis. No external\nleaderboard results are reported.\n\nSynthetic evaluation document | 3 / 3",
+              "start": 197,
+              "end": 301
+            }
+          ],
+          "entailment": 1.0
+        }
+      ],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 19
+          }
+        },
+        {
+          "stage": "reader",
+          "decision": "literal proposal",
+          "span": "cosine similarity between normalized embeddings",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 3,
+          "quote": "For sentence retrieval, relevant pairs are scored using cosine similarity between normalized embeddings.",
+          "relevance": 0.125
+        },
+        {
+          "stage": "answer",
+          "decision": "accepted unique relation-bound literal span",
+          "span": "cosine similarity between normalized embeddings",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 3,
+          "quote": "For sentence retrieval, relevant pairs are scored using cosine similarity between normalized embeddings.",
+          "relevance": 0.125
+        }
+      ]
+    },
+    {
+      "id": "h21",
+      "category": "paraphrase",
+      "before_correct": false,
+      "correct": true,
+      "answer": "The board approved a planned capital budget of 3.6 million credits for FY2026.",
+      "refused": false,
+      "source_pages": [
+        [
+          "Vale_Annual_Report.pdf",
+          3
+        ]
+      ],
+      "claims": [
+        {
+          "text": "The board approved a planned capital budget of 3.6 million credits for FY2026.",
+          "status": "supported",
+          "reason": "Exact source quotation",
+          "citations": [
+            {
+              "chunk_id": "c80d09b8e9bbb2056c4d9be6b99e8d00e57711569683150999b0b04c90dff724:3:0",
+              "document_id": "c80d09b8e9bbb2056c4d9be6b99e8d00e57711569683150999b0b04c90dff724",
+              "document_name": "Vale_Annual_Report.pdf",
+              "page": 3,
+              "quote": "The board approved a planned capital budget of 3.6 million credits for FY2026.",
+              "passage": "Vale | Simulated FY2025 operating report\n\nPlanning assumptions\n\nThe board approved a planned capital budget of 3.6 million credits for FY2026. This is a\nbudget rather than actual expenditure.\n\nThe planned service expansion prioritizes the northern district. No new office opening date\nwas approved in the reporting period.\n\nManagement set a target of 850 service installations for FY2026. It will review the target at\nmidyear.\n\nThe report includes neither a share price nor a recommendation to buy an investment.\n\nSynthetic evaluation document | 3 / 3",
+              "start": 64,
+              "end": 142
+            }
+          ],
+          "entailment": 1.0
+        }
+      ],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 19,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "reader",
+          "decision": "literal proposal",
+          "span": "3.6 million credits for FY2026.",
+          "source": "Vale_Annual_Report.pdf",
+          "page": 3,
+          "quote": "The board approved a planned capital budget of 3.6 million credits for FY2026.",
+          "relevance": 0.1818
+        },
+        {
+          "stage": "answer",
+          "decision": "accepted unique relation-bound literal span",
+          "span": "3.6 million credits for FY2026.",
+          "source": "Vale_Annual_Report.pdf",
+          "page": 3,
+          "quote": "The board approved a planned capital budget of 3.6 million credits for FY2026.",
+          "relevance": 0.1818
+        }
+      ]
+    },
+    {
+      "id": "h23",
+      "category": "paraphrase",
+      "before_correct": false,
+      "correct": false,
+      "answer": "",
+      "refused": true,
+      "source_pages": [],
+      "claims": [],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 2,
+          "rejected": {
+            "requested relation absent": 19,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "reader",
+          "decision": "literal proposal",
+          "span": "HMAC-SHA256.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 3,
+          "quote": "Webhook signatures are calculated with HMAC-SHA256.",
+          "relevance": 0.1667
+        },
+        {
+          "stage": "independent_check",
+          "decision": "refused or invalid span",
+          "source": "Quill_API_Guide.pdf",
+          "page": 3,
+          "quote": "Webhook signatures are calculated with HMAC-SHA256.",
+          "relevance": 0.1667
+        },
+        {
+          "stage": "independent_check",
+          "decision": "refused or invalid span",
+          "source": "Quill_API_Guide.pdf",
+          "page": 1,
+          "quote": "Bulk file transfer uses another service.",
+          "relevance": 0.1667
+        },
+        {
+          "stage": "answer",
+          "decision": "refused: no independently verified answer"
+        }
+      ]
+    },
+    {
+      "id": "h25",
+      "category": "table",
+      "before_correct": false,
+      "correct": true,
+      "answer": "Kappa-7 | 45 days | 0.8 percent",
+      "refused": false,
+      "source_pages": [
+        [
+          "Northstar_Calibration_Table.pdf",
+          1
+        ]
+      ],
+      "claims": [
+        {
+          "text": "Kappa-7 | 45 days | 0.8 percent",
+          "status": "supported",
+          "reason": "Exact source quotation",
+          "citations": [
+            {
+              "chunk_id": "25024bc33ea217b26a0b1babafcb7d4a0d0ac308bd74f55bedf3eb34f3b08ead:1:0",
+              "document_id": "25024bc33ea217b26a0b1babafcb7d4a0d0ac308bd74f55bedf3eb34f3b08ead",
+              "document_name": "Northstar_Calibration_Table.pdf",
+              "page": 1,
+              "quote": "Kappa-7 | 45 days | 0.8 percent",
+              "passage": "Northstar | Calibration schedule register\n\nRoutine calibration\n\nThis register lists scheduled calibration intervals for installed sensors. The drift limit is the\npermitted percentage deviation during the check.\n\nIntervals apply to routine service. A failed check requires assessment outside the ordinary\nschedule.\n\nSensor ID Interval Drift limit\n\nKappa-7 45 days 0.8 percent\n\nSigma-3 60 days 1.2 percent\n\nDelta-8 30 days 0.5 percent\n\nTheta-2 90 days 1.5 percent\n\nSynthetic evaluation document | 1 / 3\nTable:\nSensor ID | Interval | Drift limit\nKappa-7 | 45 days | 0.8 percent\nSigma-3 | 60 days | 1.2 percent\nDelta-8 | 30 days | 0.5 percent\nTheta-2 | 90 days | 1.5 percent",
+              "start": 543,
+              "end": 574
+            }
+          ],
+          "entailment": 1.0
+        }
+      ],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested value shape absent": 12,
+            "requested row identifier absent": 7,
+            "requested entity/year identifier absent": 1,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "table_lookup",
+          "decision": "accepted unique row and field",
+          "span": "45 days",
+          "source": "Northstar_Calibration_Table.pdf",
+          "page": 1,
+          "quote": "Kappa-7 | 45 days | 0.8 percent",
+          "relevance": 0.0
+        }
+      ]
+    },
+    {
+      "id": "h27",
+      "category": "table",
+      "before_correct": false,
+      "correct": true,
+      "answer": "Bay C | REF-308 | September",
+      "refused": false,
+      "source_pages": [
+        [
+          "Northstar_Calibration_Table.pdf",
+          2
+        ]
+      ],
+      "claims": [
+        {
+          "text": "Bay C | REF-308 | September",
+          "status": "supported",
+          "reason": "Exact source quotation",
+          "citations": [
+            {
+              "chunk_id": "25024bc33ea217b26a0b1babafcb7d4a0d0ac308bd74f55bedf3eb34f3b08ead:2:0",
+              "document_id": "25024bc33ea217b26a0b1babafcb7d4a0d0ac308bd74f55bedf3eb34f3b08ead",
+              "document_name": "Northstar_Calibration_Table.pdf",
+              "page": 2,
+              "quote": "Bay C | REF-308 | September",
+              "passage": "Northstar | Calibration schedule register\n\nReference standards\n\nThe register identifies the instrument assigned to each station and its next inspection month.\nUse the station identifier, not the sensor name.\n\nReference standards are checked before use and documented after inspection.\n\nStation Standard ID Inspection month\n\nBay A REF-114 April\n\nBay B REF-226 July\n\nBay C REF-308 September\n\nBay D REF-409 November\n\nSynthetic evaluation document | 2 / 3\nTable:\nStation | Standard ID | Inspection month\nBay A | REF-114 | April\nBay B | REF-226 | July\nBay C | REF-308 | September\nBay D | REF-409 | November",
+              "start": 547,
+              "end": 574
+            }
+          ],
+          "entailment": 1.0
+        }
+      ],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested entity/year identifier absent": 21,
+            "requested row identifier absent": 3,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "table_lookup",
+          "decision": "accepted unique row and field",
+          "span": "September",
+          "source": "Northstar_Calibration_Table.pdf",
+          "page": 2,
+          "quote": "Bay C | REF-308 | September",
+          "relevance": 0.0
+        }
+      ]
+    },
+    {
+      "id": "h30",
+      "category": "ocr",
+      "before_correct": false,
+      "correct": true,
+      "answer": "The next scheduled West Orchard inspection is 12 September 2025.",
+      "refused": false,
+      "source_pages": [
+        [
+          "Orchard_Scan_Log.pdf",
+          3
+        ]
+      ],
+      "claims": [
+        {
+          "text": "The next scheduled West Orchard inspection is 12 September 2025.",
+          "status": "supported",
+          "reason": "Exact source quotation",
+          "citations": [
+            {
+              "chunk_id": "65d8bb3bd2d4001e397ed54abec3077adab4c5e8c826ff97675e0621a9aa10d9:3:0",
+              "document_id": "65d8bb3bd2d4001e397ed54abec3077adab4c5e8c826ff97675e0621a9aa10d9",
+              "document_name": "Orchard_Scan_Log.pdf",
+              "page": 3,
+              "quote": "The next scheduled West Orchard inspection is 12 September 2025.",
+              "passage": "Orchard | Archived field inspection log\n\nFollow-up work\n\nInspection date: 22 August 2025.\n\nThe next scheduled West Orchard inspection is 12 September 2025. The East Orchard\n\ninspection is scheduled for 19 September 2025.\n\nThe hose replacement was marked complete. The pressure gauge calibration remains\n\npending.\n\nThe log contains inspection observations rather than purchasing records. The maintenance\n\ncoordinator keeps the original paper sheets.\n\nSynthetic evaluation document | 3/3",
+              "start": 91,
+              "end": 155
+            }
+          ],
+          "entailment": 1.0
+        }
+      ],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "future event qualifier absent": 25,
+            "requested directional location absent": 1,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "reader",
+          "decision": "literal proposal",
+          "span": "12 September 2025",
+          "source": "Orchard_Scan_Log.pdf",
+          "page": 3,
+          "quote": "The next scheduled West Orchard inspection is 12 September 2025.",
+          "relevance": 0.8333
+        },
+        {
+          "stage": "independent_check",
+          "decision": "accepted",
+          "span": "12 September 2025.",
+          "source": "Orchard_Scan_Log.pdf",
+          "page": 3,
+          "quote": "The next scheduled West Orchard inspection is 12 September 2025.",
+          "relevance": 0.8333
+        }
+      ]
+    },
+    {
+      "id": "h34",
+      "category": "comparison",
+      "before_correct": false,
+      "correct": true,
+      "answer": "The Juniper J7 hardware warranty lasts 24 months from purchase. The Rowan R9 hardware warranty lasts 18 months from purchase.",
+      "refused": false,
+      "source_pages": [
+        [
+          "Juniper_J7_Manual.pdf",
+          3
+        ],
+        [
+          "Rowan_R9_Manual.pdf",
+          3
+        ]
+      ],
+      "claims": [
+        {
+          "text": "The Juniper J7 hardware warranty lasts 24 months from purchase.",
+          "status": "supported",
+          "reason": "Exact source quotation",
+          "citations": [
+            {
+              "chunk_id": "023ec7798c184c9d0e056367a4b4c607f7c0a24e51bf52db7a4cdc091ac92d0b:3:0",
+              "document_id": "023ec7798c184c9d0e056367a4b4c607f7c0a24e51bf52db7a4cdc091ac92d0b",
+              "document_name": "Juniper_J7_Manual.pdf",
+              "page": 3,
+              "quote": "The Juniper J7 hardware warranty lasts 24 months from purchase.",
+              "passage": "Juniper J7 | Portable sensor manual\n\nService and returns\n\nThe Juniper J7 hardware warranty lasts 24 months from purchase. Accidental damage is\nexcluded.\n\nUnused Juniper J7 units may be returned within 21 calendar days of delivery. A returned unit\nmust include its original accessories.\n\nFirmware maintenance releases are distributed through the companion application.\nInstallation requires sufficient battery charge.\n\nThe warranty does not state a fixed interval between firmware releases.\n\nSynthetic evaluation document | 3 / 3",
+              "start": 58,
+              "end": 121
+            }
+          ],
+          "entailment": 1.0
+        },
+        {
+          "text": "The Rowan R9 hardware warranty lasts 18 months from purchase.",
+          "status": "supported",
+          "reason": "Exact source quotation",
+          "citations": [
+            {
+              "chunk_id": "1f14893d48cd8f8e819551e6833cb8b88027e518843fc540580e56aa32c8a607:3:0",
+              "document_id": "1f14893d48cd8f8e819551e6833cb8b88027e518843fc540580e56aa32c8a607",
+              "document_name": "Rowan_R9_Manual.pdf",
+              "page": 3,
+              "quote": "The Rowan R9 hardware warranty lasts 18 months from purchase.",
+              "passage": "Rowan R9 | Portable sensor manual\n\nService and returns\n\nThe Rowan R9 hardware warranty lasts 18 months from purchase. Accidental damage is not\ncovered.\n\nUnused Rowan R9 units may be returned within 30 calendar days of delivery. Returns\nrequire the original packaging.\n\nFirmware updates are delivered through the companion application. Update installation\nshould not be interrupted.\n\nThe warranty description does not promise a fixed service turnaround time.\n\nSynthetic evaluation document | 3 / 3",
+              "start": 56,
+              "end": 117
+            }
+          ],
+          "entailment": 1.0
+        }
+      ],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 11,
+            "explicitly unreported fact": 1,
+            "requested duration absent": 1
+          }
+        },
+        {
+          "stage": "reader",
+          "decision": "literal proposal",
+          "span": "24 months from purchase.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 3,
+          "quote": "The Juniper J7 hardware warranty lasts 24 months from purchase.",
+          "relevance": 0.5714
+        },
+        {
+          "stage": "answer",
+          "decision": "accepted unique relation-bound literal span",
+          "span": "24 months from purchase.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 3,
+          "quote": "The Juniper J7 hardware warranty lasts 24 months from purchase.",
+          "relevance": 0.5714
+        },
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 5,
+            "requested duration absent": 1
+          }
+        },
+        {
+          "stage": "reader",
+          "decision": "literal proposal",
+          "span": "18 months from purchase.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 3,
+          "quote": "The Rowan R9 hardware warranty lasts 18 months from purchase.",
+          "relevance": 0.5714
+        },
+        {
+          "stage": "answer",
+          "decision": "accepted unique relation-bound literal span",
+          "span": "18 months from purchase.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 3,
+          "quote": "The Rowan R9 hardware warranty lasts 18 months from purchase.",
+          "relevance": 0.5714
+        }
+      ]
+    },
+    {
+      "id": "h37",
+      "category": "followup",
+      "before_correct": false,
+      "correct": true,
+      "answer": "Unused Rowan R9 units may be returned within 30 calendar days of delivery.",
+      "refused": false,
+      "source_pages": [
+        [
+          "Rowan_R9_Manual.pdf",
+          3
+        ]
+      ],
+      "claims": [
+        {
+          "text": "Unused Rowan R9 units may be returned within 30 calendar days of delivery.",
+          "status": "supported",
+          "reason": "Exact source quotation",
+          "citations": [
+            {
+              "chunk_id": "1f14893d48cd8f8e819551e6833cb8b88027e518843fc540580e56aa32c8a607:3:0",
+              "document_id": "1f14893d48cd8f8e819551e6833cb8b88027e518843fc540580e56aa32c8a607",
+              "document_name": "Rowan_R9_Manual.pdf",
+              "page": 3,
+              "quote": "Unused Rowan R9 units may be returned within 30 calendar days of delivery.",
+              "passage": "Rowan R9 | Portable sensor manual\n\nService and returns\n\nThe Rowan R9 hardware warranty lasts 18 months from purchase. Accidental damage is not\ncovered.\n\nUnused Rowan R9 units may be returned within 30 calendar days of delivery. Returns\nrequire the original packaging.\n\nFirmware updates are delivered through the companion application. Update installation\nshould not be interrupted.\n\nThe warranty description does not promise a fixed service turnaround time.\n\nSynthetic evaluation document | 3 / 3",
+              "start": 153,
+              "end": 227
+            }
+          ],
+          "entailment": 1.0
+        }
+      ],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 16,
+            "requested value shape absent": 2,
+            "requested entity/year identifier absent": 1,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "reader",
+          "decision": "literal proposal",
+          "span": "Unused Rowan R9 units may be returned within 30 calendar days of delivery.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 3,
+          "quote": "Unused Rowan R9 units may be returned within 30 calendar days of delivery.",
+          "relevance": 0.5
+        },
+        {
+          "stage": "answer",
+          "decision": "accepted unique relation-bound literal span",
+          "span": "Unused Rowan R9 units may be returned within 30 calendar days of delivery.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 3,
+          "quote": "Unused Rowan R9 units may be returned within 30 calendar days of delivery.",
+          "relevance": 0.5
+        }
+      ]
+    },
+    {
+      "id": "h39",
+      "category": "followup",
+      "before_correct": false,
+      "correct": true,
+      "answer": "The boosted model required 18 seconds to train on the reference CPU.",
+      "refused": false,
+      "source_pages": [
+        [
+          "Cedar_ML_Study.pdf",
+          2
+        ]
+      ],
+      "claims": [
+        {
+          "text": "The boosted model required 18 seconds to train on the reference CPU.",
+          "status": "supported",
+          "reason": "Exact source quotation",
+          "citations": [
+            {
+              "chunk_id": "546e3aca47ec47394a7115dcc652dd06e29bfdd17112ac3b7c160fe7b2099873:2:0",
+              "document_id": "546e3aca47ec47394a7115dcc652dd06e29bfdd17112ac3b7c160fe7b2099873",
+              "document_name": "Cedar_ML_Study.pdf",
+              "page": 2,
+              "quote": "The boosted model required 18 seconds to train on the reference CPU.",
+              "passage": "Cedar | Energy forecasting experiment\n\nResults and ablations\n\nThe gradient-boosted model achieved a test MAE of 2.6 kWh. The persistence baseline had\na test MAE of 4.1 kWh.\n\nThe strongest feature in the ablation was outdoor temperature. Removing the calendar\nfeature raised the MAE to 3.0 kWh.\n\nThe boosted model required 18 seconds to train on the reference CPU. Test error is\nexpressed in absolute energy units, not percentages.\n\nNo measurements were collected during the building commissioning interval. Results are\nillustrative and do not transfer automatically to other sites.\n\nSynthetic evaluation document | 2 / 3",
+              "start": 295,
+              "end": 363
+            }
+          ],
+          "entailment": 1.0
+        }
+      ],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 20,
+            "requested value shape absent": 2,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "reader",
+          "decision": "literal proposal",
+          "span": "18 seconds to train on the reference CPU.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 2,
+          "quote": "The boosted model required 18 seconds to train on the reference CPU.",
+          "relevance": 0.1667
+        },
+        {
+          "stage": "answer",
+          "decision": "accepted unique relation-bound literal span",
+          "span": "18 seconds to train on the reference CPU.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 2,
+          "quote": "The boosted model required 18 seconds to train on the reference CPU.",
+          "relevance": 0.1667
+        }
+      ]
+    },
+    {
+      "id": "h41",
+      "category": "unanswerable",
+      "before_correct": false,
+      "correct": true,
+      "answer": "",
+      "refused": true,
+      "source_pages": [],
+      "claims": [],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested model family absent": 23,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "answer",
+          "decision": "refused: no compatible candidate"
+        }
+      ]
+    },
+    {
+      "id": "h42",
+      "category": "unanswerable",
+      "before_correct": true,
+      "correct": true,
+      "answer": "",
+      "refused": true,
+      "source_pages": [],
+      "claims": [],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested named metric absent": 20
+          }
+        },
+        {
+          "stage": "answer",
+          "decision": "refused: no compatible candidate"
+        }
+      ]
+    },
+    {
+      "id": "h43",
+      "category": "unanswerable",
+      "before_correct": false,
+      "correct": true,
+      "answer": "",
+      "refused": true,
+      "source_pages": [],
+      "claims": [],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested unit/rate absent": 18,
+            "requested field explicitly excluded": 1
+          }
+        },
+        {
+          "stage": "answer",
+          "decision": "refused: no compatible candidate"
+        }
+      ]
+    },
+    {
+      "id": "h44",
+      "category": "unanswerable",
+      "before_correct": true,
+      "correct": true,
+      "answer": "",
+      "refused": true,
+      "source_pages": [],
+      "claims": [],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested unit/rate absent": 21,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "answer",
+          "decision": "refused: no compatible candidate"
+        }
+      ]
+    },
+    {
+      "id": "h45",
+      "category": "unanswerable",
+      "before_correct": false,
+      "correct": true,
+      "answer": "",
+      "refused": true,
+      "source_pages": [],
+      "claims": [],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "planned/estimated value is not actual": 5,
+            "requested field explicitly excluded": 1,
+            "requested relation absent": 14,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "answer",
+          "decision": "refused: no compatible candidate"
+        }
+      ]
+    },
+    {
+      "id": "h46",
+      "category": "unanswerable",
+      "before_correct": false,
+      "correct": true,
+      "answer": "",
+      "refused": true,
+      "source_pages": [],
+      "claims": [],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested unit/rate absent": 20,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "answer",
+          "decision": "refused: no compatible candidate"
+        }
+      ]
+    },
+    {
+      "id": "h47",
+      "category": "unanswerable",
+      "before_correct": false,
+      "correct": true,
+      "answer": "",
+      "refused": true,
+      "source_pages": [],
+      "claims": [],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested unit/rate absent": 22
+          }
+        },
+        {
+          "stage": "answer",
+          "decision": "refused: no compatible candidate"
+        }
+      ]
+    },
+    {
+      "id": "h48",
+      "category": "unanswerable",
+      "before_correct": false,
+      "correct": true,
+      "answer": "",
+      "refused": true,
+      "source_pages": [],
+      "claims": [],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested relation absent": 13,
+            "requested table column absent or ambiguous": 1,
+            "requested row identifier absent": 7,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "answer",
+          "decision": "refused: no compatible candidate"
+        }
+      ]
+    },
+    {
+      "id": "h49",
+      "category": "unanswerable",
+      "before_correct": false,
+      "correct": true,
+      "answer": "",
+      "refused": true,
+      "source_pages": [],
+      "claims": [],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested directional location absent": 24,
+            "requested unit/rate absent": 3,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "answer",
+          "decision": "refused: no compatible candidate"
+        }
+      ]
+    },
+    {
+      "id": "h50",
+      "category": "unanswerable",
+      "before_correct": true,
+      "correct": true,
+      "answer": "",
+      "refused": true,
+      "source_pages": [],
+      "claims": [],
+      "generation_trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested relation absent": 17,
+            "explicitly unreported fact": 2
+          }
+        },
+        {
+          "stage": "answer",
+          "decision": "refused: no compatible candidate"
+        }
+      ]
+    }
+  ]
+}

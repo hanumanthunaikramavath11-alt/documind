@@ -1,0 +1,100 @@
+{
+  "case": "q13",
+  "passed": true,
+  "note": "Cold targeted regression after comparison gate change; not a paired benchmark.",
+  "answer": {
+    "question": "Compare operating time per charge.",
+    "resolved_question": "Compare operating time per charge.",
+    "answer": "The Aurora A2 operating time is 18 hours per charge. [Aurora_Handbook.pdf, p. 1]\n\nThe Boreal B4 operating time is 24 hours per charge. [Boreal_Handbook.pdf, p. 1]",
+    "refused": false,
+    "claims": [
+      {
+        "text": "Operating time per charge is 18 hours.",
+        "status": "supported",
+        "reason": "NLI entailment above configured threshold",
+        "citations": [
+          {
+            "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:1:0",
+            "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+            "document_name": "Aurora_Handbook.pdf",
+            "page": 1,
+            "quote": "The Aurora A2 operating time is 18 hours per charge.",
+            "passage": "Aurora A2 | Product handbook\n\nThe Aurora A2 battery capacity is 4500 mAh.\n\nThe Aurora A2 operating time is 18 hours per charge.\n\nThe device can be charged with a USB-C cable.\n\nIt weighs 190 grams and includes a two-year hardware warranty.",
+            "start": 75,
+            "end": 127
+          }
+        ],
+        "entailment": 0.9921330809593201
+      },
+      {
+        "text": "Operating time per charge",
+        "status": "supported",
+        "reason": "NLI entailment above configured threshold",
+        "citations": [
+          {
+            "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+            "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+            "document_name": "Boreal_Handbook.pdf",
+            "page": 1,
+            "quote": "The Boreal B4 operating time is 24 hours per charge.",
+            "passage": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+            "start": 75,
+            "end": 127
+          }
+        ],
+        "entailment": 0.9455249905586243
+      }
+    ],
+    "rejected_claims": [],
+    "retrieved": [
+      {
+        "chunk": {
+          "id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:1:0",
+          "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+          "document_name": "Aurora_Handbook.pdf",
+          "page": 1,
+          "text": "Aurora A2 | Product handbook\n\nThe Aurora A2 battery capacity is 4500 mAh.\n\nThe Aurora A2 operating time is 18 hours per charge.\n\nThe device can be charged with a USB-C cable.\n\nIt weighs 190 grams and includes a two-year hardware warranty.",
+          "start": 0,
+          "end": 238
+        },
+        "semantic": 0.3820382058620453,
+        "bm25": 3.5542648213361154,
+        "rank_score": 0.03278688524590164,
+        "relevance": 0.32933130860328674
+      },
+      {
+        "chunk": {
+          "id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+          "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+          "document_name": "Boreal_Handbook.pdf",
+          "page": 1,
+          "text": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+          "start": 0,
+          "end": 238
+        },
+        "semantic": 0.3692730665206909,
+        "bm25": 3.5542648213361154,
+        "rank_score": 0.03278688524590164,
+        "relevance": 0.2776185870170593
+      },
+      {
+        "chunk": {
+          "id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:3:0",
+          "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+          "document_name": "Aurora_Handbook.pdf",
+          "page": 3,
+          "text": "Aurora A2 | Service policy\n\nThe Aurora A2 return period is 30 calendar days from purchase.\n\nFor a warranty claim, customers must provide the original receipt.\n\nScreen damage from accidental drops is excluded from coverage.",
+          "start": 0,
+          "end": 222
+        },
+        "semantic": 0.2464686930179596,
+        "bm25": 0.0,
+        "rank_score": 0.016129032258064516,
+        "relevance": 1.4033216757525224e-05
+      }
+    ],
+    "latency_ms": 26031.34,
+    "mode": "hybrid",
+    "profile": "standard"
+  }
+}

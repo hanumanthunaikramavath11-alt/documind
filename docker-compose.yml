@@ -1,0 +1,48 @@
+services:
+  api:
+    build: .
+    image: documind-local:1.0
+    environment:
+      DOCUMIND_PROFILE: "${DOCUMIND_PROFILE:-standard}"
+      DOCUMIND_DATA_DIR: "/app/data/${DOCUMIND_PROFILE:-standard}"
+      DOCUMIND_OLLAMA_URL: http://ollama:11434
+      DOCUMIND_OLLAMA_MODEL: "${DOCUMIND_OLLAMA_MODEL:-qwen2.5:1.5b}"
+      DOCUMIND_CPU_THREADS: "${DOCUMIND_CPU_THREADS:-4}"
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - index:/app/data
+      - model-cache:/home/documind/.cache/huggingface
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+  frontend:
+    image: documind-local:1.0
+    build: .
+    command: ["python", "-m", "streamlit", "run", "frontend/app.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    environment:
+      DOCUMIND_API_URL: http://api:8000
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+  ollama:
+    image: ollama/ollama:0.6.8
+    profiles: ["llm"]
+    environment:
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_MAX_LOADED_MODELS: "1"
+    volumes:
+      - ollama-cache:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+volumes:
+  index:
+  model-cache:
+  ollama-cache:

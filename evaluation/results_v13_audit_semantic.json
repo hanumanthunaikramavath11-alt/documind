@@ -1,0 +1,2484 @@
+{
+  "kind": "recorded-page evidence shortlist audit (not answer accuracy)",
+  "mode": "semantic",
+  "shortlist": "lexical",
+  "complete": true,
+  "answerable_count": 40,
+  "gold_answer_and_pages_retained_count": 40,
+  "unanswerable_count": 10,
+  "unanswerable_empty_shortlist_count": 10,
+  "cases": [
+    {
+      "id": "h01",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 23,
+          "rejected": {
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The random seed for model initialization was 37.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 1,
+          "score": 0.7142857142857143,
+          "field_overlap": 0.75,
+          "table_cell": null
+        },
+        {
+          "quote": "The Cedar study used 12,400 hourly observations from a simulated building network.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 1,
+          "score": 0.42857142857142855,
+          "field_overlap": 0.25,
+          "table_cell": null
+        },
+        {
+          "quote": "The study used no occupancy camera or personal identifiers.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 3,
+          "score": 0.42857142857142855,
+          "field_overlap": 0.25,
+          "table_cell": null
+        },
+        {
+          "quote": "Feature normalization used training-set statistics only.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 1,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.25,
+          "table_cell": null
+        },
+        {
+          "quote": "The gradient-boosted model achieved a test MAE of 2.6 kWh.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The boosted model required 18 seconds to train on the reference CPU.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h02",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 1,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested model family absent": 22,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The gradient-boosted model achieved a test MAE of 2.6 kWh.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 2,
+          "score": 1.0,
+          "field_overlap": 0.8,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h03",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 8,
+          "rejected": {
+            "requested value shape absent": 12
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The laboratory uses a subword vocabulary of 16,000 tokens.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 1,
+          "score": 1.0,
+          "field_overlap": 1.0,
+          "table_cell": null
+        },
+        {
+          "quote": "All training sequences are truncated to 192 tokens.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 1,
+          "score": 0.5,
+          "field_overlap": 0.3333333333333333,
+          "table_cell": null
+        },
+        {
+          "quote": "The embedding width in this exercise is 128 dimensions.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 1,
+          "score": 0.25,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "A batch contains 24 examples.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 3,
+          "score": 0.25,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Experiments run for at most 12 epochs unless early stopping occurs.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 3,
+          "score": 0.25,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The classroom encoder has four attention heads.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 2,
+          "score": 0.25,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h04",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 20,
+          "rejected": {}
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The lab uses dropout of 0.15 during training and disables dropout during evaluation.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 2,
+          "score": 0.8333333333333334,
+          "field_overlap": 0.8333333333333334,
+          "table_cell": null
+        },
+        {
+          "quote": "All training sequences are truncated to 192 tokens.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.3333333333333333,
+          "table_cell": null
+        },
+        {
+          "quote": "The lab report requires the confusion matrix and a short error analysis.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 3,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.16666666666666666,
+          "table_cell": null
+        },
+        {
+          "quote": "The classroom encoder has four attention heads.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 2,
+          "score": 0.16666666666666666,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The feed-forward layer expands the hidden representation to 512 dimensions.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 2,
+          "score": 0.16666666666666666,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Scaled dot-product attention divides the query-key dot product by the square root of the key dimension.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 2,
+          "score": 0.16666666666666666,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h05",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 5,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 5,
+          "rejected": {
+            "requested value shape absent": 13,
+            "requested field explicitly excluded": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Visitors may book a supervised laboratory session for up to 90 minutes.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 1,
+          "score": 0.6666666666666666,
+          "field_overlap": 1.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Visitor badges expire at 20:00 on the day of issue.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.25,
+          "table_cell": null
+        },
+        {
+          "quote": "The visitor entry register is retained for 120 days.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 3,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.25,
+          "table_cell": null
+        },
+        {
+          "quote": "The staff badge renewal register is retained for two years.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 3,
+          "score": 0.16666666666666666,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Permanent staff badges must be renewed every 18 months.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 2,
+          "score": 0.16666666666666666,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h06",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 5,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 5,
+          "rejected": {
+            "requested value shape absent": 14
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Permanent staff badges must be renewed every 18 months.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 2,
+          "score": 0.8571428571428571,
+          "field_overlap": 0.8571428571428571,
+          "table_cell": null
+        },
+        {
+          "quote": "The staff badge renewal register is retained for two years.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 3,
+          "score": 0.42857142857142855,
+          "field_overlap": 0.2857142857142857,
+          "table_cell": null
+        },
+        {
+          "quote": "Visitor badges expire at 20:00 on the day of issue.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 1,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.14285714285714285,
+          "table_cell": null
+        },
+        {
+          "quote": "The visitor entry register is retained for 120 days.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 3,
+          "score": 0.14285714285714285,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Visitors may book a supervised laboratory session for up to 90 minutes.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 1,
+          "score": 0.14285714285714285,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h07",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 21,
+          "rejected": {
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The maximum request body size is 2 MiB.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 1,
+          "score": 1.0,
+          "field_overlap": 1.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Requests larger than this limit are rejected before processing.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 1,
+          "score": 0.5,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Clients set the X-Request-ID header to correlate log entries with a request.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 1,
+          "score": 0.5,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The server creates a request identifier if none is supplied.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 1,
+          "score": 0.5,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "When a client receives HTTP 429, the client should wait for the Retry-After header before sending another request.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 2,
+          "score": 0.5,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Webhook signatures are calculated with HMAC-SHA256.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 3,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h08",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 21,
+          "rejected": {
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "An idempotency key is remembered for 36 hours.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 2,
+          "score": 0.6,
+          "field_overlap": 0.75,
+          "table_cell": null
+        },
+        {
+          "quote": "Repeating a submission with the same key within that window returns the original task identifier.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 2,
+          "score": 0.4,
+          "field_overlap": 0.25,
+          "table_cell": null
+        },
+        {
+          "quote": "When a client receives HTTP 429, the client should wait for the Retry-After header before sending another request.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 2,
+          "score": 0.2,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The default request timeout is 25 seconds.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 2,
+          "score": 0.2,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Webhook signatures are calculated with HMAC-SHA256.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 3,
+          "score": 0.2,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The maximum request body size is 2 MiB.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 1,
+          "score": 0.2,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h09",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 3,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 3,
+          "rejected": {
+            "requested fiscal period absent": 17,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "For FY2025, Vale reported total revenue of 18.4 million credits.",
+          "source": "Vale_Annual_Report.pdf",
+          "page": 1,
+          "score": 1.0,
+          "field_overlap": 1.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Operating profit for FY2025 was 2.1 million credits.",
+          "source": "Vale_Annual_Report.pdf",
+          "page": 1,
+          "score": 0.5,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Vale completed 740 service installations during FY2025.",
+          "source": "Vale_Annual_Report.pdf",
+          "page": 2,
+          "score": 0.5,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h10",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 3,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 3,
+          "rejected": {
+            "requested fiscal period absent": 6,
+            "requested value shape absent": 11,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Vale completed 740 service installations during FY2025.",
+          "source": "Vale_Annual_Report.pdf",
+          "page": 2,
+          "score": 0.8333333333333334,
+          "field_overlap": 0.75,
+          "table_cell": null
+        },
+        {
+          "quote": "For FY2025, Vale reported total revenue of 18.4 million credits.",
+          "source": "Vale_Annual_Report.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Operating profit for FY2025 was 2.1 million credits.",
+          "source": "Vale_Annual_Report.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h11",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 9,
+          "rejected": {
+            "requested value shape absent": 11,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The Juniper J7 weighs 165 grams without its clip.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 1.0,
+          "field_overlap": 1.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Juniper J7 enclosure has an IP54 ingress protection rating.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The operating temperature range is 0 to 45 degrees Celsius.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Juniper J7 sampling frequency is 40 Hz in standard mode.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Juniper J7 uses a 2600 mAh battery.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Juniper J7 hardware warranty lasts 24 months from purchase.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 3,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h12",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 22,
+          "rejected": {}
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The Rowan R9 enclosure has an IP67 ingress protection rating.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 1.0,
+          "field_overlap": 1.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Follow the supplied sealing instructions before outdoor use.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The operating temperature range is minus 10 to 50 degrees Celsius.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The published range applies only during operation.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Rowan R9 hardware warranty lasts 18 months from purchase.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 3,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Rowan R9 sampling frequency is 80 Hz in standard mode.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h13",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 1,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 18,
+            "requested value shape absent": 1,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Unused Juniper J7 units may be returned within 21 calendar days of delivery.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 3,
+          "score": 0.8333333333333334,
+          "field_overlap": 1.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h14",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 1,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 20,
+            "requested value shape absent": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The Rowan R9 hardware warranty lasts 18 months from purchase.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 3,
+          "score": 0.8,
+          "field_overlap": 1.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h15",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 6,
+          "rejected": {
+            "requested value shape absent": 11,
+            "explicitly unreported fact": 2
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Under Revision 2, critical incidents must be acknowledged within 20 minutes.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 2,
+          "score": 0.5555555555555556,
+          "field_overlap": 0.5,
+          "table_cell": null
+        },
+        {
+          "quote": "Revision 1, superseded on 1 March 2025: critical incidents were acknowledged within 45 minutes.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 1,
+          "score": 0.4444444444444444,
+          "field_overlap": 0.3333333333333333,
+          "table_cell": null
+        },
+        {
+          "quote": "The first status update for a critical incident is due within 60 minutes.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 2,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.16666666666666666,
+          "table_cell": null
+        },
+        {
+          "quote": "A post-incident review must be completed within five working days of closure for critical incidents.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 3,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.16666666666666666,
+          "table_cell": null
+        },
+        {
+          "quote": "Noncritical incidents must be acknowledged within 2 hours.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 2,
+          "score": 0.2222222222222222,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Incident summaries are retained for 18 months.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 3,
+          "score": 0.2222222222222222,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h16",
+      "category": "factual",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 6,
+          "rejected": {
+            "requested value shape absent": 11,
+            "explicitly unreported fact": 2
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Incident summaries are retained for 18 months.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 3,
+          "score": 0.8,
+          "field_overlap": 0.75,
+          "table_cell": null
+        },
+        {
+          "quote": "A post-incident review must be completed within five working days of closure for critical incidents.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 3,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Under Revision 2, critical incidents must be acknowledged within 20 minutes.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 2,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Noncritical incidents must be acknowledged within 2 hours.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 2,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The first status update for a critical incident is due within 60 minutes.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 2,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Revision 1, superseded on 1 March 2025: critical incidents were acknowledged within 45 minutes.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 1,
+          "score": 0.4,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h17",
+      "category": "paraphrase",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 7,
+          "rejected": {
+            "requested value shape absent": 16,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The Cedar study used 12,400 hourly observations from a simulated building network.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The comparison baseline predicted the demand recorded one hour earlier.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The boosted model required 18 seconds to train on the reference CPU.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 2,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Forecasts were refreshed every 30 minutes.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 3,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "A separate alarm was displayed when the model input was more than 90 minutes old.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 3,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The recommended monitoring metric was a rolling seven-day MAE.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 3,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h18",
+      "category": "paraphrase",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 1,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 19
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "For sentence retrieval, relevant pairs are scored using cosine similarity between normalized embeddings.",
+          "source": "Lumen_NLP_Notes.pdf",
+          "page": 3,
+          "score": 0.125,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h19",
+      "category": "paraphrase",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 19,
+          "rejected": {}
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "After three consecutive failed badge scans, the reader locks temporarily.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 2,
+          "score": 0.25,
+          "field_overlap": 0.2,
+          "table_cell": null
+        },
+        {
+          "quote": "The staff member must contact reception for assistance.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 2,
+          "score": 0.25,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Permanent staff badges must be renewed every 18 months.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 2,
+          "score": 0.16666666666666666,
+          "field_overlap": 0.1,
+          "table_cell": null
+        },
+        {
+          "quote": "Temporary staff badges expire on the last date of their assignment.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 2,
+          "score": 0.16666666666666666,
+          "field_overlap": 0.1,
+          "table_cell": null
+        },
+        {
+          "quote": "The staff badge renewal register is retained for two years.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 3,
+          "score": 0.16666666666666666,
+          "field_overlap": 0.1,
+          "table_cell": null
+        },
+        {
+          "quote": "Visitor badges expire at 20:00 on the day of issue.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 1,
+          "score": 0.16666666666666666,
+          "field_overlap": 0.1,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h20",
+      "category": "paraphrase",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 21,
+          "rejected": {
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "When a client receives HTTP 429, the client should wait for the Retry-After header before sending another request.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 2,
+          "score": 0.4,
+          "field_overlap": 0.3,
+          "table_cell": null
+        },
+        {
+          "quote": "Clients set the X-Request-ID header to correlate log entries with a request.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 1,
+          "score": 0.3,
+          "field_overlap": 0.2,
+          "table_cell": null
+        },
+        {
+          "quote": "The timeout limits waiting at the client and does not cancel a task already accepted.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 2,
+          "score": 0.2,
+          "field_overlap": 0.1,
+          "table_cell": null
+        },
+        {
+          "quote": "Clients must not retry invalid requests indefinitely.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 2,
+          "score": 0.2,
+          "field_overlap": 0.1,
+          "table_cell": null
+        },
+        {
+          "quote": "Clients use that identifier to check task status.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 1,
+          "score": 0.2,
+          "field_overlap": 0.1,
+          "table_cell": null
+        },
+        {
+          "quote": "Callback delivery attempts are logged separately.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 3,
+          "score": 0.2,
+          "field_overlap": 0.1,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h21",
+      "category": "paraphrase",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 1,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 19,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The board approved a planned capital budget of 3.6 million credits for FY2026.",
+          "source": "Vale_Annual_Report.pdf",
+          "page": 3,
+          "score": 0.18181818181818182,
+          "field_overlap": 0.09090909090909091,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h22",
+      "category": "paraphrase",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 3,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 3,
+          "rejected": {
+            "requested value shape absent": 17,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Typical continuous operation is 14 hours under the standard sampling setting.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.25,
+          "field_overlap": 0.3333333333333333,
+          "table_cell": null
+        },
+        {
+          "quote": "The Juniper J7 hardware warranty lasts 24 months from purchase.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 3,
+          "score": 0.125,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Unused Juniper J7 units may be returned within 21 calendar days of delivery.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 3,
+          "score": 0.125,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h23",
+      "category": "paraphrase",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 2,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 2,
+          "rejected": {
+            "requested relation absent": 19,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Webhook signatures are calculated with HMAC-SHA256.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 3,
+          "score": 0.16666666666666666,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Bulk file transfer uses another service.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 1,
+          "score": 0.16666666666666666,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h24",
+      "category": "paraphrase",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 6,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 17,
+          "rejected": {
+            "explicitly unreported fact": 2
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Readers must use Revision 2 for incidents occurring on or after its effective date.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 1,
+          "score": 0.4444444444444444,
+          "field_overlap": 0.2222222222222222,
+          "table_cell": null
+        },
+        {
+          "quote": "A post-incident review must be completed within five working days of closure for critical incidents.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 3,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.1111111111111111,
+          "table_cell": null
+        },
+        {
+          "quote": "Under Revision 2, critical incidents must be acknowledged within 20 minutes.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 2,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.1111111111111111,
+          "table_cell": null
+        },
+        {
+          "quote": "Noncritical incidents must be acknowledged within 2 hours.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 2,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.1111111111111111,
+          "table_cell": null
+        },
+        {
+          "quote": "The incident coordinator records corrective actions and the assigned owner.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 3,
+          "score": 0.2222222222222222,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The review tracks completion separately from approval.",
+          "source": "Cypress_Incident_Procedure.pdf",
+          "page": 3,
+          "score": 0.2222222222222222,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h25",
+      "category": "table",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 1,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested value shape absent": 12,
+            "requested row identifier absent": 7,
+            "requested entity/year identifier absent": 1,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Kappa-7 | 45 days | 0.8 percent",
+          "source": "Northstar_Calibration_Table.pdf",
+          "page": 1,
+          "score": 0.0,
+          "field_overlap": 0.3333333333333333,
+          "table_cell": "45 days"
+        }
+      ]
+    },
+    {
+      "id": "h26",
+      "category": "table",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 1,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested entity/year identifier absent": 13,
+            "requested row identifier absent": 7,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Delta-8 | 30 days | 0.5 percent",
+          "source": "Northstar_Calibration_Table.pdf",
+          "page": 1,
+          "score": 0.0,
+          "field_overlap": 0.5,
+          "table_cell": "0.5 percent"
+        }
+      ]
+    },
+    {
+      "id": "h27",
+      "category": "table",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 1,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested entity/year identifier absent": 15,
+            "requested row identifier absent": 3,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Bay C | REF-308 | September",
+          "source": "Northstar_Calibration_Table.pdf",
+          "page": 2,
+          "score": 0.0,
+          "field_overlap": 0.5,
+          "table_cell": "September"
+        }
+      ]
+    },
+    {
+      "id": "h28",
+      "category": "ocr",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 3,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 3,
+          "rejected": {
+            "requested directional location absent": 23,
+            "explicitly unreported fact": 1,
+            "requested field explicitly excluded": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The West Orchard tank level was recorded as 68 percent.",
+          "source": "Orchard_Scan_Log.pdf",
+          "page": 1,
+          "score": 0.5555555555555556,
+          "field_overlap": 0.5,
+          "table_cell": null
+        },
+        {
+          "quote": "The next scheduled West Orchard inspection is 12 September 2025.",
+          "source": "Orchard_Scan_Log.pdf",
+          "page": 3,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.25,
+          "table_cell": null
+        },
+        {
+          "quote": "The West Orchard outlet valve was inspected and found closed.",
+          "source": "Orchard_Scan_Log.pdf",
+          "page": 1,
+          "score": 0.2222222222222222,
+          "field_overlap": 0.125,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h29",
+      "category": "ocr",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 1,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested entity/year identifier absent": 26,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Pump P-17 delivered a measured flow of 32 litres per minute.",
+          "source": "Orchard_Scan_Log.pdf",
+          "page": 2,
+          "score": 0.75,
+          "field_overlap": 0.7142857142857143,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h30",
+      "category": "ocr",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 1,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "future event qualifier absent": 25,
+            "requested directional location absent": 1,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The next scheduled West Orchard inspection is 12 September 2025.",
+          "source": "Orchard_Scan_Log.pdf",
+          "page": 3,
+          "score": 0.8333333333333334,
+          "field_overlap": 0.8,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h31",
+      "category": "comparison",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 12,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 13,
+          "rejected": {
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 8,
+          "rejected": {}
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The Juniper J7 sampling frequency is 40 Hz in standard mode.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.7142857142857143,
+          "field_overlap": 0.6,
+          "table_cell": null
+        },
+        {
+          "quote": "Typical continuous operation is 14 hours under the standard sampling setting.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.5714285714285714,
+          "field_overlap": 0.4,
+          "table_cell": null
+        },
+        {
+          "quote": "Burst mode can be enabled for short diagnostic captures.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Juniper J7 uses a 2600 mAh battery.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "A USB-C port provides charging and wired data export.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Juniper J7 hardware warranty lasts 24 months from purchase.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 3,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Rowan R9 sampling frequency is 80 Hz in standard mode.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.7142857142857143,
+          "field_overlap": 0.6,
+          "table_cell": null
+        },
+        {
+          "quote": "Typical continuous operation is 20 hours under the standard sampling setting.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.5714285714285714,
+          "field_overlap": 0.4,
+          "table_cell": null
+        },
+        {
+          "quote": "A low-power mode is available for less frequent monitoring.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Rowan R9 uses a 3400 mAh battery.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The USB-C connection supports charging and wired data export.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "A steady indicator shows that the device is connected.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h32",
+      "category": "comparison",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 12,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 13,
+          "rejected": {
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 8,
+          "rejected": {}
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The Juniper J7 uses a 2600 mAh battery.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.5,
+          "field_overlap": 0.25,
+          "table_cell": null
+        },
+        {
+          "quote": "The manual's battery figures are laboratory observations at room temperature, not a guarantee under all field conditions.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.5,
+          "field_overlap": 0.25,
+          "table_cell": null
+        },
+        {
+          "quote": "Installation requires sufficient battery charge.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 3,
+          "score": 0.5,
+          "field_overlap": 0.25,
+          "table_cell": null
+        },
+        {
+          "quote": "The Juniper J7 sampling frequency is 40 Hz in standard mode.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Burst mode can be enabled for short diagnostic captures.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Typical continuous operation is 14 hours under the standard sampling setting.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Rowan R9 uses a 3400 mAh battery.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.5,
+          "field_overlap": 0.25,
+          "table_cell": null
+        },
+        {
+          "quote": "The Rowan R9 sampling frequency is 80 Hz in standard mode.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "A low-power mode is available for less frequent monitoring.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Typical continuous operation is 20 hours under the standard sampling setting.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The USB-C connection supports charging and wired data export.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "A steady indicator shows that the device is connected.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 1,
+          "score": 0.3333333333333333,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h33",
+      "category": "comparison",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 12,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 13,
+          "rejected": {
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 7,
+          "rejected": {}
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The Juniper J7 enclosure has an IP54 ingress protection rating.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 0.7142857142857143,
+          "field_overlap": 0.6,
+          "table_cell": null
+        },
+        {
+          "quote": "The sensor is not designed for deliberate immersion.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The operating temperature range is 0 to 45 degrees Celsius.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Storage conditions are specified separately.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Juniper J7 weighs 165 grams without its clip.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Juniper J7 hardware warranty lasts 24 months from purchase.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 3,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Rowan R9 enclosure has an IP67 ingress protection rating.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.7142857142857143,
+          "field_overlap": 0.6,
+          "table_cell": null
+        },
+        {
+          "quote": "Follow the supplied sealing instructions before outdoor use.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The operating temperature range is minus 10 to 50 degrees Celsius.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The published range applies only during operation.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Rowan R9 weighs 210 grams without its clip.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Accessories are not included in the mass specification.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h34",
+      "category": "comparison",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 2,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 11,
+            "explicitly unreported fact": 1,
+            "requested duration absent": 1
+          }
+        },
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 5,
+            "requested duration absent": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The Juniper J7 hardware warranty lasts 24 months from purchase.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 3,
+          "score": 0.5714285714285714,
+          "field_overlap": 0.5,
+          "table_cell": null
+        },
+        {
+          "quote": "The Rowan R9 hardware warranty lasts 18 months from purchase.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 3,
+          "score": 0.5714285714285714,
+          "field_overlap": 0.5,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h35",
+      "category": "comparison",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 2,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 11,
+            "requested duration absent": 1,
+            "explicitly unreported fact": 1
+          }
+        },
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 5,
+            "requested duration absent": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Unused Juniper J7 units may be returned within 21 calendar days of delivery.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 3,
+          "score": 0.625,
+          "field_overlap": 0.5,
+          "table_cell": null
+        },
+        {
+          "quote": "Unused Rowan R9 units may be returned within 30 calendar days of delivery.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 3,
+          "score": 0.625,
+          "field_overlap": 0.5,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h36",
+      "category": "comparison",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 12,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 14,
+          "rejected": {}
+        },
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 7,
+          "rejected": {}
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The Juniper J7 weighs 165 grams without its clip.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 0.5714285714285714,
+          "field_overlap": 0.4,
+          "table_cell": null
+        },
+        {
+          "quote": "The carrying clip is packed separately.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 0.42857142857142855,
+          "field_overlap": 0.2,
+          "table_cell": null
+        },
+        {
+          "quote": "The Juniper J7 enclosure has an IP54 ingress protection rating.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The sensor is not designed for deliberate immersion.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The operating temperature range is 0 to 45 degrees Celsius.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Juniper J7 sampling frequency is 40 Hz in standard mode.",
+          "source": "Juniper_J7_Manual.pdf",
+          "page": 1,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The Rowan R9 weighs 210 grams without its clip.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.5714285714285714,
+          "field_overlap": 0.4,
+          "table_cell": null
+        },
+        {
+          "quote": "The Rowan R9 enclosure has an IP67 ingress protection rating.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Follow the supplied sealing instructions before outdoor use.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The operating temperature range is minus 10 to 50 degrees Celsius.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The published range applies only during operation.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Accessories are not included in the mass specification.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 2,
+          "score": 0.2857142857142857,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h37",
+      "category": "followup",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 1,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 20,
+            "requested value shape absent": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "Unused Rowan R9 units may be returned within 30 calendar days of delivery.",
+          "source": "Rowan_R9_Manual.pdf",
+          "page": 3,
+          "score": 0.5,
+          "field_overlap": 1.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h38",
+      "category": "followup",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 5,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 5,
+          "rejected": {
+            "requested value shape absent": 14
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The visitor entry register is retained for 120 days.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 3,
+          "score": 0.25,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "The staff badge renewal register is retained for two years.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 3,
+          "score": 0.25,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Visitors may book a supervised laboratory session for up to 90 minutes.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 1,
+          "score": 0.0,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Visitor badges expire at 20:00 on the day of issue.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 1,
+          "score": 0.0,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Permanent staff badges must be renewed every 18 months.",
+          "source": "Harbor_Access_Policy.pdf",
+          "page": 2,
+          "score": 0.0,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h39",
+      "category": "followup",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 1,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 1,
+          "rejected": {
+            "requested relation absent": 20,
+            "requested value shape absent": 2,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "The boosted model required 18 seconds to train on the reference CPU.",
+          "source": "Cedar_ML_Study.pdf",
+          "page": 2,
+          "score": 0.16666666666666666,
+          "field_overlap": 0.5,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h40",
+      "category": "followup",
+      "answerable": true,
+      "gold_answer_and_pages_retained": true,
+      "empty_shortlist": false,
+      "candidate_count": 4,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 4,
+          "rejected": {
+            "requested value shape absent": 17,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": [
+        {
+          "quote": "An idempotency key is remembered for 36 hours.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 2,
+          "score": 0.6666666666666666,
+          "field_overlap": 0.75,
+          "table_cell": null
+        },
+        {
+          "quote": "The default request timeout is 25 seconds.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 2,
+          "score": 0.0,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Clients must not retry invalid requests indefinitely.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 2,
+          "score": 0.0,
+          "field_overlap": 0.0,
+          "table_cell": null
+        },
+        {
+          "quote": "Task status records are retained for 21 days.",
+          "source": "Quill_API_Guide.pdf",
+          "page": 3,
+          "score": 0.0,
+          "field_overlap": 0.0,
+          "table_cell": null
+        }
+      ]
+    },
+    {
+      "id": "h41",
+      "category": "unanswerable",
+      "answerable": false,
+      "gold_answer_and_pages_retained": null,
+      "empty_shortlist": true,
+      "candidate_count": 0,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested model family absent": 23,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "id": "h42",
+      "category": "unanswerable",
+      "answerable": false,
+      "gold_answer_and_pages_retained": null,
+      "empty_shortlist": true,
+      "candidate_count": 0,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested named metric absent": 20
+          }
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "id": "h43",
+      "category": "unanswerable",
+      "answerable": false,
+      "gold_answer_and_pages_retained": null,
+      "empty_shortlist": true,
+      "candidate_count": 0,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested unit/rate absent": 18,
+            "requested field explicitly excluded": 1
+          }
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "id": "h44",
+      "category": "unanswerable",
+      "answerable": false,
+      "gold_answer_and_pages_retained": null,
+      "empty_shortlist": true,
+      "candidate_count": 0,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested unit/rate absent": 21,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "id": "h45",
+      "category": "unanswerable",
+      "answerable": false,
+      "gold_answer_and_pages_retained": null,
+      "empty_shortlist": true,
+      "candidate_count": 0,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested relation absent": 14,
+            "planned/estimated value is not actual": 5,
+            "requested field explicitly excluded": 1,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "id": "h46",
+      "category": "unanswerable",
+      "answerable": false,
+      "gold_answer_and_pages_retained": null,
+      "empty_shortlist": true,
+      "candidate_count": 0,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested unit/rate absent": 20,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "id": "h47",
+      "category": "unanswerable",
+      "answerable": false,
+      "gold_answer_and_pages_retained": null,
+      "empty_shortlist": true,
+      "candidate_count": 0,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested unit/rate absent": 22
+          }
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "id": "h48",
+      "category": "unanswerable",
+      "answerable": false,
+      "gold_answer_and_pages_retained": null,
+      "empty_shortlist": true,
+      "candidate_count": 0,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested relation absent": 13,
+            "requested table column absent or ambiguous": 1,
+            "requested row identifier absent": 7,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "id": "h49",
+      "category": "unanswerable",
+      "answerable": false,
+      "gold_answer_and_pages_retained": null,
+      "empty_shortlist": true,
+      "candidate_count": 0,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested directional location absent": 24,
+            "requested unit/rate absent": 3,
+            "explicitly unreported fact": 1
+          }
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "id": "h50",
+      "category": "unanswerable",
+      "answerable": false,
+      "gold_answer_and_pages_retained": null,
+      "empty_shortlist": true,
+      "candidate_count": 0,
+      "trace": [
+        {
+          "stage": "constraints",
+          "decision": "filtered",
+          "kept": 0,
+          "rejected": {
+            "requested relation absent": 17,
+            "explicitly unreported fact": 2
+          }
+        }
+      ],
+      "candidates": []
+    }
+  ]
+}

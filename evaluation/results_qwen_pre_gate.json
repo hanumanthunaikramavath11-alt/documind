@@ -1,0 +1,785 @@
+{
+  "profile": "standard",
+  "extractive_override": false,
+  "k": 3,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "indexing_ms": 13871.0,
+  "documents": 4,
+  "chunks": 12,
+  "configuration": {
+    "embedding": "sentence-transformers:sentence-transformers/all-MiniLM-L6-v2",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "generator": "qwen2.5:1.5b",
+    "threads": 4
+  },
+  "case_ids": [
+    "q01",
+    "q05",
+    "q13",
+    "q15",
+    "q16",
+    "q18"
+  ],
+  "complete": true,
+  "results": {
+    "semantic": {
+      "metrics": {
+        "questions": 6,
+        "answerable": 4,
+        "negative_questions": 2,
+        "retrieval_accuracy_hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "answer_correctness": 1.0,
+        "answerable_correctness": 1.0,
+        "citation_accuracy_precision": 1.0,
+        "citation_quote_accuracy": 1.0,
+        "unsupported_claim_rate_proxy": 0.0,
+        "refusal_accuracy": 1.0,
+        "negative_refusal_recall": 1.0,
+        "mean_latency_ms": 17530.67,
+        "median_latency_ms": 20999.14,
+        "p95_latency_ms": 23758.87,
+        "citations": 5,
+        "withheld_claims": 1,
+        "delivered_claims": 5
+      },
+      "cases": [
+        {
+          "id": "q01",
+          "question": "What is the Aurora A2 battery capacity?",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Aurora A2 battery capacity is 4500 mAh. [Aurora_Handbook.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 15769.69,
+          "claim_details": [
+            {
+              "text": "Aurora A2 battery capacity",
+              "status": "supported",
+              "reason": "NLI entailment above configured threshold",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:1:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Aurora A2 battery capacity is 4500 mAh.",
+                  "passage": "Aurora A2 | Product handbook\n\nThe Aurora A2 battery capacity is 4500 mAh.\n\nThe Aurora A2 operating time is 18 hours per charge.\n\nThe device can be charged with a USB-C cable.\n\nIt weighs 190 grams and includes a two-year hardware warranty.",
+                  "start": 30,
+                  "end": 73
+                }
+              ],
+              "entailment": 0.985885739326477
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q05",
+          "question": "How long are Nimbus audit logs retained?",
+          "gold_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "Audit logs are retained for 90 days. [Nimbus_Operations.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 21169.2,
+          "claim_details": [
+            {
+              "text": "Audit logs are retained for 90 days.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:1:0",
+                  "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                  "document_name": "Nimbus_Operations.pdf",
+                  "page": 1,
+                  "quote": "Audit logs are retained for 90 days.",
+                  "passage": "Nimbus | Operations manual\n\nThe Nimbus platform uses AES-256 encryption for stored documents.\n\nAudit logs are retained for 90 days.\n\nAdministrator accounts require two-factor authentication.\n\nThe support queue responds to urgent incidents within 2 hours.",
+                  "start": 95,
+                  "end": 131
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q13",
+          "question": "Compare operating time per charge.",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Aurora A2 operating time is 18 hours per charge. [Aurora_Handbook.pdf, p. 1]\n\nThe Boreal B4 operating time is 24 hours per charge. [Boreal_Handbook.pdf, p. 1]",
+          "claims": 2,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 2,
+          "correct_citations": 2,
+          "literal_citations": 2,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 23585.96,
+          "claim_details": [
+            {
+              "text": "Operating time per charge: Aurora A2 = 18 hours",
+              "status": "supported",
+              "reason": "NLI entailment above configured threshold",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:1:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Aurora A2 operating time is 18 hours per charge.",
+                  "passage": "Aurora A2 | Product handbook\n\nThe Aurora A2 battery capacity is 4500 mAh.\n\nThe Aurora A2 operating time is 18 hours per charge.\n\nThe device can be charged with a USB-C cable.\n\nIt weighs 190 grams and includes a two-year hardware warranty.",
+                  "start": 75,
+                  "end": 127
+                }
+              ],
+              "entailment": 0.9904390573501587
+            },
+            {
+              "text": "Operating time per charge",
+              "status": "supported",
+              "reason": "NLI entailment above configured threshold",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Boreal B4 operating time is 24 hours per charge.",
+                  "passage": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+                  "start": 75,
+                  "end": 127
+                }
+              ],
+              "entailment": 0.9455249905586243
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q15",
+          "question": "What is its battery capacity?",
+          "gold_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Boreal B4 battery capacity is 5200 mAh. [Boreal_Handbook.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 20829.08,
+          "claim_details": [
+            {
+              "text": "The Boreal B4 battery capacity is 5200 mAh.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Boreal B4 battery capacity is 5200 mAh.",
+                  "passage": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+                  "start": 30,
+                  "end": 73
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q16",
+          "question": "What is the population of Argentina?",
+          "gold_pages": [],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": false,
+          "recall": 0,
+          "rr": 0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": true,
+          "answer": "I could not find sufficient verified evidence in the selected documents to answer this question.",
+          "claims": 0,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 0,
+          "correct_citations": 0,
+          "literal_citations": 0,
+          "citation_pages": [],
+          "latency_ms": 71.21,
+          "claim_details": [],
+          "rejected_details": []
+        },
+        {
+          "id": "q18",
+          "question": "What is the exact purchase price of the Aurora A2?",
+          "gold_pages": [],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": false,
+          "recall": 0,
+          "rr": 0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": true,
+          "answer": "I could not find sufficient verified evidence in the selected documents to answer this question.",
+          "claims": 0,
+          "withheld": 1,
+          "unsupported_claims": 0,
+          "citations": 0,
+          "correct_citations": 0,
+          "literal_citations": 0,
+          "citation_pages": [],
+          "latency_ms": 23758.87,
+          "claim_details": [],
+          "rejected_details": [
+            {
+              "text": "The exact purchase price of the Aurora A2",
+              "status": "unsupported",
+              "reason": "Evidence does not sufficiently entail claim",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:1:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 1,
+                  "quote": "It weighs 190 grams and includes a two-year hardware warranty.",
+                  "passage": "Aurora A2 | Product handbook\n\nThe Aurora A2 battery capacity is 4500 mAh.\n\nThe Aurora A2 operating time is 18 hours per charge.\n\nThe device can be charged with a USB-C cable.\n\nIt weighs 190 grams and includes a two-year hardware warranty.",
+                  "start": 176,
+                  "end": 238
+                }
+              ],
+              "entailment": 0.0056418064050376415
+            }
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "questions": 6,
+        "answerable": 4,
+        "negative_questions": 2,
+        "retrieval_accuracy_hit_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "answer_correctness": 0.8333,
+        "answerable_correctness": 0.75,
+        "citation_accuracy_precision": 1.0,
+        "citation_quote_accuracy": 1.0,
+        "unsupported_claim_rate_proxy": 0.0,
+        "refusal_accuracy": 0.8333,
+        "negative_refusal_recall": 1.0,
+        "mean_latency_ms": 11807.5,
+        "median_latency_ms": 12336.41,
+        "p95_latency_ms": 25100.3,
+        "citations": 3,
+        "withheld_claims": 1,
+        "delivered_claims": 3
+      },
+      "cases": [
+        {
+          "id": "q01",
+          "question": "What is the Aurora A2 battery capacity?",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Aurora A2 battery capacity is 4500 mAh. [Aurora_Handbook.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 17431.74,
+          "claim_details": [
+            {
+              "text": "The Aurora A2 battery capacity is 4500 mAh.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:1:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Aurora A2 battery capacity is 4500 mAh.",
+                  "passage": "Aurora A2 | Product handbook\n\nThe Aurora A2 battery capacity is 4500 mAh.\n\nThe Aurora A2 operating time is 18 hours per charge.\n\nThe device can be charged with a USB-C cable.\n\nIt weighs 190 grams and includes a two-year hardware warranty.",
+                  "start": 30,
+                  "end": 73
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q05",
+          "question": "How long are Nimbus audit logs retained?",
+          "gold_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              2
+            ],
+            [
+              "Nimbus_Operations.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "Audit logs are retained for 90 days. [Nimbus_Operations.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Nimbus_Operations.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 20608.72,
+          "claim_details": [
+            {
+              "text": "Audit logs are retained for 90 days.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da:1:0",
+                  "document_id": "a3a2f1e58c1a2bddec942cb44cc5fd1b5ef5f82f3d34bb1f9d22ce9d523283da",
+                  "document_name": "Nimbus_Operations.pdf",
+                  "page": 1,
+                  "quote": "Audit logs are retained for 90 days.",
+                  "passage": "Nimbus | Operations manual\n\nThe Nimbus platform uses AES-256 encryption for stored documents.\n\nAudit logs are retained for 90 days.\n\nAdministrator accounts require two-factor authentication.\n\nThe support queue responds to urgent incidents within 2 hours.",
+                  "start": 95,
+                  "end": 131
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q13",
+          "question": "Compare operating time per charge.",
+          "gold_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": false,
+          "refusal_correct": false,
+          "refused": true,
+          "answer": "I could not find sufficient verified evidence in the selected documents to answer this question.",
+          "claims": 0,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 0,
+          "correct_citations": 0,
+          "literal_citations": 0,
+          "citation_pages": [],
+          "latency_ms": 170.81,
+          "claim_details": [],
+          "rejected_details": []
+        },
+        {
+          "id": "q15",
+          "question": "What is its battery capacity?",
+          "gold_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "retrieved_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              3
+            ]
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "rr": 1.0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": false,
+          "answer": "The Boreal B4 battery capacity is 5200 mAh. [Boreal_Handbook.pdf, p. 1]",
+          "claims": 1,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 1,
+          "correct_citations": 1,
+          "literal_citations": 1,
+          "citation_pages": [
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ]
+          ],
+          "latency_ms": 25100.3,
+          "claim_details": [
+            {
+              "text": "The Boreal B4 battery capacity is 5200 mAh.",
+              "status": "supported",
+              "reason": "Exact source quotation",
+              "citations": [
+                {
+                  "chunk_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad:1:0",
+                  "document_id": "e014336036e349dbf652a6d8dac2b00c210641a1f56c5ad7d51cf5e168b2a7ad",
+                  "document_name": "Boreal_Handbook.pdf",
+                  "page": 1,
+                  "quote": "The Boreal B4 battery capacity is 5200 mAh.",
+                  "passage": "Boreal B4 | Product handbook\n\nThe Boreal B4 battery capacity is 5200 mAh.\n\nThe Boreal B4 operating time is 24 hours per charge.\n\nThe device is compatible with USB-C charging.\n\nIt weighs 215 grams and includes a one-year hardware warranty.",
+                  "start": 30,
+                  "end": 73
+                }
+              ],
+              "entailment": 1.0
+            }
+          ],
+          "rejected_details": []
+        },
+        {
+          "id": "q16",
+          "question": "What is the population of Argentina?",
+          "gold_pages": [],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              1
+            ],
+            [
+              "Boreal_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": false,
+          "recall": 0,
+          "rr": 0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": true,
+          "answer": "I could not find sufficient verified evidence in the selected documents to answer this question.",
+          "claims": 0,
+          "withheld": 0,
+          "unsupported_claims": 0,
+          "citations": 0,
+          "correct_citations": 0,
+          "literal_citations": 0,
+          "citation_pages": [],
+          "latency_ms": 292.37,
+          "claim_details": [],
+          "rejected_details": []
+        },
+        {
+          "id": "q18",
+          "question": "What is the exact purchase price of the Aurora A2?",
+          "gold_pages": [],
+          "retrieved_pages": [
+            [
+              "Aurora_Handbook.pdf",
+              3
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              1
+            ],
+            [
+              "Aurora_Handbook.pdf",
+              2
+            ]
+          ],
+          "hit": false,
+          "recall": 0,
+          "rr": 0,
+          "correct": true,
+          "refusal_correct": true,
+          "refused": true,
+          "answer": "I could not find sufficient verified evidence in the selected documents to answer this question.",
+          "claims": 0,
+          "withheld": 1,
+          "unsupported_claims": 0,
+          "citations": 0,
+          "correct_citations": 0,
+          "literal_citations": 0,
+          "citation_pages": [],
+          "latency_ms": 7241.08,
+          "claim_details": [],
+          "rejected_details": [
+            {
+              "text": "The exact purchase price of the Aurora A2",
+              "status": "unsupported",
+              "reason": "Evidence does not sufficiently entail claim",
+              "citations": [
+                {
+                  "chunk_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b:3:0",
+                  "document_id": "b4b34484fd37afba2ee468605e7945176e32cc88a0929f36e52845dad6d13b3b",
+                  "document_name": "Aurora_Handbook.pdf",
+                  "page": 3,
+                  "quote": "Aurora A2 | Service policy",
+                  "passage": "Aurora A2 | Service policy\n\nThe Aurora A2 return period is 30 calendar days from purchase.\n\nFor a warranty claim, customers must provide the original receipt.\n\nScreen damage from accidental drops is excluded from coverage.",
+                  "start": 0,
+                  "end": 26
+                }
+              ],
+              "entailment": 0.017577221617102623
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

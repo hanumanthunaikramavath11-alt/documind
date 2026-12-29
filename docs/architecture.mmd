@@ -1,0 +1,21 @@
+flowchart TD
+    UI[Streamlit workspace] --> API[FastAPI]
+    API -->|PDF upload| PDF[PyMuPDF: page text, OCR, tables]
+    PDF --> C[Clean and chunk with overlap]
+    C --> E[Sentence Transformer embeddings]
+    E --> S[(SQLite: PDFs, pages, chunks, vectors)]
+    API -->|Ask or verify| Q[Query context and scope]
+    Q --> F[FAISS cosine search]
+    Q --> B[BM25 keyword search]
+    S --> F
+    S --> B
+    F --> R[Reciprocal rank fusion and cross-encoder]
+    B --> R
+    R --> U[Question constraints, table lookup and evidence ranking]
+    U --> L[Ollama Qwen: source ID and literal answer span]
+    L --> V[Independent answerability and source coverage validation]
+    V --> A[Cited answer or insufficient-evidence refusal]
+    A --> UI
+    API -->|Verify claim| N[Independent claim checker: numeric checks and NLI]
+    S --> N
+    N --> UI

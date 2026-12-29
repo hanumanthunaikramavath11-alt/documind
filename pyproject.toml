@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "documind-local"
+version = "1.3.0"
+description = "CPU-first local PDF RAG assistant with verified page citations"
+requires-python = ">=3.11,<3.13"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+include = ["documind*", "frontend*", "evaluation*", "scripts*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["neural: real Hugging Face model integration"]
+addopts = "-ra"

@@ -1,0 +1,298 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the Aurora A2 battery capacity?",
+    "gold_pages": [
+      [
+        "Aurora_Handbook.pdf",
+        1
+      ]
+    ],
+    "expected": [
+      "4500 mAh"
+    ],
+    "refuse": false,
+    "compare": false
+  },
+  {
+    "id": "q02",
+    "question": "What is the Boreal B4 battery capacity?",
+    "gold_pages": [
+      [
+        "Boreal_Handbook.pdf",
+        1
+      ]
+    ],
+    "expected": [
+      "5200 mAh"
+    ],
+    "refuse": false,
+    "compare": false
+  },
+  {
+    "id": "q03",
+    "question": "What is the Aurora A2 return period?",
+    "gold_pages": [
+      [
+        "Aurora_Handbook.pdf",
+        3
+      ]
+    ],
+    "expected": [
+      "30 calendar days"
+    ],
+    "refuse": false,
+    "compare": false
+  },
+  {
+    "id": "q04",
+    "question": "Which water resistance rating does Boreal B4 have?",
+    "gold_pages": [
+      [
+        "Boreal_Handbook.pdf",
+        2
+      ]
+    ],
+    "expected": [
+      "IP68"
+    ],
+    "refuse": false,
+    "compare": false
+  },
+  {
+    "id": "q05",
+    "question": "How long are Nimbus audit logs retained?",
+    "gold_pages": [
+      [
+        "Nimbus_Operations.pdf",
+        1
+      ]
+    ],
+    "expected": [
+      "90 days"
+    ],
+    "refuse": false,
+    "compare": false
+  },
+  {
+    "id": "q06",
+    "question": "What is the Nimbus recovery time objective?",
+    "gold_pages": [
+      [
+        "Nimbus_Operations.pdf",
+        2
+      ]
+    ],
+    "expected": [
+      "4 hours"
+    ],
+    "refuse": false,
+    "compare": false
+  },
+  {
+    "id": "q07",
+    "question": "What is the Nimbus recovery point objective?",
+    "gold_pages": [
+      [
+        "Nimbus_Operations.pdf",
+        2
+      ]
+    ],
+    "expected": [
+      "1 hour"
+    ],
+    "refuse": false,
+    "compare": false
+  },
+  {
+    "id": "q08",
+    "question": "How frequently does the backup process run?",
+    "gold_pages": [
+      [
+        "Nimbus_Operations.pdf",
+        2
+      ]
+    ],
+    "expected": [
+      "6 hours"
+    ],
+    "refuse": false,
+    "compare": false
+  },
+  {
+    "id": "q09",
+    "question": "How many adult volunteers did the Atlas trial recruit?",
+    "gold_pages": [
+      [
+        "Atlas_Research.pdf",
+        1
+      ]
+    ],
+    "expected": [
+      "120"
+    ],
+    "refuse": false,
+    "compare": false
+  },
+  {
+    "id": "q10",
+    "question": "What was the Atlas trial completion rate?",
+    "gold_pages": [
+      [
+        "Atlas_Research.pdf",
+        2
+      ]
+    ],
+    "expected": [
+      "92 percent"
+    ],
+    "refuse": false,
+    "compare": false
+  },
+  {
+    "id": "q11",
+    "question": "What is the Atlas research data retention period?",
+    "gold_pages": [
+      [
+        "Atlas_Research.pdf",
+        3
+      ]
+    ],
+    "expected": [
+      "180 days"
+    ],
+    "refuse": false,
+    "compare": false
+  },
+  {
+    "id": "q12",
+    "question": "What is the Aurora internal storage capacity?",
+    "gold_pages": [
+      [
+        "Aurora_Handbook.pdf",
+        2
+      ]
+    ],
+    "expected": [
+      "64 GB"
+    ],
+    "refuse": false,
+    "compare": false
+  },
+  {
+    "id": "q13",
+    "question": "Compare operating time per charge.",
+    "gold_pages": [
+      [
+        "Aurora_Handbook.pdf",
+        1
+      ],
+      [
+        "Boreal_Handbook.pdf",
+        1
+      ]
+    ],
+    "expected": [
+      "18 hours",
+      "24 hours"
+    ],
+    "refuse": false,
+    "compare": true,
+    "documents": [
+      "Aurora_Handbook.pdf",
+      "Boreal_Handbook.pdf"
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "Compare the return period.",
+    "gold_pages": [
+      [
+        "Aurora_Handbook.pdf",
+        3
+      ],
+      [
+        "Boreal_Handbook.pdf",
+        3
+      ]
+    ],
+    "expected": [
+      "30 calendar days",
+      "14 calendar days"
+    ],
+    "refuse": false,
+    "compare": true,
+    "documents": [
+      "Aurora_Handbook.pdf",
+      "Boreal_Handbook.pdf"
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "What is its battery capacity?",
+    "gold_pages": [
+      [
+        "Boreal_Handbook.pdf",
+        1
+      ]
+    ],
+    "expected": [
+      "5200 mAh"
+    ],
+    "refuse": false,
+    "compare": false,
+    "history": [
+      "What is the Boreal B4 operating time?"
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "What is the population of Argentina?",
+    "gold_pages": [],
+    "expected": [],
+    "refuse": true,
+    "compare": false
+  },
+  {
+    "id": "q17",
+    "question": "Who won the 2030 interplanetary chess championship?",
+    "gold_pages": [],
+    "expected": [],
+    "refuse": true,
+    "compare": false
+  },
+  {
+    "id": "q18",
+    "question": "What is the exact purchase price of the Aurora A2?",
+    "gold_pages": [],
+    "expected": [],
+    "refuse": true,
+    "compare": false
+  },
+  {
+    "id": "q19",
+    "question": "What cloud region hosts the Nimbus disaster recovery servers?",
+    "gold_pages": [],
+    "expected": [],
+    "refuse": true,
+    "compare": false
+  },
+  {
+    "id": "q20",
+    "question": "What is Boreal B4's warranty duration?",
+    "gold_pages": [
+      [
+        "Boreal_Handbook.pdf",
+        1
+      ]
+    ],
+    "expected": [
+      "one-year"
+    ],
+    "refuse": false,
+    "compare": false,
+    "documents": [
+      "Boreal_Handbook.pdf"
+    ]
+  }
+]

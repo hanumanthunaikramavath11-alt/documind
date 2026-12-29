@@ -1,0 +1,21 @@
+{
+  "app_version": "1.3.0",
+  "files": {
+    "documind/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "documind/answering.py": "1f34887d396b833801b833d7aebd1d78b7f4b6f88cc8b4e395734f4cc05eb2ba",
+    "documind/api.py": "5b3578f3f9c7b839a64971b0eed6f25247c6e038256e0a5c48618c0ba5cb61e4",
+    "documind/config.py": "d7e2c0878c0741efb66e4cb02910105d196439531de57e1100854f436151666a",
+    "documind/evidence.py": "2025ed9022941c60878b060f79dd9a1601f42cc2cf42078aab252306f37f4244",
+    "documind/lexical.py": "be29cfcf5826407aefc9db91ce9fbf285e94653618616020096198c9bdccd5b5",
+    "documind/models.py": "6cb6fb4393ec9ed381e77361b89fa4afe2d3940b2eb2f7123ab8c37cadc9434f",
+    "documind/pdf.py": "44e3d48267d40137b0d2a8787068bb3030326af3ede6820c9fef2a3a6e7ffaec",
+    "documind/question_policy.py": "c29fa8f52fe7e474bc9ad6caa1c1eee91ed2391aee5e1886a8fd20e32184967d",
+    "documind/retrieval.py": "3b7f589a29b7955fdec774452fa58f2abcb092b2153b40cb013fd4ac2b50737d",
+    "documind/service.py": "8cd99588fb5ae3b774531c9c55284ef82063fec3838582278c61bf90001de93e",
+    "documind/store.py": "bc58cb32663ef685cdb5893a6fbce07b2dff35bf6cff0b7a8e79899d9f33ad90",
+    "documind/types.py": "7c3418014860fadae14e4f424c3c9e2f57714d6352c2ea396e7fcca74af876c9",
+    "documind/verification.py": "9b39129d9780f344b7a13656ae290814d6b6ffe2d2d9875234309fb191ec8bf8",
+    "evaluation/holdout_benchmark.py": "d9881ab5dccdfcd2b155ad30b08b49758350bcc45301bfa4f2532e740b4a8135",
+    "evaluation/benchmark.py": "8a90f7c036f1aa079d98c2942d05602016e087e32f0c330837e54974f00d6092"
+  }
+}

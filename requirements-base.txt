@@ -1,0 +1,13 @@
+# Direct runtime dependencies, pinned to versions exercised in the build environment.
+PyMuPDF==1.26.6
+numpy==2.3.5
+faiss-cpu==1.10.0
+rank-bm25==0.2.2
+fastapi==0.141.1
+pydantic==2.13.4
+pydantic-settings==2.15.0
+uvicorn==0.52.1
+python-multipart==0.0.32
+httpx==0.28.1
+streamlit==1.44.1
+python-dotenv==1.2.2
